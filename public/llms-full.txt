@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T16:56:43.442Z
+Generated: 2026-12-07T16:59:46.257Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -65,7 +65,7 @@ Locale: pt-PT
 - Material: Material de painel aplicado à carcaça e/ou frentes. Inclui espessura e custo; frentes (portas/gavetas) podem ter material diferente da carcaça.
 - Espessura: Espessura do painel em milímetros. Valores comuns industriais no fluxo incluem 16 mm e 19 mm; a cutlist e o nesting agrupam por espessura.
 - Orla: Rebordo/fita de orla aplicada a arestas de painéis. O projeto guarda presets e peças com orla; entra no cálculo industrial e documental.
-- Dimensões (L×A×P): Dimensões do módulo: largura, altura e profundidade. No painel da caixa, a altura mostra o corpo e, com pés, também pés e total; as profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.
+- Dimensões (L×A×P): Dimensões do módulo: largura, altura e profundidade. No painel Dimensões da caixa também há posição X, Y e Z em milímetros. A altura mostra o corpo e, com pés, também pés e total; as profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.
 - Lista de corte (cutlist): Lista de peças fabricáveis gerada após «Gerar Design 3D», com dimensões em mm, material, espessura e quantidades. Inclui DIVISÓRIO e SEPARADOR quando existem na caixa.
 - SEPARADOR: Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis. Se alterar a profundidade, os furos nas laterais acompanham a nova medida. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).
 - DIVISÓRIO: Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede. Se alterar a profundidade, os furos no cima e no fundo acompanham a nova medida no 3D e nos ficheiros de produção.
@@ -89,7 +89,7 @@ Locale: pt-PT
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
 
 ## Features
-- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: alinhamento com distância em mm, menu de contexto com seleção múltipla, arranque mais leve, sombras leves e página «não encontrada» se o endereço faltar.
+- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: posição X, Y e Z em mm na caixa selecionada, Bloquear/Desbloquear da toolbar guardado no projeto, alinhamento com distância em mm e arranque mais leve.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, com espessura e custo. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. No painel Portas, largura e altura só atualizam ao confirmar (Enter ou sair do campo). No detalhe de cada porta escolhe 2 a 7 dobradiças ou Automático; a distribuição evita separadores com folga de 50 mm.
 - Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.
@@ -116,12 +116,12 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (307)
+## UI buttons (308)
 - Cabeçalho: 14 controlos
 - Navegação lateral: 9 controlos
 - Barra superior: 38 controlos
 - Ferramentas 3D: 4 controlos
-- Painéis laterais: 47 controlos
+- Painéis laterais: 48 controlos
 - Menu de contexto: 91 controlos
 - Exportação e gravação: 21 controlos
 - Barra inferior: 22 controlos
@@ -541,11 +541,19 @@ effects: A seleção no modelo 3D atualiza-se de imediato.
 shortcut: -
 features: configurador-3d
 
-## Button: Bloquear / Desbloquear colisão
+## Button: Bloquear / Desbloquear
 area: barra-superior
-location: Na barra superior do espaço de trabalho 3D
-action: Alterna o bloqueio de colisão (impedir ou permitir sobreposição entre caixas, paredes e chão).
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+location: Na toolbar 3D da página inicial
+action: Alterna Desbloquear e Bloquear na toolbar 3D.
+effects: O estado fica guardado no projeto e mantém-se depois de recarregar a página.
+shortcut: -
+features: configurador-3d
+
+## Button: Posição X, Y e Z
+area: paineis-laterais
+location: Na página inicial, Dimensões da caixa (caixa selecionada)
+action: Define a posição da caixa em milímetros nos eixos X, Y e Z.
+effects: A caixa selecionada coloca-se com precisão nos valores indicados.
 shortcut: -
 features: configurador-3d
 
@@ -4721,8 +4729,9 @@ Permite selecionar módulos, configurar dimensões/opções e organizar o layout
 
  
     Fluxo orientado a produção  Os módulos entram como placeholders e são calculados em bloco com «Gerar Design 3D». Sem outro selecionado, o novo alinha-se ao lado dos existentes.  
+    Posição em milímetros  Na caixa selecionada, Dimensões da caixa tem campos X, Y e Z em mm para colocar a caixa com precisão.  
     Movimento e rotação direta  Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Caixas de chão com pés ficam assentes por omissão. O zoom com a roda do rato fica mais suave.  
-    Visualização operacional  Feedback de layout e composição antes de avançar para cutlist/nesting. Sombras mais leves e arranque mais rápido do editor.  
+    Bloquear na toolbar  O estado Desbloquear/Bloquear da toolbar 3D fica guardado no projeto e mantém-se depois de recarregar a página.  
     Alinhamento com distância  Ao alinhar peças, vê a distância em milímetros. Com várias peças selecionadas, o menu de contexto oferece alinhar.  
  
 
@@ -4740,9 +4749,13 @@ O botão **Início** na barra lateral abre o painel Início sem recarregar a pá
 
 Ao abrir a **Ajuda** a partir do editor, o PIMO PRO pede confirmação antes de sair. O trabalho local no browser mantém-se; a confirmação serve para lembrar de gravar online o que precisa.
 
-## Painel da caixa: altura e profundidade
+## Painel da caixa: posição, altura e profundidade
 
-Com uma caixa selecionada, o painel mostra **Altura (corpo)** e, se houver pés, a altura dos pés e o total. Nas profundidades, a externa e a útil interna têm texto de ajuda curto (profundidade total exterior e cavidade interna após costa e folgas).
+Com uma caixa selecionada, em **Dimensões da caixa** pode definir a **posição X, Y e Z em milímetros**, para colocar a caixa com precisão. O painel também mostra **Altura (corpo)** e, se houver pés, a altura dos pés e o total. Nas profundidades, a externa e a útil interna têm texto de ajuda curto (profundidade total exterior e cavidade interna após costa e folgas).
+
+## Desbloquear / Bloquear na toolbar 3D
+
+Na toolbar 3D da página inicial, o estado **Desbloquear / Bloquear** fica **guardado no projeto** e **mantém-se depois de recarregar a página**.
 
 ## Zoom no visualizador
 
@@ -5700,8 +5713,9 @@ O botão **Início** na barra lateral abre este painel sem recarregar a página.
 
 ## Dimensões no painel da caixa
 
-Com uma caixa selecionada, o painel mostra:
+Com uma caixa selecionada, o painel **Dimensões da caixa** mostra:
 
+- **Posição X, Y e Z** em milímetros: coloca a caixa selecionada com precisão no espaço 3D.
 - **Altura (corpo)**: altura do corpo do módulo.
 - Com pés ativos: texto com a altura dos **pés** e o **total** (corpo + pés).
 - **Profundidade**: valores de profundidade externa e útil interna, cada um com uma frase de ajuda (exterior total da caixa; cavidade interna após costa e folgas).
@@ -6237,7 +6251,7 @@ Antes do cálculo final, organize os módulos no espaço 3D do PIMO PRO. Um layo
 
 ## O que faz este guia
 
-Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para elevar, alinhar peças (com distância em milímetros) e corrigir o posicionamento automático. Complementa [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) (adicionar módulos) e [Atalhos](/pt-pt/guias-utilizador/atalhos-teclado/) (teclas).
+Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para elevar, escrever a posição X, Y e Z em mm, alinhar peças e corrigir o posicionamento automático. Complementa [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) (adicionar módulos) e [Atalhos](/pt-pt/guias-utilizador/atalhos-teclado/) (teclas).
 
 ## Passo a passo
 
@@ -6247,16 +6261,19 @@ Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para ele
 2. **Mover (`M`)**  
    Prima `M` para ativar a translação. Aparece o gizmo com setas: eixos no plano (lateral e profundidade) e a seta **Y** para a altura.
 
-3. **Rodar (`R`)**  
+3. **Posição em milímetros**  
+   Com a caixa selecionada, em **Dimensões da caixa** use os campos **X**, **Y** e **Z** (em mm) para colocar a caixa com precisão, sem depender só do arrasto.
+
+4. **Rodar (`R`)**  
    Prima `R` para rodar em torno do eixo vertical. Útil em cantos e mudanças de parede.
 
-4. **Alinhar**  
+5. **Alinhar**  
    No menu de contexto (botão direito), escolha o alinhamento (por exemplo pela frente). Com **várias peças selecionadas**, o menu também oferece a opção de alinhar. Ao alinhar, o PIMO PRO mostra a **distância em milímetros**.
 
-5. **Ajuste fino**  
+6. **Ajuste fino**  
    As setas do teclado movem a caixa selecionada em passos.
 
-6. **Auto-posicionamento**  
+7. **Auto-posicionamento**  
    Módulos novos entram lado a lado quando não há outro selecionado. Corrija manualmente se o vão ou o canto pedirem outra composição.
 
 ## Seta Y do gizmo (altura)
@@ -6275,10 +6292,20 @@ Ao alinhar peças no editor 3D, vê a **distância em milímetros** entre elas. 
 
 Com várias peças selecionadas (`Ctrl + clique`), o **menu de contexto** (botão direito) inclui a opção de **alinhar**, para ajustar o grupo de uma vez.
 
+## Posição X, Y e Z (mm)
+
+Em **Dimensões da caixa**, com a caixa selecionada, os campos **X**, **Y** e **Z** em milímetros definem a posição exacta no espaço 3D. Útil quando precisa de um valor concreto em vez de só arrastar o gizmo.
+
+## Desbloquear / Bloquear na toolbar 3D
+
+Na toolbar 3D, o estado **Desbloquear / Bloquear** fica **guardado no projeto**. Depois de recarregar a página, o PIMO PRO mantém a escolha que tinha feito.
+
 ## Onde está no ecrã
 
 - Ferramentas de seleção/mover/rodar: viewport 3D e atalhos.
 - Gizmo de mover (incluindo seta Y): sobre a caixa selecionada com `M` ativo.
+- Posição X, Y e Z (mm): painel **Dimensões da caixa**.
+- Desbloquear / Bloquear: toolbar 3D da página inicial.
 - Pés: cartão / opções da caixa no painel.
 - Alinhamentos (também com seleção múltipla) e duplicar: **botão direito** sobre o módulo.
 - Câmara: `Home` repõe a vista; orbitar com o rato conforme os controlos do viewport.
@@ -6296,6 +6323,7 @@ Se mover módulos depois de gerar, volte a gerar antes de exportar para produç�
 ## Dicas
 
 - Trabalhe módulo a módulo: selecione, mova, confirme, só depois passe ao seguinte.
+- Para valores exactos, use X, Y e Z em mm em Dimensões da caixa.
 - Em cantos, rode primeiro (`R`) e só depois ajuste a distância à parede.
 - Na seleção múltipla, use o botão direito e a opção de alinhar; confirme a distância em mm.
 - Para armários de parede ou empilhar, use a seta Y sem desligar pés em caixas que já estão livres do chão.
@@ -7067,6 +7095,14 @@ Em ecrãs de detalhe do projeto use o botão **Abrir no editor 3D** para ir ao c
 ## Como elevo uma caixa no viewer 3D?
 
 Com a ferramenta **Mover** (`M`), use a seta **Y** do gizmo. Caixas sem pés ou já libertadas do chão sobem de imediato (armários de parede e empilhamento). Caixas de chão com pés ficam assentes por omissão; ao arrastar Y libertam a altura e guardam a posição. Também pode desativar os pés no cartão da caixa. Guia: [Mover e posicionar](/pt-pt/guias-utilizador/mover-e-posicionar/).
+
+## Posso colocar a caixa com valores exactos em mm?
+
+Sim. Com a caixa selecionada, em **Dimensões da caixa** use os campos **X**, **Y** e **Z** em milímetros. Guia: [Mover e posicionar](/pt-pt/guias-utilizador/mover-e-posicionar/).
+
+## O Bloquear da toolbar 3D mantém-se ao recarregar?
+
+Sim. O estado **Desbloquear / Bloquear** fica guardado no projeto e mantém-se depois de recarregar a página. Guia: [Mover e posicionar](/pt-pt/guias-utilizador/mover-e-posicionar/).
 
 ## Como alinhar várias peças de uma vez?
 

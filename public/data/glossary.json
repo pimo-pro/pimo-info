@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:56:43.439Z",
+  "generatedAt": "2026-12-07T16:59:46.253Z",
   "items": [
     {
       "id": "modulo-caixa",
@@ -85,7 +85,7 @@
         "profundidade externa",
         "profundidade útil"
       ],
-      "definition": "Dimensões do módulo: largura, altura e profundidade. No painel da caixa, a altura mostra o corpo e, com pés, também pés e total; as profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.",
+      "definition": "Dimensões do módulo: largura, altura e profundidade. No painel Dimensões da caixa também há posição X, Y e Z em milímetros. A altura mostra o corpo e, com pés, também pés e total; as profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.",
       "unit": "cm (viewport) / mm (cutlist)",
       "status": "implemented",
       "relatedPaths": [

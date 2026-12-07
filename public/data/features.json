@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T16:56:43.439Z",
+  "generatedAt": "2026-12-07T16:59:46.253Z",
   "items": [
     {
       "id": "configurador-3d",
       "name": "Configurador 3D",
-      "summary": "Modelação paramétrica no workspace 3D: alinhamento com distância em mm, menu de contexto com seleção múltipla, arranque mais leve, sombras leves e página «não encontrada» se o endereço faltar.",
+      "summary": "Modelação paramétrica no workspace 3D: posição X, Y e Z em mm na caixa selecionada, Bloquear/Desbloquear da toolbar guardado no projeto, alinhamento com distância em mm e arranque mais leve.",
       "status": "implemented",
       "canonicalPath": "/pt-pt/funcionalidades/configurador-3d/",
       "guidePath": "/pt-pt/guias-utilizador/criar-caixa/",

@@ -614,14 +614,28 @@ export const buttons = [
   },
   {
     "id": "utt-lock-collision",
-    "label": "Bloquear / Desbloquear colisão",
+    "label": "Bloquear / Desbloquear",
     "iconName": "lock3D",
     "icon": null,
     "shortcut": null,
     "area": "barra-superior",
-    "location": "Na barra superior do espaço de trabalho 3D",
-    "action": "Alterna o bloqueio de colisão (impedir ou permitir sobreposição entre caixas, paredes e chão).",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "location": "Na toolbar 3D da página inicial",
+    "action": "Alterna Desbloquear e Bloquear na toolbar 3D.",
+    "effects": "O estado fica guardado no projeto e mantém-se depois de recarregar a página.",
+    "featureIds": [
+      "configurador-3d"
+    ]
+  },
+  {
+    "id": "caixa-posicao-xyz",
+    "label": "Posição X, Y e Z",
+    "iconName": "furniture",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "Na página inicial, Dimensões da caixa (caixa selecionada)",
+    "action": "Define a posição da caixa em milímetros nos eixos X, Y e Z.",
+    "effects": "A caixa selecionada coloca-se com precisão nos valores indicados.",
     "featureIds": [
       "configurador-3d"
     ]

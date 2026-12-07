@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07o",
+    title: "Posição X, Y e Z em mm e Bloquear guardado",
+    description:
+      "Na caixa selecionada, Dimensões da caixa passa a ter campos de posição X, Y e Z em milímetros para colocar a caixa com precisão. O estado Desbloquear/Bloquear da toolbar 3D fica guardado no projeto e mantém-se depois de recarregar a página.",
+    publishedAt: "2026-12-08T02:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07n",
     title: "Medidas da porta só atualizam ao confirmar",
     description:

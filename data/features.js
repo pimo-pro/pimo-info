@@ -20,7 +20,7 @@ export const features = [
     id: "configurador-3d",
     name: "Configurador 3D",
     summary:
-      "Modelação paramétrica no workspace 3D: alinhamento com distância em mm, menu de contexto com seleção múltipla, arranque mais leve, sombras leves e página «não encontrada» se o endereço faltar.",
+      "Modelação paramétrica no workspace 3D: posição X, Y e Z em mm na caixa selecionada, Bloquear/Desbloquear da toolbar guardado no projeto, alinhamento com distância em mm e arranque mais leve.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/configurador-3d/",
     guidePath: "/pt-pt/guias-utilizador/criar-caixa/",
