@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T17:54:41.990Z
+Generated: 2026-12-07T18:06:38.171Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -68,7 +68,8 @@ Locale: pt-PT
 - Dimensões (L×A×P): Dimensões do módulo: largura, altura e profundidade. No painel Dimensões da caixa também há posição X, Y e Z em milímetros. A altura mostra o corpo e, com pés, também pés e total (mínimo dos pés 40 mm). Nas cotas do conjunto, com pés homogéneos, vê A pés, A corpo e A total. As profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.
 - Lista de corte (cutlist): Lista de peças fabricáveis gerada após «Gerar Design 3D», com dimensões em mm, material, espessura e quantidades. Inclui DIVISÓRIO e SEPARADOR quando existem na caixa.
 - SEPARADOR: Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis. Se alterar a profundidade, os furos nas laterais acompanham a nova medida. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).
-- DIVISÓRIO: Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede. Se alterar a profundidade, os furos no cima e no fundo acompanham a nova medida no 3D e nos ficheiros de produção.
+- DIVISÓRIO: Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede. Com DIVISÓRIO, as alturas exactas das prateleiras e o lado esquerdo/direito editam-se no painel DIVISÓRIOS. Se alterar a profundidade, os furos no cima e no fundo acompanham a nova medida no 3D e nos ficheiros de produção.
+- Prateleira: Painel horizontal no interior da caixa. Pode editar a altura (centro vertical) de cada uma. Sem DIVISÓRIO, a ficha de prateleiras define essas alturas; com DIVISÓRIO, as alturas exactas e o lado esquerdo/direito ficam no painel DIVISÓRIOS. Às prateleiras móveis aplica-se folga de 1 mm por lado.
 - Nesting / Layout de Corte: Distribuição das peças nas chapas. Modo Fast: estimativa rápida. Modo PRO: otimização com rotação quando aplicável (pode afetar orientação de furação, validar TCN/Drill XML).
 - TCN: Formato de ficheiro industrial `.tcn` para centros CNC. No menu de exportação aparece como «Arquivos CNC»; o ficheiro gerado é TCN.
 - Drill XML: Representação XML do plano de furação por painel (posição, diâmetro, profundidade), gerada no fluxo de Arquivos CNC.
@@ -92,7 +93,8 @@ Locale: pt-PT
 - Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, incluindo Melamina Branco Mate 19 mm. No seletor rápido de espessura a opção 18 mm saiu. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Gavetas embutidas na caixa permitem gavetas, porta e prateleiras no mesmo módulo. Porta dupla Esquerda/direita ou Cima e baixo. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.
-- Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.
+- Prateleiras [implemented] https://pimo.info/pt-pt/funcionalidades/prateleiras/, Altura editável de cada prateleira. Sem DIVISÓRIO define na ficha de prateleiras; com DIV as alturas exactas e o lado esquerdo/direito ficam no painel DIVISÓRIOS.
+- Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. Com DIV, alturas exactas das prateleiras e lado esquerdo/direito no painel DIVISÓRIOS. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.
 - Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D. O cabeçalho usa designer e cliente do projeto quando existirem. O SEPARADOR fixo entra com a largura exacta do vão interno; a profundidade de DIV/SEP mantém os furos alinhados na produção.
 - Nesting Fast/PRO [implemented] https://pimo.info/pt-pt/funcionalidades/nesting-fast-pro/, Layout de corte em chapa: Fast (estimativa) e PRO (otimização).
 - Exportação TCN / Drill XML [implemented] https://pimo.info/pt-pt/funcionalidades/exportacao-tcn-drill-xml/, Ficheiros industriais `.tcn` e Drill XML via menu Arquivos CNC.
@@ -202,6 +204,7 @@ Locale: pt-PT
 - PDF técnico industrial: https://pimo.info/pt-pt/funcionalidades/pdf-tecnico/
 - PIMO-TRAK: https://pimo.info/pt-pt/funcionalidades/pimo-trak/
 - Portas e Gavetas: https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/
+- Prateleiras: https://pimo.info/pt-pt/funcionalidades/prateleiras/
 - Relatório final: https://pimo.info/pt-pt/funcionalidades/relatorio-final/
 - Remates e acabamentos: https://pimo.info/pt-pt/funcionalidades/remates/
 - Sala e ambiente: https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/
@@ -2384,10 +2387,10 @@ features: configurador-3d
 ## Button: Prateleiras
 area: paineis-laterais
 location: No painel Móveis (lado esquerdo)
-action: Abre configuração de prateleiras.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+action: Abre a ficha de prateleiras para definir quantidade e altura de cada uma.
+effects: Sem DIVISÓRIO, a altura de cada prateleira edita-se nesta ficha. Com DIVISÓRIO, as alturas exactas e o lado esquerdo/direito ficam no painel DIVISÓRIOS.
 shortcut: -
-features: configurador-3d
+features: prateleiras, configurador-3d, divisorias-e-separadores
 
 ## Button: Realismo avançado
 area: paineis-laterais
@@ -4664,6 +4667,7 @@ Serviços do PIMO PRO por área: design 3D, produção, conta, industrial e apre
      3D  Configurador 3D  Workspace e modelação   
      MAT  Materiais  Carcaça e frentes   
      PG  Portas e Gavetas  Regras automáticas   
+     PRAT  Prateleiras  Altura e lado no DIV   
      DIV  Divisórias e separadores  Vão interno e furos   
      SALA  Sala e ambiente  Room 3D   
      REM  Remates  Acabamentos   
@@ -4987,11 +4991,17 @@ Guia completo: [Guia do Desenho Técnico](/pt-pt/guias-utilizador/desenho-tecnic
 
 ## Divisórias e separadores
 URL: https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/
-DIVISÓRIO e SEPARADOR no PIMO PRO: vão interno exacto, furos que acompanham a profundidade, lista de corte e vista 3D.
+DIVISÓRIO e SEPARADOR no PIMO PRO: alturas de prateleiras no DIV, vão interno exacto e furos que acompanham a profundidade.
 
 # Divisórias e separadores
 
 No PIMO PRO pode adicionar um **DIVISÓRIO** ou um **SEPARADOR** à caixa pelos painéis laterais. As medidas aparecem na vista 3D e na [lista de corte](/pt-pt/funcionalidades/lista-de-corte/).
+
+## Prateleiras com DIVISÓRIO
+
+Com **DIVISÓRIO**, as **alturas exactas** de cada prateleira ficam no painel **DIVISÓRIOS**. Aí também edita o **lado esquerdo** ou **direito** em relação ao DIV.
+
+**Sem DIVISÓRIO**, a altura de cada prateleira define-se na **ficha de prateleiras**. Guia completo: [Prateleiras](/pt-pt/funcionalidades/prateleiras/).
 
 ## Largura do SEPARADOR fixo
 
@@ -5017,6 +5027,7 @@ Se ativar **«Gavetas embutidas na caixa»** e usar um **SEPARADOR**, as **gavet
 
 ## Onde vê a mudança
 
+- No painel DIVISÓRIOS: altura de cada prateleira e lado esquerdo/direito.
 - No editor principal, na vista 3D da caixa.
 - Na lista de corte, na linha do SEPARADOR ou DIVISÓRIO.
 - Nos ficheiros de produção, com os furos alinhados à profundidade actual.
@@ -5435,6 +5446,41 @@ Assim a ferragem não fica em cima do painel do SEPARADOR. Detalhe do SEPARADOR:
 
 ---
 
+## Prateleiras
+URL: https://pimo.info/pt-pt/funcionalidades/prateleiras/
+Prateleiras no PIMO PRO: altura de cada uma na ficha, ou no painel DIVISÓRIOS quando há DIV.
+
+# Prateleiras
+
+No PIMO PRO configura as **prateleiras** da caixa pela ficha de prateleiras (painel Móveis) e, quando há **DIVISÓRIO**, também pelo painel **DIVISÓRIOS**. As medidas aparecem na vista 3D e na [lista de corte](/pt-pt/funcionalidades/lista-de-corte/).
+
+## Altura de cada prateleira
+
+Pode **editar a altura** (centro vertical) de **cada prateleira**. Assim posiciona cada uma à medida do interior da caixa, em vez de aceitar só a distribuição automática.
+
+## Sem DIVISÓRIO
+
+**Sem DIVISÓRIO**, a **ficha de prateleiras** permite definir a **altura de cada uma**. Abra a configuração de prateleiras e ajuste os valores que precisa.
+
+## Com DIVISÓRIO
+
+**Com DIVISÓRIO**, as **alturas exactas** das prateleiras ficam no painel **DIVISÓRIOS**. Aí também pode escolher o **lado esquerdo** ou **direito** em relação ao DIV. Detalhe do DIV: [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
+
+## Folga nas prateleiras móveis
+
+A **folga de 1 mm por lado** aplica-se às **prateleiras móveis**. O SEPARADOR fixo usa a largura exacta do vão interno, sem essa folga.
+
+## Onde vê a mudança
+
+- Na ficha de prateleiras, quando a caixa não tem DIVISÓRIO.
+- No painel DIVISÓRIOS, quando a caixa tem DIV (altura e lado esquerdo/direito).
+- Na vista 3D da caixa.
+- Na lista de corte, nas linhas das prateleiras.
+
+## Relacionado
+
+---
+
 ## Relatório final
 URL: https://pimo.info/pt-pt/funcionalidades/relatorio-final/
 Relatório final do PIMO PRO: vista geométrica 3D, lista de caixas alinhada com as etiquetas, PDF profissional e painéis de produção após a ordem de trabalho.
@@ -5794,7 +5840,7 @@ No PIMO PRO escolhe o módulo no painel **Móveis**, confirma a configuração e
    Clique no módulo para abrir a janela de configuração com pré-visualização e dimensões. Os valores iniciais (prateleiras, gavetas, porta e pés) coincidem com o modelo do catálogo.
 
 3. **Configurar opções**  
-   Ajuste pés, tipo de porta, número de gavetas e prateleiras. Pode deixar zero gavetas ou sem porta: a configuração confirmada aplica-se só a este módulo e já não altera outro módulo selecionado por engano.
+   Ajuste pés, tipo de porta, número de gavetas e prateleiras. Na ficha de prateleiras pode definir a **altura de cada uma**. Se a caixa tiver **DIVISÓRIO**, as alturas exactas e o lado esquerdo/direito ficam no painel **DIVISÓRIOS**. Pode deixar zero gavetas ou sem porta: a configuração confirmada aplica-se só a este módulo e já não altera outro módulo selecionado por engano.
 
 4. **Adicionar ao projeto**  
    Clique em **+ Adicionar ao projeto**. Cada caixa nova aparece com **600×720×560 mm** (largura × altura × profundidade), com estrutura de **19 mm**, **ao lado** da anterior (em vez de aparecer por cima).
@@ -5829,6 +5875,10 @@ Com uma caixa selecionada, o painel **Dimensões da caixa** mostra:
 - A **altura mínima dos pés** é **40 mm**.
 - **Caixas ligadas a uma secção de outra caixa** ficam **sem pés**.
 - O aviso de **pés altos** **não aparece** com pés padrão (**100 mm**) em gavetas típicas. Só propõe um valor a reduzir quando a altura dos pés fica desproporcional.
+
+## Prateleiras
+
+Pode **editar a altura** de cada prateleira. **Sem DIVISÓRIO**, faça-o na **ficha de prateleiras**. **Com DIVISÓRIO**, as alturas exactas e o lado esquerdo ou direito ficam no painel **DIVISÓRIOS**. Ver [Prateleiras](/pt-pt/funcionalidades/prateleiras/).
 
 ## Divisórias e separadores
 
@@ -5941,7 +5991,7 @@ Exemplos reais gerados na aplicação, para reconhecer o que aparece no PDF:
    Divisória e separador com posição e orientação no desenho. 
  
 
-No editor e na lista de corte, o **SEPARADOR** fixo usa a largura exacta do vão interno (a folga de 1 mm por lado aplica-se só às prateleiras móveis). Ao mudar a profundidade de um SEPARADOR ou DIVISÓRIO, os furos acompanham a nova medida no 3D e nos ficheiros de produção. Ver [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
+No editor e na lista de corte, o **SEPARADOR** fixo usa a largura exacta do vão interno (a folga de 1 mm por lado aplica-se só às prateleiras móveis). Com **DIVISÓRIO**, as alturas exactas das prateleiras e o lado esquerdo/direito editam-se no painel **DIVISÓRIOS**. Ao mudar a profundidade de um SEPARADOR ou DIVISÓRIO, os furos acompanham a nova medida no 3D e nos ficheiros de produção. Ver [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/) e [Prateleiras](/pt-pt/funcionalidades/prateleiras/).
 
 ### Canto, caixa de forno e roupeiro
 

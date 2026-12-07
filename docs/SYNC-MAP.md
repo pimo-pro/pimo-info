@@ -223,13 +223,33 @@ DIVISÓRIO e SEPARADOR no editor (lista de corte e vista 3D). Só o que o utiliz
 | Criar caixa / editor | `/pt-pt/guias-utilizador/criar-caixa/`, `/pt-pt/funcionalidades/configurador-3d/` |
 | Desenho Técnico | `/pt-pt/guias-utilizador/desenho-tecnico/` (secção Divisória / separador) |
 | Botões | `data/buttons.js` (`divsep-add-div`, `divsep-add-sep`) |
-| Glossário | `data/glossary.js` (SEPARADOR, DIVISÓRIO) |
+| Glossário | `data/glossary.js` (SEPARADOR, DIVISÓRIO, Prateleira) |
+| Prateleiras | `/pt-pt/funcionalidades/prateleiras/` |
 | Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
 | Cobertura | `domain-div-sep` em `scripts/generate-coverage.cjs` |
 
-**Adicionado / alterado:** actualizar largura do SEPARADOR fixo (vão interno exacto), folga só em prateleiras móveis, furos que acompanham a profundidade, e dobradiças da porta a pelo menos 50 mm do SEPARADOR (ecrã e CNC); regenerar artefactos.  
+**Adicionado / alterado:** actualizar largura do SEPARADOR fixo (vão interno exacto), folga só em prateleiras móveis, furos que acompanham a profundidade, dobradiças da porta a pelo menos 50 mm do SEPARADOR (ecrã e CNC), e alturas de prateleiras / lado E-D no painel DIVISÓRIOS; regenerar artefactos.  
 **Removido:** marcar na página se DIV ou SEP deixar de existir; actualizar botões e cobertura.  
 **Ignorar:** detalhe interno de geometria DIV/SEP, caminhos de código, painéis de administração.
+
+---
+
+### `funcionalidades` (prateleiras)
+
+| O quê | Onde no pimo.info |
+|---|---|
+| Página canónica | `/pt-pt/funcionalidades/prateleiras/` → `pages/pt-pt/funcionalidades/prateleiras.mdx` |
+| Feature | `data/features.js` (`id: prateleiras`) |
+| DIVISÓRIOS (alturas com DIV) | `/pt-pt/funcionalidades/divisorias-e-separadores/` |
+| Criar caixa | `/pt-pt/guias-utilizador/criar-caixa/` |
+| Botões | `data/buttons.js` (`moveis-prateleiras`) |
+| Glossário | `data/glossary.js` (Prateleira, DIVISÓRIO) |
+| Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
+| Cobertura | `domain-shelves` em `scripts/generate-coverage.cjs` |
+
+**Adicionado / alterado:** altura editável de cada prateleira; sem DIV na ficha, com DIV no painel DIVISÓRIOS (inclui lado esquerdo/direito); regenerar artefactos.  
+**Removido:** marcar na página se a ficha ou o painel deixar de expor alturas; actualizar botões e cobertura.  
+**Ignorar:** detalhe interno de grelha/furação, caminhos de código.
 
 ---
 

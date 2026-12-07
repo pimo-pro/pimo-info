@@ -1,12 +1,12 @@
 # Matriz de cobertura PIMO PRO → pimo.info
 
-Gerado: 2026-12-07T17:54:42.317Z
+Gerado: 2026-12-07T18:06:38.586Z
 
-Total de itens: **67**
+Total de itens: **68**
 
 | Estado | Quantidade |
 |---|---|
-| coberto | 65 |
+| coberto | 66 |
 | em-desenvolvimento | 2 |
 
 | ID | Tipo | Nome | Página | Estado |
@@ -52,6 +52,7 @@ Total de itens: **67**
 | domain-materials | domain | Materiais | [/pt-pt/funcionalidades/materiais/](/pt-pt/funcionalidades/materiais/) | coberto |
 | domain-hardware | domain | Ferragens | [/pt-pt/funcionalidades/ferragens/](/pt-pt/funcionalidades/ferragens/) | coberto |
 | domain-doors-drawers | domain | Portas e gavetas | [/pt-pt/funcionalidades/portas-e-gavetas/](/pt-pt/funcionalidades/portas-e-gavetas/) | coberto |
+| domain-shelves | domain | Prateleiras | [/pt-pt/funcionalidades/prateleiras/](/pt-pt/funcionalidades/prateleiras/) | coberto |
 | domain-div-sep | domain | Divisórias e separadores | [/pt-pt/funcionalidades/divisorias-e-separadores/](/pt-pt/funcionalidades/divisorias-e-separadores/) | coberto |
 | domain-cutlist | domain | Lista de corte | [/pt-pt/funcionalidades/lista-de-corte/](/pt-pt/funcionalidades/lista-de-corte/) | coberto |
 | domain-nesting | domain | Nesting Fast/PRO | [/pt-pt/funcionalidades/nesting-fast-pro/](/pt-pt/funcionalidades/nesting-fast-pro/) | coberto |

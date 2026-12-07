@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:54:41.989Z",
+  "generatedAt": "2026-12-07T18:06:38.169Z",
   "items": [
     {
       "path": "/",
@@ -1063,7 +1063,7 @@
       "path": "/pt-pt/funcionalidades/divisorias-e-separadores/",
       "file": "pages/pt-pt/funcionalidades/divisorias-e-separadores.mdx",
       "title": "Divisórias e separadores",
-      "description": "DIVISÓRIO e SEPARADOR no PIMO PRO: vão interno exacto, furos que acompanham a profundidade, lista de corte e vista 3D.",
+      "description": "DIVISÓRIO e SEPARADOR no PIMO PRO: alturas de prateleiras no DIV, vão interno exacto e furos que acompanham a profundidade.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -1072,6 +1072,7 @@
         "divisoria"
       ],
       "related": [
+        "/pt-pt/funcionalidades/prateleiras/",
         "/pt-pt/funcionalidades/configurador-3d/",
         "/pt-pt/funcionalidades/lista-de-corte/",
         "/pt-pt/guias-utilizador/lista-de-corte/",
@@ -1359,6 +1360,29 @@
       "noindex": false
     },
     {
+      "path": "/pt-pt/funcionalidades/prateleiras/",
+      "file": "pages/pt-pt/funcionalidades/prateleiras.mdx",
+      "title": "Prateleiras",
+      "description": "Prateleiras no PIMO PRO: altura de cada uma na ficha, ou no painel DIVISÓRIOS quando há DIV.",
+      "author": "",
+      "category": "funcionalidade",
+      "tags": [
+        "funcionalidade",
+        "prateleiras"
+      ],
+      "related": [
+        "/pt-pt/funcionalidades/divisorias-e-separadores/",
+        "/pt-pt/funcionalidades/configurador-3d/",
+        "/pt-pt/guias-utilizador/criar-caixa/",
+        "/pt-pt/funcionalidades/lista-de-corte/",
+        "/pt-pt/glossario/"
+      ],
+      "lastUpdated": "2026-12-07",
+      "status": "implemented",
+      "draft": false,
+      "noindex": false
+    },
+    {
       "path": "/pt-pt/funcionalidades/relatorio-final/",
       "file": "pages/pt-pt/funcionalidades/relatorio-final.mdx",
       "title": "Relatório final",
@@ -1507,6 +1531,7 @@
       ],
       "related": [
         "/pt-pt/funcionalidades/configurador-3d/",
+        "/pt-pt/funcionalidades/prateleiras/",
         "/pt-pt/funcionalidades/divisorias-e-separadores/",
         "/pt-pt/guias-utilizador/mover-e-posicionar/",
         "/pt-pt/guias-utilizador/materiais/",

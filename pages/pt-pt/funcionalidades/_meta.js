@@ -6,7 +6,9 @@ export default {
   "configurador-3d": "Configurador 3D",
   materiais: "Materiais no PIMO PRO",
   "portas-e-gavetas": "Portas e Gavetas",
+  prateleiras: "Prateleiras",
   "divisorias-e-separadores": "Divisórias e separadores",
+
   "lista-de-corte": "Lista de Corte",
   "nesting-fast-pro": "Nesting Fast/PRO",
   "exportacao-tcn-drill-xml": "Exportação TCN/Drill XML",

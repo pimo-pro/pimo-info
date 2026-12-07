@@ -114,13 +114,29 @@ export const glossaryTerms = [
     term: "DIVISÓRIO",
     aliases: ["divisório", "divisoria", "DIV"],
     definition:
-      "Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede. Se alterar a profundidade, os furos no cima e no fundo acompanham a nova medida no 3D e nos ficheiros de produção.",
+      "Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede. Com DIVISÓRIO, as alturas exactas das prateleiras e o lado esquerdo/direito editam-se no painel DIVISÓRIOS. Se alterar a profundidade, os furos no cima e no fundo acompanham a nova medida no 3D e nos ficheiros de produção.",
     status: "implemented",
     relatedPaths: [
+      "/pt-pt/funcionalidades/divisorias-e-separadores/",
+      "/pt-pt/funcionalidades/prateleiras/",
+      "/pt-pt/guias-utilizador/criar-caixa/",
+    ],
+  },
+  {
+    id: "prateleira",
+    term: "Prateleira",
+    aliases: ["prateleiras", "prateleira móvel"],
+    definition:
+      "Painel horizontal no interior da caixa. Pode editar a altura (centro vertical) de cada uma. Sem DIVISÓRIO, a ficha de prateleiras define essas alturas; com DIVISÓRIO, as alturas exactas e o lado esquerdo/direito ficam no painel DIVISÓRIOS. Às prateleiras móveis aplica-se folga de 1 mm por lado.",
+    unit: "mm",
+    status: "implemented",
+    relatedPaths: [
+      "/pt-pt/funcionalidades/prateleiras/",
       "/pt-pt/funcionalidades/divisorias-e-separadores/",
       "/pt-pt/guias-utilizador/criar-caixa/",
     ],
   },
+
   {
     id: "nesting",
     term: "Nesting / Layout de Corte",

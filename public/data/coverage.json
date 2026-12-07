@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T17:54:42.317Z",
+  "generatedAt": "2026-12-07T18:06:38.586Z",
   "totals": {
-    "items": 67,
+    "items": 68,
     "byStatus": {
-      "coberto": 65,
+      "coberto": 66,
       "em-desenvolvimento": 2
     }
   },
@@ -394,13 +394,23 @@
       "pageExists": true
     },
     {
+      "id": "domain-shelves",
+      "kind": "domain",
+      "name": "Prateleiras",
+      "purpose": "Altura de cada prateleira; com DIV no painel DIVISÓRIOS (lado E/D)",
+      "page": "/pt-pt/funcionalidades/prateleiras/",
+      "status": "coberto",
+      "notes": "Sem DIV: ficha de prateleiras; com DIV: alturas exactas no painel DIVISÓRIOS (dez 2026)",
+      "pageExists": true
+    },
+    {
       "id": "domain-div-sep",
       "kind": "domain",
       "name": "Divisórias e separadores",
-      "purpose": "DIVISÓRIO e SEPARADOR; vão interno exacto; furos acompanham profundidade",
+      "purpose": "DIVISÓRIO e SEPARADOR; alturas de prateleiras no DIV; vão interno exacto; furos acompanham profundidade",
       "page": "/pt-pt/funcionalidades/divisorias-e-separadores/",
       "status": "coberto",
-      "notes": "Folga 1 mm só em prateleiras móveis; furos laterais/cima-fundo seguem profundidade no 3D e CNC (dez 2026)",
+      "notes": "Com DIV: alturas e lado E/D no painel DIVISÓRIOS; folga 1 mm só em prateleiras móveis; furos seguem profundidade (dez 2026)",
       "pageExists": true
     },
     {

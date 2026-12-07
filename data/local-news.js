@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07v",
+    title: "Altura de cada prateleira e lado no DIV",
+    description:
+      "Pode editar a altura de cada prateleira. Sem DIVISÓRIO, define na ficha de prateleiras. Com DIVISÓRIO, as alturas exactas e o lado esquerdo ou direito ficam no painel DIVISÓRIOS.",
+    publishedAt: "2026-12-08T09:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07u",
     title: "Pés: mínimo 40 mm, avisos e cotas A pés / A corpo",
     description:
@@ -14,6 +23,7 @@ export const localNewsEntries = [
     type: "fix",
     author: "Equipa PIMO",
   },
+
   {
     version: "2026-12-07t",
     title: "Gavetas embutidas na caixa",

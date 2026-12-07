@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:54:41.987Z",
+  "generatedAt": "2026-12-07T18:06:38.168Z",
   "areas": [
     {
       "id": "header",
@@ -3857,10 +3857,12 @@
       "shortcut": null,
       "area": "paineis-laterais",
       "location": "No painel Móveis (lado esquerdo)",
-      "action": "Abre configuração de prateleiras.",
-      "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+      "action": "Abre a ficha de prateleiras para definir quantidade e altura de cada uma.",
+      "effects": "Sem DIVISÓRIO, a altura de cada prateleira edita-se nesta ficha. Com DIVISÓRIO, as alturas exactas e o lado esquerdo/direito ficam no painel DIVISÓRIOS.",
       "featureIds": [
-        "configurador-3d"
+        "prateleiras",
+        "configurador-3d",
+        "divisorias-e-separadores"
       ]
     },
     {

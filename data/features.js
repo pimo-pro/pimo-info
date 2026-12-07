@@ -47,14 +47,24 @@ export const features = [
     tags: ["frentes", "regras", "dobradica"],
   },
   {
+    id: "prateleiras",
+    name: "Prateleiras",
+    summary:
+      "Altura editável de cada prateleira. Sem DIVISÓRIO define na ficha de prateleiras; com DIV as alturas exactas e o lado esquerdo/direito ficam no painel DIVISÓRIOS.",
+    status: "implemented",
+    canonicalPath: "/pt-pt/funcionalidades/prateleiras/",
+    guidePath: "/pt-pt/guias-utilizador/criar-caixa/",
+    tags: ["prateleiras", "altura", "divisoria"],
+  },
+  {
     id: "divisorias-e-separadores",
     name: "Divisórias e separadores",
     summary:
-      "DIVISÓRIO e SEPARADOR na caixa. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.",
+      "DIVISÓRIO e SEPARADOR na caixa. Com DIV, alturas exactas das prateleiras e lado esquerdo/direito no painel DIVISÓRIOS. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/divisorias-e-separadores/",
     guidePath: "/pt-pt/guias-utilizador/lista-de-corte/",
-    tags: ["divisoria", "separador", "cutlist", "furacao"],
+    tags: ["divisoria", "separador", "cutlist", "furacao", "prateleiras"],
   },
   {
     id: "lista-de-corte",

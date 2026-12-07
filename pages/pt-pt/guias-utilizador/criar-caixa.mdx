@@ -6,6 +6,7 @@ tags:
   - guia
 related:
   - /pt-pt/funcionalidades/configurador-3d/
+  - /pt-pt/funcionalidades/prateleiras/
   - /pt-pt/funcionalidades/divisorias-e-separadores/
   - /pt-pt/guias-utilizador/mover-e-posicionar/
   - /pt-pt/guias-utilizador/materiais/
@@ -14,6 +15,7 @@ related:
 lastUpdated: 2026-12-07
 status: implemented
 ---
+
 
 import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
 
@@ -30,7 +32,8 @@ No PIMO PRO escolhe o módulo no painel **Móveis**, confirma a configuração e
    Clique no módulo para abrir a janela de configuração com pré-visualização e dimensões. Os valores iniciais (prateleiras, gavetas, porta e pés) coincidem com o modelo do catálogo.
 
 3. **Configurar opções**  
-   Ajuste pés, tipo de porta, número de gavetas e prateleiras. Pode deixar zero gavetas ou sem porta: a configuração confirmada aplica-se só a este módulo e já não altera outro módulo selecionado por engano.
+   Ajuste pés, tipo de porta, número de gavetas e prateleiras. Na ficha de prateleiras pode definir a **altura de cada uma**. Se a caixa tiver **DIVISÓRIO**, as alturas exactas e o lado esquerdo/direito ficam no painel **DIVISÓRIOS**. Pode deixar zero gavetas ou sem porta: a configuração confirmada aplica-se só a este módulo e já não altera outro módulo selecionado por engano.
+
 
 4. **Adicionar ao projeto**  
    Clique em **+ Adicionar ao projeto**. Cada caixa nova aparece com **600×720×560 mm** (largura × altura × profundidade), com estrutura de **19 mm**, **ao lado** da anterior (em vez de aparecer por cima).
@@ -66,6 +69,10 @@ Com uma caixa selecionada, o painel **Dimensões da caixa** mostra:
 - **Caixas ligadas a uma secção de outra caixa** ficam **sem pés**.
 - O aviso de **pés altos** **não aparece** com pés padrão (**100 mm**) em gavetas típicas. Só propõe um valor a reduzir quando a altura dos pés fica desproporcional.
 
+## Prateleiras
+
+Pode **editar a altura** de cada prateleira. **Sem DIVISÓRIO**, faça-o na **ficha de prateleiras**. **Com DIVISÓRIO**, as alturas exactas e o lado esquerdo ou direito ficam no painel **DIVISÓRIOS**. Ver [Prateleiras](/pt-pt/funcionalidades/prateleiras/).
+
 ## Divisórias e separadores
 
 Nos painéis laterais da caixa pode **Adicionar DIVISÓRIO** ou **Adicionar SEPARADOR**. O SEPARADOR fixo usa a largura exacta do vão interno; a folga de 1 mm por lado fica só nas prateleiras móveis. Se alterar a profundidade, os furos nas laterais (ou cima/fundo) acompanham a peça no 3D e nos ficheiros de produção. Ver [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
@@ -89,8 +96,10 @@ Nomes exactos dos controlos: [Referência de botões](/pt-pt/referencia/botoes/)
 <RelatedLinks
   items={[
     { href: "/pt-pt/funcionalidades/configurador-3d/", label: "Configurador 3D" },
+    { href: "/pt-pt/funcionalidades/prateleiras/", label: "Prateleiras" },
     { href: "/pt-pt/funcionalidades/divisorias-e-separadores/", label: "Divisórias e separadores" },
     { href: "/pt-pt/funcionalidades/orcamentos/", label: "Orçamentos" },
+
     { href: "/pt-pt/guias-utilizador/mover-e-posicionar/", label: "Mover e posicionar" },
     { href: "/pt-pt/guias-utilizador/materiais/", label: "Materiais" },
     { href: "/pt-pt/referencia/botoes/#area-navegacao-lateral", label: "Botões laterais" },
