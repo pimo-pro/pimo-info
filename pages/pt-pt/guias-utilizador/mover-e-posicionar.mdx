@@ -1,6 +1,6 @@
 ---
 title: "Mover e Posicionar"
-description: "Mova, rode e alinhe módulos no workspace 3D do PIMO PRO: gizmo Mover, seta Y para elevar, pés no chão e empilhamento."
+description: "Mova, rode e alinhe módulos no workspace 3D do PIMO PRO: alinhamento com distância em mm, menu de contexto e seta Y."
 category: guia
 tags:
   - guia
@@ -22,12 +22,12 @@ Antes do cálculo final, organize os módulos no espaço 3D do PIMO PRO. Um layo
 
 ## O que faz este guia
 
-Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para elevar, alinhar frentes e corrigir o posicionamento automático. Complementa [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) (adicionar módulos) e [Atalhos](/pt-pt/guias-utilizador/atalhos-teclado/) (teclas).
+Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para elevar, alinhar peças (com distância em milímetros) e corrigir o posicionamento automático. Complementa [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) (adicionar módulos) e [Atalhos](/pt-pt/guias-utilizador/atalhos-teclado/) (teclas).
 
 ## Passo a passo
 
 1. **Selecionar (`S`)**  
-   Clique no módulo ou prima `S` e escolha o móvel. A seleção mostra as propriedades no painel.
+   Clique no módulo ou prima `S` e escolha o móvel. A seleção mostra as propriedades no painel. `Ctrl + clique` permite seleção múltipla.
 
 2. **Mover (`M`)**  
    Prima `M` para ativar a translação. Aparece o gizmo com setas: eixos no plano (lateral e profundidade) e a seta **Y** para a altura.
@@ -35,11 +35,11 @@ Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para ele
 3. **Rodar (`R`)**  
    Prima `R` para rodar em torno do eixo vertical. Útil em cantos e mudanças de parede.
 
-4. **Alinhar pela frente**  
-   No menu de contexto (botão direito), use o alinhamento da frente ao módulo vizinho quando quiser uma linha contínua de frentes.
+4. **Alinhar**  
+   No menu de contexto (botão direito), escolha o alinhamento (por exemplo pela frente). Com **várias peças selecionadas**, o menu também oferece a opção de alinhar. Ao alinhar, o PIMO PRO mostra a **distância em milímetros**.
 
 5. **Ajuste fino**  
-   As setas do teclado movem a caixa selecionada em passos. `Ctrl + clique` permite seleção múltipla.
+   As setas do teclado movem a caixa selecionada em passos.
 
 6. **Auto-posicionamento**  
    Módulos novos entram lado a lado quando não há outro selecionado. Corrija manualmente se o vão ou o canto pedirem outra composição.
@@ -54,12 +54,18 @@ Com **Mover** ativo, a seta **Y** controla a elevação da caixa:
 
 Use isto para colocar um módulo na parede, empilhar sobre outro ou subir um módulo de chão depois de o libertar.
 
+## Alinhamento inteligente
+
+Ao alinhar peças no editor 3D, vê a **distância em milímetros** entre elas. Assim confirma o vão antes de gerar o design.
+
+Com várias peças selecionadas (`Ctrl + clique`), o **menu de contexto** (botão direito) inclui a opção de **alinhar**, para ajustar o grupo de uma vez.
+
 ## Onde está no ecrã
 
 - Ferramentas de seleção/mover/rodar: viewport 3D e atalhos.
 - Gizmo de mover (incluindo seta Y): sobre a caixa selecionada com `M` ativo.
 - Pés: cartão / opções da caixa no painel.
-- Alinhamentos e duplicar: **botão direito** sobre o módulo.
+- Alinhamentos (também com seleção múltipla) e duplicar: **botão direito** sobre o módulo.
 - Câmara: `Home` repõe a vista; orbitar com o rato conforme os controlos do viewport.
 - Avisos de colisão ou layout: painéis de apoio do workspace quando existem.
 
@@ -76,6 +82,7 @@ Se mover módulos depois de gerar, volte a gerar antes de exportar para produç�
 
 - Trabalhe módulo a módulo: selecione, mova, confirme, só depois passe ao seguinte.
 - Em cantos, rode primeiro (`R`) e só depois ajuste a distância à parede.
+- Na seleção múltipla, use o botão direito e a opção de alinhar; confirme a distância em mm.
 - Para armários de parede ou empilhar, use a seta Y sem desligar pés em caixas que já estão livres do chão.
 - Em caixas de chão com pés, um primeiro arrasto em Y liberta a altura; a posição fica guardada.
 - `Escape` cancela a seleção se estiver «preso» numa ferramenta.

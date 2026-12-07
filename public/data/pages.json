@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:54:00.554Z",
+  "generatedAt": "2026-12-07T15:12:30.366Z",
   "items": [
     {
       "path": "/",
@@ -1638,7 +1638,7 @@
       "path": "/pt-pt/guias-utilizador/mover-e-posicionar/",
       "file": "pages/pt-pt/guias-utilizador/mover-e-posicionar.mdx",
       "title": "Mover e Posicionar",
-      "description": "Mova, rode e alinhe módulos no workspace 3D do PIMO PRO: gizmo Mover, seta Y para elevar, pés no chão e empilhamento.",
+      "description": "Mova, rode e alinhe módulos no workspace 3D do PIMO PRO: alinhamento com distância em mm, menu de contexto e seta Y.",
       "author": "",
       "category": "guia",
       "tags": [

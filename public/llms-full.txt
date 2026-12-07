@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T14:54:00.556Z
+Generated: 2026-12-07T15:12:30.367Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -87,7 +87,7 @@ Locale: pt-PT
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
 
 ## Features
-- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: sombras mais leves, painéis que fecham em ecrãs estreitos, zoom suave, altura corpo/pés/total, aviso sem WebGL e 404 real se a página faltar.
+- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: alinhamento com distância em mm, menu de contexto com seleção múltipla, arranque mais leve, sombras leves e página «não encontrada» se o endereço faltar.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, com espessura e custo. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Portas e gavetas são mutuamente exclusivas na mesma caixa.
 - Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D.
@@ -1180,16 +1180,16 @@ features: configurador-3d
 ## Button: Alinhamento
 area: menu-contexto
 location: No menu de contexto (clique direito no modelo 3D)
-action: Ação de menu de contexto (label canónica no ContextMenuEngine).
-effects: Depende do alvo (caixa, porta, gaveta, remate, sala, multi-seleção).
+action: Abre as opções de alinhamento. Também disponível com várias peças selecionadas.
+effects: Alinha as peças escolhidas e mostra a distância em milímetros.
 shortcut: -
 features: configurador-3d
 
 ## Button: Alinhamento e Encaixe Inteligente (Smart Align & Snap)
 area: menu-contexto
 location: No menu de contexto (clique direito no modelo 3D)
-action: Ação de menu de contexto (label canónica no ContextMenuEngine).
-effects: Depende do alvo (caixa, porta, gaveta, remate, sala, multi-seleção).
+action: Alinha e encaixa peças com feedback da distância em milímetros.
+effects: Com seleção múltipla, o menu oferece alinhar. A distância entre peças aparece em mm.
 shortcut: -
 features: configurador-3d
 
@@ -4701,7 +4701,8 @@ Permite selecionar módulos, configurar dimensões/opções e organizar o layout
  
     Fluxo orientado a produção  Os módulos entram como placeholders e são calculados em bloco com «Gerar Design 3D». Sem outro selecionado, o novo alinha-se ao lado dos existentes.  
     Movimento e rotação direta  Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Caixas de chão com pés ficam assentes por omissão. O zoom com a roda do rato fica mais suave.  
-    Visualização operacional  Feedback de layout e composição antes de avançar para cutlist/nesting. Sombras mais leves no visualizador 3D para a vista ficar mais fluida.  
+    Visualização operacional  Feedback de layout e composição antes de avançar para cutlist/nesting. Sombras mais leves e arranque mais rápido do editor.  
+    Alinhamento com distância  Ao alinhar peças, vê a distância em milímetros. Com várias peças selecionadas, o menu de contexto oferece alinhar.  
  
 
  
@@ -4742,9 +4743,13 @@ Se o dispositivo ou o browser não tiver WebGL, o PIMO PRO mostra uma mensagem c
 
 Se a memória local do browser encher, surge um aviso. O trabalho pode deixar de gravar neste dispositivo até libertar espaço ou exportar o projeto.
 
+## Arranque mais leve
+
+O editor 3D do PIMO PRO arranca de forma mais leve e rápida. Áreas que não está a usar só abrem quando as escolhe, para o primeiro ecrã responder mais depressa.
+
 ## Páginas em falta
 
-Se abrir um endereço que não existe na aplicação, o PIMO PRO mostra uma página **404** real («Página não encontrada»), com ligação para voltar ao início.
+Se abrir um endereço que não existe na aplicação, o PIMO PRO mostra uma página **«não encontrada»** (404), com ligação para voltar ao início. Já **não** o envia automaticamente de volta ao início sem explicar o que aconteceu.
 
 ## Erro inesperado no espaço de trabalho
 
@@ -5519,6 +5524,8 @@ Esta lista segue os atalhos reais da ajuda e do catálogo de controlos da aplica
 
 Com o rato sobre um módulo, o **botão direito** abre o menu de contexto. É a via mais rápida para duplicar, renomear, bloquear, alinhar, alterar material ou remover. Combine com `S` para garantir a seleção certa antes de abrir o menu.
 
+Com **várias peças selecionadas** (`Ctrl + clique`), o menu também oferece a opção de **alinhar**. Ao alinhar, a distância aparece em **milímetros**.
+
 ## Nesting
 
 No ecrã de nesting, os atalhos mudam de papel:
@@ -6111,7 +6118,7 @@ Guia relacionado: [Atalhos de teclado](/pt-pt/guias-utilizador/atalhos-teclado/)
 
 ## Mover e Posicionar
 URL: https://pimo.info/pt-pt/guias-utilizador/mover-e-posicionar/
-Mova, rode e alinhe módulos no workspace 3D do PIMO PRO: gizmo Mover, seta Y para elevar, pés no chão e empilhamento.
+Mova, rode e alinhe módulos no workspace 3D do PIMO PRO: alinhamento com distância em mm, menu de contexto e seta Y.
 
 # Mover, rodar e posicionar módulos no workspace
 
@@ -6119,12 +6126,12 @@ Antes do cálculo final, organize os módulos no espaço 3D do PIMO PRO. Um layo
 
 ## O que faz este guia
 
-Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para elevar, alinhar frentes e corrigir o posicionamento automático. Complementa [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) (adicionar módulos) e [Atalhos](/pt-pt/guias-utilizador/atalhos-teclado/) (teclas).
+Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para elevar, alinhar peças (com distância em milímetros) e corrigir o posicionamento automático. Complementa [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) (adicionar módulos) e [Atalhos](/pt-pt/guias-utilizador/atalhos-teclado/) (teclas).
 
 ## Passo a passo
 
 1. **Selecionar (`S`)**  
-   Clique no módulo ou prima `S` e escolha o móvel. A seleção mostra as propriedades no painel.
+   Clique no módulo ou prima `S` e escolha o móvel. A seleção mostra as propriedades no painel. `Ctrl + clique` permite seleção múltipla.
 
 2. **Mover (`M`)**  
    Prima `M` para ativar a translação. Aparece o gizmo com setas: eixos no plano (lateral e profundidade) e a seta **Y** para a altura.
@@ -6132,11 +6139,11 @@ Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para ele
 3. **Rodar (`R`)**  
    Prima `R` para rodar em torno do eixo vertical. Útil em cantos e mudanças de parede.
 
-4. **Alinhar pela frente**  
-   No menu de contexto (botão direito), use o alinhamento da frente ao módulo vizinho quando quiser uma linha contínua de frentes.
+4. **Alinhar**  
+   No menu de contexto (botão direito), escolha o alinhamento (por exemplo pela frente). Com **várias peças selecionadas**, o menu também oferece a opção de alinhar. Ao alinhar, o PIMO PRO mostra a **distância em milímetros**.
 
 5. **Ajuste fino**  
-   As setas do teclado movem a caixa selecionada em passos. `Ctrl + clique` permite seleção múltipla.
+   As setas do teclado movem a caixa selecionada em passos.
 
 6. **Auto-posicionamento**  
    Módulos novos entram lado a lado quando não há outro selecionado. Corrija manualmente se o vão ou o canto pedirem outra composição.
@@ -6151,12 +6158,18 @@ Com **Mover** ativo, a seta **Y** controla a elevação da caixa:
 
 Use isto para colocar um módulo na parede, empilhar sobre outro ou subir um módulo de chão depois de o libertar.
 
+## Alinhamento inteligente
+
+Ao alinhar peças no editor 3D, vê a **distância em milímetros** entre elas. Assim confirma o vão antes de gerar o design.
+
+Com várias peças selecionadas (`Ctrl + clique`), o **menu de contexto** (botão direito) inclui a opção de **alinhar**, para ajustar o grupo de uma vez.
+
 ## Onde está no ecrã
 
 - Ferramentas de seleção/mover/rodar: viewport 3D e atalhos.
 - Gizmo de mover (incluindo seta Y): sobre a caixa selecionada com `M` ativo.
 - Pés: cartão / opções da caixa no painel.
-- Alinhamentos e duplicar: **botão direito** sobre o módulo.
+- Alinhamentos (também com seleção múltipla) e duplicar: **botão direito** sobre o módulo.
 - Câmara: `Home` repõe a vista; orbitar com o rato conforme os controlos do viewport.
 - Avisos de colisão ou layout: painéis de apoio do workspace quando existem.
 
@@ -6173,6 +6186,7 @@ Se mover módulos depois de gerar, volte a gerar antes de exportar para produç�
 
 - Trabalhe módulo a módulo: selecione, mova, confirme, só depois passe ao seguinte.
 - Em cantos, rode primeiro (`R`) e só depois ajuste a distância à parede.
+- Na seleção múltipla, use o botão direito e a opção de alinhar; confirme a distância em mm.
 - Para armários de parede ou empilhar, use a seta Y sem desligar pés em caixas que já estão livres do chão.
 - Em caixas de chão com pés, um primeiro arrasto em Y liberta a altura; a posição fica guardada.
 - `Escape` cancela a seleção se estiver «preso» numa ferramenta.
@@ -6836,7 +6850,7 @@ Se a memória local do browser encher, surge um aviso. O trabalho pode deixar de
 
 ## O que vejo se o endereço não existir?
 
-Se abrir um endereço que não existe na aplicação, aparece uma página **404** («Página não encontrada») com ligação para voltar ao início.
+Se abrir um endereço que não existe na aplicação, aparece uma página **«não encontrada»** (404) com ligação para voltar ao início. Já não volta sozinho ao ecrã inicial sem essa página.
 
 ## Posso mudar o idioma da aplicação?
 
@@ -6899,6 +6913,10 @@ Em ecrãs de detalhe do projeto use o botão **Abrir no editor 3D** para ir ao c
 ## Como elevo uma caixa no viewer 3D?
 
 Com a ferramenta **Mover** (`M`), use a seta **Y** do gizmo. Caixas sem pés ou já libertadas do chão sobem de imediato (armários de parede e empilhamento). Caixas de chão com pés ficam assentes por omissão; ao arrastar Y libertam a altura e guardam a posição. Também pode desativar os pés no cartão da caixa. Guia: [Mover e posicionar](/pt-pt/guias-utilizador/mover-e-posicionar/).
+
+## Como alinhar várias peças de uma vez?
+
+Selecione várias peças com `Ctrl + clique` e use o **menu de contexto** (botão direito): aparece a opção de alinhar. Ao alinhar, a distância mostra-se em **milímetros**. Guia: [Mover e posicionar](/pt-pt/guias-utilizador/mover-e-posicionar/).
 
 ## Como peço um orçamento?
 
@@ -7001,7 +7019,7 @@ Guia: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/). Funcionalidade: [Conf
 ## 4) Organizar no workspace
 
 1. Selecione módulos e ajuste posição com **M** (mover) e **R** (rodar).
-2. Use alinhamento por menu de contexto (botão direito) quando necessário.
+2. Use alinhamento por menu de contexto (botão direito) quando necessário; com várias peças selecionadas o menu oferece alinhar e mostra a distância em milímetros.
 3. Verifique colisões e avisos no painel de layout.
 
 Guia: [Mover e posicionar](/pt-pt/guias-utilizador/mover-e-posicionar/).

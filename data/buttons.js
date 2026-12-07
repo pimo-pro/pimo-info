@@ -1759,8 +1759,8 @@ export const buttons = [
     "shortcut": null,
     "area": "menu-contexto",
     "location": "No menu de contexto (clique direito no modelo 3D)",
-    "action": "Ação de menu de contexto (label canónica no ContextMenuEngine).",
-    "effects": "Depende do alvo (caixa, porta, gaveta, remate, sala, multi-seleção).",
+    "action": "Abre as opções de alinhamento. Também disponível com várias peças selecionadas.",
+    "effects": "Alinha as peças escolhidas e mostra a distância em milímetros.",
     "featureIds": [
       "configurador-3d"
     ]
@@ -1773,8 +1773,8 @@ export const buttons = [
     "shortcut": null,
     "area": "menu-contexto",
     "location": "No menu de contexto (clique direito no modelo 3D)",
-    "action": "Ação de menu de contexto (label canónica no ContextMenuEngine).",
-    "effects": "Depende do alvo (caixa, porta, gaveta, remate, sala, multi-seleção).",
+    "action": "Alinha e encaixa peças com feedback da distância em milímetros.",
+    "effects": "Com seleção múltipla, o menu oferece alinhar. A distância entre peças aparece em mm.",
     "featureIds": [
       "configurador-3d"
     ]

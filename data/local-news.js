@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07g",
+    title: "Alinhamento em mm, menu com várias peças e arranque mais rápido",
+    description:
+      "Ao alinhar peças no editor 3D, a distância aparece em milímetros. Com várias peças selecionadas, o menu de contexto oferece alinhar. Endereços inexistentes mostram uma página «não encontrada» em vez de voltar ao início sem aviso. O editor arranca mais leve e rápido.",
+    publishedAt: "2026-12-07T19:00:00.000Z",
+    type: "update",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07f",
     title: "Importar envio, painéis estreitos, sombras e permissão ao gravar",
     description:
