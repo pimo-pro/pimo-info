@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07m",
+    title: "Escolha o número de dobradiças por porta",
+    description:
+      "No card Portas, no detalhe de cada porta, pode escolher de 2 a 7 dobradiças ou Automático (Regras da Porta). A distribuição evita os separadores, com folga de 50 mm.",
+    publishedAt: "2026-12-08T00:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07l",
     title: "Sessão estável enquanto trabalha",
     description:

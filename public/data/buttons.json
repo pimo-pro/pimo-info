@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:32:04.003Z",
+  "generatedAt": "2026-12-07T16:42:26.297Z",
   "areas": [
     {
       "id": "header",
@@ -62,7 +62,7 @@
       "name": "Atalhos de teclado"
     }
   ],
-  "count": 305,
+  "count": 306,
   "items": [
     {
       "id": "kbd-history-h",
@@ -3492,6 +3492,22 @@
       "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
       "featureIds": [
         "portas-e-gavetas"
+      ]
+    },
+    {
+      "id": "portas-num-dobradicas",
+      "label": "Número de dobradiças",
+      "iconName": "furniture",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "Na página principal, no card Portas, no detalhe de cada porta",
+      "action": "Escolhe o número de dobradiças (2 a 7) ou Automático.",
+      "effects": "Com Automático, seguem as Regras da Porta. A distribuição evita os separadores com folga de 50 mm.",
+      "featureIds": [
+        "portas-e-gavetas",
+        "ferragens",
+        "divisorias-e-separadores"
       ]
     },
     {

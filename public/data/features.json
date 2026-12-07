@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:32:04.003Z",
+  "generatedAt": "2026-12-07T16:42:26.296Z",
   "items": [
     {
       "id": "configurador-3d",
@@ -28,7 +28,7 @@
     {
       "id": "portas-e-gavetas",
       "name": "Portas e Gavetas",
-      "summary": "Frentes com regras industriais. Se a dobradiça da porta coincidir com um SEPARADOR, sobe ou desce para ficar pelo menos a 50 mm do separador (ecrã e furação CNC).",
+      "summary": "Frentes com regras industriais. No detalhe de cada porta escolhe 2 a 7 dobradiças ou Automático; a distribuição evita separadores com folga de 50 mm.",
       "status": "implemented",
       "canonicalPath": "/pt-pt/funcionalidades/portas-e-gavetas/",
       "guidePath": "/pt-pt/guias-utilizador/portas-e-gavetas/",

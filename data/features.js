@@ -40,7 +40,7 @@ export const features = [
     id: "portas-e-gavetas",
     name: "Portas e Gavetas",
     summary:
-      "Frentes com regras industriais. Se a dobradiça da porta coincidir com um SEPARADOR, sobe ou desce para ficar pelo menos a 50 mm do separador (ecrã e furação CNC).",
+      "Frentes com regras industriais. No detalhe de cada porta escolhe 2 a 7 dobradiças ou Automático; a distribuição evita separadores com folga de 50 mm.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/portas-e-gavetas/",
     guidePath: "/pt-pt/guias-utilizador/portas-e-gavetas/",

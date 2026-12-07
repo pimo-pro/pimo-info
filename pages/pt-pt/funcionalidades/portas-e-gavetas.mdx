@@ -36,7 +36,8 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
   <li><strong>Regras automáticas</strong><p>Portas e gavetas são mutuamente exclusivas no mesmo módulo.</p></li>
   <li><strong>Animação de abertura</strong><p>Permite validar interferências com módulos vizinhos antes de exportar.</p></li>
   <li><strong>Ferragens derivadas</strong><p>Dobradiças/corrediças entram no cálculo conforme configuração ativa.</p></li>
-  <li><strong>Dobradiça e SEPARADOR</strong><p>Se a dobradiça coincidir com um SEPARADOR, sobe ou desce sozinha para ficar pelo menos a 50 mm do separador.</p></li>
+  <li><strong>Número de dobradiças</strong><p>No detalhe de cada porta escolhe de 2 a 7 dobradiças, ou Automático (Regras da Porta).</p></li>
+  <li><strong>Dobradiça e SEPARADOR</strong><p>A distribuição evita os separadores, com folga de 50 mm. Se coincidir, a dobradiça sobe ou desce sozinha.</p></li>
 </section>
 
 <AnimatedHotspotImage
@@ -53,13 +54,18 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
   items={[
     { title: "Posso ter porta e gavetas ao mesmo tempo?", text: "Não na mesma caixa. O sistema remove a porta ao ativar gavetas, preservando as regras industriais definidas." },
     { title: "Para que serve a animação de porta?", text: "Para verificar colisão/folga em contexto real de layout antes de gerar ficheiros técnicos." },
-    { title: "O que acontece se a dobradiça coincidir com um SEPARADOR?", text: "A dobradiça sobe ou desce automaticamente para ficar pelo menos a 50 mm do SEPARADOR. Vê a posição no ecrã e a mesma regra entra na furação CNC." },
+    { title: "O que acontece se a dobradiça coincidir com um SEPARADOR?", text: "A distribuição evita os separadores com folga de 50 mm. Se ainda assim coincidir, a dobradiça sobe ou desce automaticamente. Vê a posição no ecrã e a mesma regra entra na furação CNC." },
+    { title: "Posso escolher quantas dobradiças tem a porta?", text: "Sim. No detalhe de cada porta, no card Portas, escolha de 2 a 7 dobradiças ou Automático, que segue as Regras da Porta." },
   ]}
 />
 
+## Número de dobradiças
+
+Na página principal, no **card Portas**, abra o detalhe de cada porta. Pode escolher o **número de dobradiças** de **2 a 7**, ou deixar em **Automático**, que continua a seguir as **Regras da Porta**.
+
 ## Dobradiças e SEPARADOR
 
-Quando uma dobradiça da porta **coincide com um SEPARADOR**, o PIMO PRO **sobe ou desce** a dobradiça automaticamente para ficar **pelo menos a 50 mm** do separador. Isto aplica-se:
+A distribuição das dobradiças **evita os separadores**, com uma **folga de 50 mm**. Se uma dobradiça ainda assim **coincidir com um SEPARADOR**, o PIMO PRO **sobe ou desce** a dobradiça automaticamente para respeitar essa distância. Isto aplica-se:
 
 - ao que vê no ecrã 3D;
 - à **furação CNC** gerada para produção.

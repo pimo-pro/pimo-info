@@ -3515,6 +3515,22 @@ export const buttons = [
     ]
   },
   {
+    "id": "portas-num-dobradicas",
+    "label": "Número de dobradiças",
+    "iconName": "furniture",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "Na página principal, no card Portas, no detalhe de cada porta",
+    "action": "Escolhe o número de dobradiças (2 a 7) ou Automático.",
+    "effects": "Com Automático, seguem as Regras da Porta. A distribuição evita os separadores com folga de 50 mm.",
+    "featureIds": [
+      "portas-e-gavetas",
+      "ferragens",
+      "divisorias-e-separadores"
+    ]
+  },
+  {
     "id": "projects-guardar-nome",
     "label": "Guardar",
     "iconName": "projects",
