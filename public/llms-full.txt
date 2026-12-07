@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T12:31:52.186Z
+Generated: 2026-12-07T13:08:17.672Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -86,7 +86,7 @@ Locale: pt-PT
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
 
 ## Features
-- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D, com aviso se o visualizador não carregar e recuperação se houver erro inesperado.
+- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D, com gizmo Mover (seta Y para elevar), aviso se o visualizador não carregar e recuperação se houver erro inesperado.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, com espessura e custo. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Portas e gavetas são mutuamente exclusivas na mesma caixa.
 - Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D.
@@ -1003,9 +1003,9 @@ features: configurador-3d
 ## Button: Mover
 area: ferramentas-3d
 location: Na barra superior, ferramentas 3D
-action: Ativa a ferramenta 3D «Mover» (evento).
-effects: Define a ferramenta ativa do viewer para move.
-shortcut: -
+action: Ativa a ferramenta 3D «Mover» e o gizmo de translação (incluindo a seta Y).
+effects: Move no plano e em altura. A seta Y eleva caixas sem pés ou já libertadas do chão; caixas de chão com pés ficam assentes até arrastar Y (a posição fica guardada). Desativar os pés no cartão da caixa continua a funcionar.
+shortcut: M
 features: configurador-3d
 
 ## Button: Rodar
@@ -4683,7 +4683,7 @@ Permite selecionar módulos, configurar dimensões/opções e organizar o layout
 
  
     Fluxo orientado a produção  Os módulos entram como placeholders e são calculados em bloco com «Gerar Design 3D». Sem outro selecionado, o novo alinha-se ao lado dos existentes.  
-    Movimento e rotação direta  Ferramentas `S`, `M`, `R` e alinhamento por contexto para ajuste rápido.  
+    Movimento e rotação direta  Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Caixas de chão com pés ficam assentes por omissão.  
     Visualização operacional  Feedback de layout e composição antes de avançar para cutlist/nesting.  
  
 
@@ -5442,7 +5442,7 @@ Esta lista segue os atalhos reais da ajuda e do catálogo de controlos da aplica
 | Tecla | Ação |
 | --- | --- |
 | `S` | Selecionar módulo. Clique no móvel para ver propriedades. |
-| `M` | Mover (translação). Arraste nos eixos horizontais do plano. |
+| `M` | Mover (translação). Arraste nos eixos do plano e na seta Y para elevar (caixas sem pés ou já libertadas do chão; com pés, o primeiro arrasto Y liberta a altura). |
 | `R` | Rodar em torno do eixo vertical. |
 | `D` | Mostrar ou ocultar cotas do módulo (largura, altura e profundidade em centímetros). |
 | `G` | Mostrar ou ocultar a grelha do chão. |
@@ -6010,7 +6010,7 @@ Guia relacionado: [Atalhos de teclado](/pt-pt/guias-utilizador/atalhos-teclado/)
 
 ## Mover e Posicionar
 URL: https://pimo.info/pt-pt/guias-utilizador/mover-e-posicionar/
-Mova, rode e alinhe módulos no workspace 3D do PIMO PRO com atalhos S, M e R, setas do teclado e o menu de contexto do rato.
+Mova, rode e alinhe módulos no workspace 3D do PIMO PRO: gizmo Mover, seta Y para elevar, pés no chão e empilhamento.
 
 # Mover, rodar e posicionar módulos no workspace
 
@@ -6018,7 +6018,7 @@ Antes do cálculo final, organize os módulos no espaço 3D do PIMO PRO. Um layo
 
 ## O que faz este guia
 
-Explica como selecionar, mover e rodar módulos, alinhar frentes e corrigir o posicionamento automático. Complementa [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) (adicionar módulos) e [Atalhos](/pt-pt/guias-utilizador/atalhos-teclado/) (teclas).
+Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para elevar, alinhar frentes e corrigir o posicionamento automático. Complementa [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) (adicionar módulos) e [Atalhos](/pt-pt/guias-utilizador/atalhos-teclado/) (teclas).
 
 ## Passo a passo
 
@@ -6026,7 +6026,7 @@ Explica como selecionar, mover e rodar módulos, alinhar frentes e corrigir o po
    Clique no módulo ou prima `S` e escolha o móvel. A seleção mostra as propriedades no painel.
 
 2. **Mover (`M`)**  
-   Prima `M` para ativar a translação. Desloque no plano: o eixo horizontal move lateralmente e o de profundidade afasta ou aproxima da câmara/parede conforme a vista.
+   Prima `M` para ativar a translação. Aparece o gizmo com setas: eixos no plano (lateral e profundidade) e a seta **Y** para a altura.
 
 3. **Rodar (`R`)**  
    Prima `R` para rodar em torno do eixo vertical. Útil em cantos e mudanças de parede.
@@ -6040,9 +6040,21 @@ Explica como selecionar, mover e rodar módulos, alinhar frentes e corrigir o po
 6. **Auto-posicionamento**  
    Módulos novos entram lado a lado quando não há outro selecionado. Corrija manualmente se o vão ou o canto pedirem outra composição.
 
+## Seta Y do gizmo (altura)
+
+Com **Mover** ativo, a seta **Y** controla a elevação da caixa:
+
+- **Caixas sem pés** ou **já libertadas do chão** (por exemplo armários de parede e empilhamento): a seta Y eleva ou desce a caixa de imediato.
+- **Caixas de chão com pés**: ficam **assentes no chão por omissão**. Ao arrastar a seta Y, libertam a altura e o PIMO PRO guarda essa posição.
+- **Desativar os pés** no cartão da caixa continua a funcionar: a caixa deixa de ficar presa ao chão pelos pés e pode subir com a seta Y.
+
+Use isto para colocar um módulo na parede, empilhar sobre outro ou subir um módulo de chão depois de o libertar.
+
 ## Onde está no ecrã
 
 - Ferramentas de seleção/mover/rodar: viewport 3D e atalhos.
+- Gizmo de mover (incluindo seta Y): sobre a caixa selecionada com `M` ativo.
+- Pés: cartão / opções da caixa no painel.
 - Alinhamentos e duplicar: **botão direito** sobre o módulo.
 - Câmara: `Home` repõe a vista; orbitar com o rato conforme os controlos do viewport.
 - Avisos de colisão ou layout: painéis de apoio do workspace quando existem.
@@ -6060,12 +6072,15 @@ Se mover módulos depois de gerar, volte a gerar antes de exportar para produç�
 
 - Trabalhe módulo a módulo: selecione, mova, confirme, só depois passe ao seguinte.
 - Em cantos, rode primeiro (`R`) e só depois ajuste a distância à parede.
+- Para armários de parede ou empilhar, use a seta Y sem desligar pés em caixas que já estão livres do chão.
+- Em caixas de chão com pés, um primeiro arrasto em Y liberta a altura; a posição fica guardada.
 - `Escape` cancela a seleção se estiver «preso» numa ferramenta.
 - `Ctrl + Z` desfaz um movimento errado.
 
 ## Erros comuns
 
 - Mover sem ter o módulo certo selecionado.
+- Esperar que uma caixa de chão com pés suba sem arrastar Y (por omissão fica assente).
 - Exportar após rearranjar o layout sem gerar de novo o design 3D.
 - Ignorar avisos de colisão e descobrir sobreposição só na obra.
 - Rodar em excesso e ficar com a frente do módulo virada para a parede sem perceber.
@@ -6755,6 +6770,10 @@ Se a conta atual não tiver acesso a esse projeto, o rascunho local deixa de abr
 ## Como abro um projeto no editor 3D?
 
 Em ecrãs de detalhe do projeto use o botão **Abrir no editor 3D** para ir ao configurador na página inicial. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+
+## Como elevo uma caixa no viewer 3D?
+
+Com a ferramenta **Mover** (`M`), use a seta **Y** do gizmo. Caixas sem pés ou já libertadas do chão sobem de imediato (armários de parede e empilhamento). Caixas de chão com pés ficam assentes por omissão; ao arrastar Y libertam a altura e guardam a posição. Também pode desativar os pés no cartão da caixa. Guia: [Mover e posicionar](/pt-pt/guias-utilizador/mover-e-posicionar/).
 
 ## Como peço um orçamento?
 

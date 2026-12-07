@@ -7,6 +7,15 @@
 export const localNewsEntries = [
   {
     version: "2026-12-07",
+    title: "Seta Y do gizmo eleva caixas no viewer",
+    description:
+      "Com Mover ativo, a seta Y eleva caixas sem pés ou já libertadas do chão (armários de parede e empilhamento). Caixas de chão com pés continuam assentes por omissão; ao arrastar Y libertam a altura e guardam a posição. Desativar os pés no cartão da caixa continua a funcionar.",
+    publishedAt: "2026-12-07T13:00:00.000Z",
+    type: "update",
+    author: "Equipa PIMO",
+  },
+  {
+    version: "2026-12-07",
     title: "Gravação online e indicador de estado",
     description:
       "Visitantes e contas pendentes passam a gravar os projetos online. Há um indicador claro de gravação (local, online ou falha) com o botão Tentar novamente. Se a conta não tiver acesso a um projeto, o rascunho local deixa de abrir automaticamente (a cópia local mantém-se).",

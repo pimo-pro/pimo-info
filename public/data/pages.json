@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:31:52.185Z",
+  "generatedAt": "2026-12-07T13:08:17.671Z",
   "items": [
     {
       "path": "/",
@@ -982,7 +982,7 @@
         "/pt-pt/primeiros-passos/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1463,7 +1463,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/guias-utilizador/"
       ],
-      "lastUpdated": "2026-11-10",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1638,7 +1638,7 @@
       "path": "/pt-pt/guias-utilizador/mover-e-posicionar/",
       "file": "pages/pt-pt/guias-utilizador/mover-e-posicionar.mdx",
       "title": "Mover e Posicionar",
-      "description": "Mova, rode e alinhe módulos no workspace 3D do PIMO PRO com atalhos S, M e R, setas do teclado e o menu de contexto do rato.",
+      "description": "Mova, rode e alinhe módulos no workspace 3D do PIMO PRO: gizmo Mover, seta Y para elevar, pés no chão e empilhamento.",
       "author": "",
       "category": "guia",
       "tags": [
@@ -1651,7 +1651,7 @@
         "/pt-pt/guias-utilizador/medicoes-e-cotas/",
         "/pt-pt/funcionalidades/configurador-3d/"
       ],
-      "lastUpdated": "2026-11-10",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false

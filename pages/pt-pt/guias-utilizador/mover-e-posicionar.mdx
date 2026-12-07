@@ -1,6 +1,6 @@
 ---
 title: "Mover e Posicionar"
-description: "Mova, rode e alinhe módulos no workspace 3D do PIMO PRO com atalhos S, M e R, setas do teclado e o menu de contexto do rato."
+description: "Mova, rode e alinhe módulos no workspace 3D do PIMO PRO: gizmo Mover, seta Y para elevar, pés no chão e empilhamento."
 category: guia
 tags:
   - guia
@@ -10,7 +10,7 @@ related:
   - /pt-pt/guias-utilizador/atalhos-teclado/
   - /pt-pt/guias-utilizador/medicoes-e-cotas/
   - /pt-pt/funcionalidades/configurador-3d/
-lastUpdated: 2026-11-10
+lastUpdated: 2026-12-07
 status: implemented
 ---
 
@@ -22,7 +22,7 @@ Antes do cálculo final, organize os módulos no espaço 3D do PIMO PRO. Um layo
 
 ## O que faz este guia
 
-Explica como selecionar, mover e rodar módulos, alinhar frentes e corrigir o posicionamento automático. Complementa [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) (adicionar módulos) e [Atalhos](/pt-pt/guias-utilizador/atalhos-teclado/) (teclas).
+Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para elevar, alinhar frentes e corrigir o posicionamento automático. Complementa [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) (adicionar módulos) e [Atalhos](/pt-pt/guias-utilizador/atalhos-teclado/) (teclas).
 
 ## Passo a passo
 
@@ -30,7 +30,7 @@ Explica como selecionar, mover e rodar módulos, alinhar frentes e corrigir o po
    Clique no módulo ou prima `S` e escolha o móvel. A seleção mostra as propriedades no painel.
 
 2. **Mover (`M`)**  
-   Prima `M` para ativar a translação. Desloque no plano: o eixo horizontal move lateralmente e o de profundidade afasta ou aproxima da câmara/parede conforme a vista.
+   Prima `M` para ativar a translação. Aparece o gizmo com setas: eixos no plano (lateral e profundidade) e a seta **Y** para a altura.
 
 3. **Rodar (`R`)**  
    Prima `R` para rodar em torno do eixo vertical. Útil em cantos e mudanças de parede.
@@ -44,9 +44,21 @@ Explica como selecionar, mover e rodar módulos, alinhar frentes e corrigir o po
 6. **Auto-posicionamento**  
    Módulos novos entram lado a lado quando não há outro selecionado. Corrija manualmente se o vão ou o canto pedirem outra composição.
 
+## Seta Y do gizmo (altura)
+
+Com **Mover** ativo, a seta **Y** controla a elevação da caixa:
+
+- **Caixas sem pés** ou **já libertadas do chão** (por exemplo armários de parede e empilhamento): a seta Y eleva ou desce a caixa de imediato.
+- **Caixas de chão com pés**: ficam **assentes no chão por omissão**. Ao arrastar a seta Y, libertam a altura e o PIMO PRO guarda essa posição.
+- **Desativar os pés** no cartão da caixa continua a funcionar: a caixa deixa de ficar presa ao chão pelos pés e pode subir com a seta Y.
+
+Use isto para colocar um módulo na parede, empilhar sobre outro ou subir um módulo de chão depois de o libertar.
+
 ## Onde está no ecrã
 
 - Ferramentas de seleção/mover/rodar: viewport 3D e atalhos.
+- Gizmo de mover (incluindo seta Y): sobre a caixa selecionada com `M` ativo.
+- Pés: cartão / opções da caixa no painel.
 - Alinhamentos e duplicar: **botão direito** sobre o módulo.
 - Câmara: `Home` repõe a vista; orbitar com o rato conforme os controlos do viewport.
 - Avisos de colisão ou layout: painéis de apoio do workspace quando existem.
@@ -64,12 +76,15 @@ Se mover módulos depois de gerar, volte a gerar antes de exportar para produç�
 
 - Trabalhe módulo a módulo: selecione, mova, confirme, só depois passe ao seguinte.
 - Em cantos, rode primeiro (`R`) e só depois ajuste a distância à parede.
+- Para armários de parede ou empilhar, use a seta Y sem desligar pés em caixas que já estão livres do chão.
+- Em caixas de chão com pés, um primeiro arrasto em Y liberta a altura; a posição fica guardada.
 - `Escape` cancela a seleção se estiver «preso» numa ferramenta.
 - `Ctrl + Z` desfaz um movimento errado.
 
 ## Erros comuns
 
 - Mover sem ter o módulo certo selecionado.
+- Esperar que uma caixa de chão com pés suba sem arrastar Y (por omissão fica assente).
 - Exportar após rearranjar o layout sem gerar de novo o design 3D.
 - Ignorar avisos de colisão e descobrir sobreposição só na obra.
 - Rodar em excesso e ficar com a frente do módulo virada para a parede sem perceber.

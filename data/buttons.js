@@ -1443,11 +1443,11 @@ export const buttons = [
     "label": "Mover",
     "iconName": "move",
     "icon": null,
-    "shortcut": null,
+    "shortcut": "M",
     "area": "ferramentas-3d",
     "location": "Na barra superior, ferramentas 3D",
-    "action": "Ativa a ferramenta 3D «Mover» (evento).",
-    "effects": "Define a ferramenta ativa do viewer para move.",
+    "action": "Ativa a ferramenta 3D «Mover» e o gizmo de translação (incluindo a seta Y).",
+    "effects": "Move no plano e em altura. A seta Y eleva caixas sem pés ou já libertadas do chão; caixas de chão com pés ficam assentes até arrastar Y (a posição fica guardada). Desativar os pés no cartão da caixa continua a funcionar.",
     "featureIds": [
       "configurador-3d"
     ]
