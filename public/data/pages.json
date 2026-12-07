@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:31:24.989Z",
+  "generatedAt": "2026-12-07T14:54:00.554Z",
   "items": [
     {
       "path": "/",
@@ -1548,7 +1548,7 @@
       "path": "/pt-pt/guias-utilizador/gerir-projetos/",
       "file": "pages/pt-pt/guias-utilizador/gerir-projetos.mdx",
       "title": "Gerir Projetos",
-      "description": "Guardar e abrir projetos no PIMO PRO: janela Projetos, botão NOVO, partilhas, nome como título e rascunhos locais.",
+      "description": "Guardar e abrir projetos no PIMO PRO: importar ficheiro de envio, permissões, janela Projetos e rascunhos locais.",
       "author": "",
       "category": "guia",
       "tags": [

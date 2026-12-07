@@ -1687,10 +1687,11 @@ export const buttons = [
     "shortcut": null,
     "area": "header",
     "location": "No topo do ecrã",
-    "action": "Importa projeto PIMO a partir de ficheiro JSON/ZIP (Shift+clique: pasta).",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "action": "Importa projeto a partir de ficheiro JSON/ZIP ou ficheiro de envio (pimo-envio). Shift+clique: pasta.",
+    "effects": "Carrega o projeto e mostra uma mensagem clara de sucesso ou de erro.",
     "featureIds": [
-      "conta-e-acesso"
+      "conta-e-acesso",
+      "configurador-3d"
     ]
   },
   {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:31:24.987Z",
+  "generatedAt": "2026-12-07T14:54:00.552Z",
   "items": [
     {
       "id": "modulo-caixa",
@@ -281,6 +281,19 @@
       "status": "implemented",
       "relatedPaths": [
         "/pt-pt/guias-utilizador/exportacao/"
+      ]
+    },
+    {
+      "id": "ficheiro-envio",
+      "term": "Ficheiro de envio (pimo-envio)",
+      "aliases": [
+        "pimo-envio",
+        "ficheiro de envio"
+      ],
+      "definition": "Ficheiro para importar um projeto no PIMO PRO. A importação mostra uma mensagem clara de sucesso ou de erro.",
+      "status": "implemented",
+      "relatedPaths": [
+        "/pt-pt/guias-utilizador/gerir-projetos/"
       ]
     },
     {

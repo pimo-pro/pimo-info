@@ -20,7 +20,7 @@ export const features = [
     id: "configurador-3d",
     name: "Configurador 3D",
     summary:
-      "Modelação paramétrica no workspace 3D: Início sem recarregar a rota, zoom mais suave, altura corpo/pés/total e ajuda nas profundidades, aviso sem WebGL ou com memória local cheia, confirmação ao ir à Ajuda e 404 real se a página faltar.",
+      "Modelação paramétrica no workspace 3D: sombras mais leves, painéis que fecham em ecrãs estreitos, zoom suave, altura corpo/pés/total, aviso sem WebGL e 404 real se a página faltar.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/configurador-3d/",
     guidePath: "/pt-pt/guias-utilizador/criar-caixa/",
@@ -137,7 +137,7 @@ export const features = [
     id: "conta-e-acesso",
     name: "Conta e acesso",
     summary:
-      "Registo, entrar na conta, visitantes e contas pendentes com gravação online, Meus Projetos e partilhas com confirmação e nome da conta quando conhecido.",
+      "Registo, entrar na conta, gravação online, mensagem clara sem permissão para alterar um projeto, Meus Projetos e partilhas com confirmação.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/conta-e-acesso/",
     guidePath: "/pt-pt/guias-utilizador/gerir-projetos/",

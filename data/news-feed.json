@@ -1,7 +1,15 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-12-07T14:31:25.429Z",
+  "fetchedAt": "2026-12-07T14:54:00.876Z",
   "entries": [
+    {
+      "version": "2026-12-07f",
+      "title": "Importar envio, painéis estreitos, sombras e permissão ao gravar",
+      "description": "A importação a partir do ficheiro de envio (pimo-envio) volta a funcionar com mensagem clara de sucesso ou de erro. Em ecrãs estreitos os painéis laterais fecham sozinhos para dar espaço ao desenho. As sombras do visualizador 3D ficam mais leves e a vista mais fluida. Sem permissão para alterar um projeto, a gravação mostra essa mensagem em vez de «projeto não encontrado»",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "type": "update",
+      "author": "Equipa PIMO"
+    },
     {
       "version": "2026-12-07e",
       "title": "Ícone, imagem de partilha e rodapé mais acessíveis",

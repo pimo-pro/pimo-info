@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T14:31:24.991Z
+Generated: 2026-12-07T14:54:00.556Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -79,6 +79,7 @@ Locale: pt-PT
 - PIMO INDUSTRIAL: Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial, rotas reais com canvas de demonstração na home.
 - PIMO DRILL: Sistema dedicado de furação (UI 2D/3D), acessível em https://pimo.pro/industrial/pimo-drill. Estado: em desenvolvimento. A exportação Drill XML pelo configurador («Arquivos CNC») está disponível à parte.
 - Arquivo completo (ZIP): ZIP com os principais artefactos de produção (PDFs, XLSX de ferragens, TCN, Drill XML, etiquetas, layouts). Conteúdo exacto definido pelo gerador na app, ver formatos de exportação.
+- Ficheiro de envio (pimo-envio): Ficheiro para importar um projeto no PIMO PRO. A importação mostra uma mensagem clara de sucesso ou de erro.
 - Análise arquivo completo (online): Edição documental online de PDFs industriais em PIMO PROJETOS (análise do projeto). Não substitui o ZIP de produção.
 - Pedido de orçamento: Pedido enviado à equipa a partir do painel Início ou da exportação. Inclui contacto, projeto, módulos e notas. Não calcula preço automático: a equipa confirma os valores na resposta. Os valores do resumo só aparecem a contas com permissão para ver preços.
 - Remate Completo: Nome do remate do tipo completo na aplicação PIMO PRO. Completa a caixa para fabrico e apresentação, em conjunto com rodapés e outros acabamentos.
@@ -86,7 +87,7 @@ Locale: pt-PT
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
 
 ## Features
-- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: Início sem recarregar a rota, zoom mais suave, altura corpo/pés/total e ajuda nas profundidades, aviso sem WebGL ou com memória local cheia, confirmação ao ir à Ajuda e 404 real se a página faltar.
+- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: sombras mais leves, painéis que fecham em ecrãs estreitos, zoom suave, altura corpo/pés/total, aviso sem WebGL e 404 real se a página faltar.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, com espessura e custo. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Portas e gavetas são mutuamente exclusivas na mesma caixa.
 - Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D.
@@ -98,7 +99,7 @@ Locale: pt-PT
 - Orçamentos [implemented] https://pimo.info/pt-pt/funcionalidades/orcamentos/, Pedido de orçamento a partir do Início ou da exportação: envia contacto, projeto, módulos e notas; a equipa confirma os preços na resposta.
 - Relatório final [implemented] https://pimo.info/pt-pt/funcionalidades/relatorio-final/, Vista de fecho do projeto com geometria 3D, botão Abrir projeto 3D, lista de caixas alinhada às etiquetas, PDF profissional e painéis de produção após a ordem de trabalho.
 - Módulo Industrial [mixed] https://pimo.info/pt-pt/funcionalidades/modulo-industrial/, Camada industrial (estações, work-orders, documentação). Evolui por fases; ver docs técnicos.
-- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo, entrar na conta, visitantes e contas pendentes com gravação online, Meus Projetos e partilhas com confirmação e nome da conta quando conhecido.
+- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo, entrar na conta, gravação online, mensagem clara sem permissão para alterar um projeto, Meus Projetos e partilhas com confirmação.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado até haver tradução; a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
 - Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Ambiente 3D de sala (paredes, luz) para contextualizar o mobiliário.
@@ -1139,10 +1140,10 @@ features: configurador-3d, conta-e-acesso
 ## Button: Selecionar ficheiro de projeto
 area: header
 location: No topo do ecrã
-action: Importa projeto PIMO a partir de ficheiro JSON/ZIP (Shift+clique: pasta).
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+action: Importa projeto a partir de ficheiro JSON/ZIP ou ficheiro de envio (pimo-envio). Shift+clique: pasta.
+effects: Carrega o projeto e mostra uma mensagem clara de sucesso ou de erro.
 shortcut: -
-features: conta-e-acesso
+features: conta-e-acesso, configurador-3d
 
 ## Button: Tentar novamente
 area: barra-superior
@@ -4700,7 +4701,7 @@ Permite selecionar módulos, configurar dimensões/opções e organizar o layout
  
     Fluxo orientado a produção  Os módulos entram como placeholders e são calculados em bloco com «Gerar Design 3D». Sem outro selecionado, o novo alinha-se ao lado dos existentes.  
     Movimento e rotação direta  Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Caixas de chão com pés ficam assentes por omissão. O zoom com a roda do rato fica mais suave.  
-    Visualização operacional  Feedback de layout e composição antes de avançar para cutlist/nesting.  
+    Visualização operacional  Feedback de layout e composição antes de avançar para cutlist/nesting. Sombras mais leves no visualizador 3D para a vista ficar mais fluida.  
  
 
  
@@ -4724,6 +4725,14 @@ Com uma caixa selecionada, o painel mostra **Altura (corpo)** e, se houver pés,
 ## Zoom no visualizador
 
 O zoom com a roda do rato no visualizador 3D fica mais suave, com limite mínimo de aproximação mais confortável para trabalhar.
+
+## Sombras e fluidez
+
+As sombras no visualizador 3D ficam mais leves. A vista 3D responde melhor e fica mais fluida enquanto trabalha o projeto.
+
+## Painéis em ecrãs estreitos
+
+Em ecrãs pequenos, os painéis laterais fecham sozinhos para libertar espaço ao desenho. Abra-os de novo quando precisar do catálogo ou das propriedades da caixa.
 
 ## Se o visualizador 3D falhar
 
@@ -4779,6 +4788,8 @@ Ao partilhar um projeto com outra conta, o PIMO PRO mostra uma confirmação. Qu
 Use o ecrã de login com o email e a palavra-passe da conta. Depois de entrar, ou quando a sessão é renovada, o PIMO PRO tenta levá-lo de volta ao ecrã onde estava. A partir daí pode abrir o painel, **Meus Projetos** e o perfil.
 
 Se a conta atual **não tiver acesso** a um projeto que exista só como rascunho local noutro contexto, esse rascunho **não abre automaticamente**. A cópia local mantém-se; use **Meus Projetos** para abrir o que a conta pode ver.
+
+Se tentar **gravar** um projeto sem permissão para o alterar, vê uma mensagem a dizer isso (já não aparece «projeto não encontrado»).
 
 ## Se a sessão expirar
 
@@ -5565,9 +5576,11 @@ No PIMO PRO escolhe o módulo no painel **Móveis**, confirma a configuração e
 5. **Gerar Design 3D**  
    Clique em **Gerar Design 3D** para converter os placeholders em módulos calculados com painéis, ferragens, furação e custos.
 
-## Em telemóvel
+## Em telemóvel e ecrãs estreitos
 
 Em ecrãs estreitos, a janela de configuração abre dentro da área visível, como folha inferior com scroll. O botão **Adicionar ao projeto** fica sempre acessível. Em ecrãs largos a janela mantém-se ao lado do painel.
+
+Nos ecrãs pequenos, os **painéis laterais fecham sozinhos** para dar mais espaço ao desenho 3D. Pode voltar a abri-los quando precisar do catálogo ou das propriedades.
 
 ## Painel Início
 
@@ -5845,7 +5858,7 @@ Nomes exactos no menu: [Referência de botões (exportação)](/pt-pt/referencia
 
 ## Gerir Projetos
 URL: https://pimo.info/pt-pt/guias-utilizador/gerir-projetos/
-Guardar e abrir projetos no PIMO PRO: janela Projetos, botão NOVO, partilhas, nome como título e rascunhos locais.
+Guardar e abrir projetos no PIMO PRO: importar ficheiro de envio, permissões, janela Projetos e rascunhos locais.
 
 # Guardar, carregar e gerir projetos
 
@@ -5872,6 +5885,12 @@ Enquanto trabalha, o PIMO PRO mostra um indicador claro do estado da gravação:
 - **Falha**: a gravação online não concluiu; use **Tentar novamente** para repetir sem perder o trabalho local.
 
 O indicador ajuda a perceber se pode fechar o browser com segurança ou se ainda precisa de repetir a gravação.
+
+Se tentar gravar um projeto **sem permissão para o alterar**, vê uma mensagem a dizer isso. Já não aparece a mensagem enganadora de «projeto não encontrado».
+
+## Importar ficheiro de envio
+
+Pode importar um projeto a partir do **ficheiro de envio** (pimo-envio), além do JSON/ZIP habituais. A importação volta a funcionar de forma estável: no fim vê uma mensagem clara de **sucesso** ou de **erro**, para saber se o projeto ficou carregado.
 
 ## Meus Projetos (`/meus-projetos`)
 
@@ -5928,14 +5947,15 @@ O armazenamento local no navegador continua a servir de apoio (auto-save e expor
 9. **Duplicar ou renomear**  
    Disponível por menu de contexto. Renomear muda só o título; os outros projetos mantêm-se intactos.
 
-10. **Exportar/Importar JSON**  
-    Recomendado para backup externo e partilha de ficheiro.
+10. **Exportar / importar**  
+    Use JSON para backup, ou o **ficheiro de envio** (pimo-envio). Confirme a mensagem de sucesso ou de erro após importar.
 
 ## Atenção
 
 - **NOVO** não apaga os projetos da conta: só limpa o trabalho local neste browser.
 - Se limpar os dados do browser, os projetos guardados localmente podem ser removidos. Os projetos da conta em **Meus Projetos** não dependem só do armazenamento local.
 - Um rascunho local de um projeto sem acesso na conta atual não abre sozinho ao iniciar a app.
+- Sem permissão para alterar um projeto, a gravação mostra essa mensagem (não «projeto não encontrado»).
 - Em falha de gravação online, use **Tentar novamente** antes de trocar de aparelho.
 - Criar, gravar ou renomear com um título já usado não apaga nem substitui outro projeto.
 
@@ -6890,7 +6910,15 @@ Sim. O nome é só o título. Cada projeto fica ligado a um identificador estáv
 
 ## Como fazer backup de projetos?
 
-Use **Exportar Projeto (JSON)** para guardar ficheiros fora do navegador e poder importar mais tarde.
+Use **Exportar Projeto (JSON)** para guardar ficheiros fora do navegador e poder importar mais tarde. Também pode importar um **ficheiro de envio** (pimo-envio): a app mostra uma mensagem clara de sucesso ou de erro. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+
+## Porque diz que não tenho permissão para gravar?
+
+Se a sua conta não puder alterar aquele projeto, o PIMO PRO mostra uma mensagem a dizer que **não tem permissão**, em vez de «projeto não encontrado». Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+
+## Porque fecham os painéis laterais no telemóvel?
+
+Em ecrãs estreitos os painéis laterais fecham sozinhos para dar mais espaço ao desenho 3D. Pode abri-los de novo quando precisar. Guia: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/).
 
 ## O que inclui o Arquivo completo (ZIP)?
 

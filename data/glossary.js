@@ -230,6 +230,15 @@ export const glossaryTerms = [
     relatedPaths: ["/pt-pt/guias-utilizador/exportacao/"],
   },
   {
+    id: "ficheiro-envio",
+    term: "Ficheiro de envio (pimo-envio)",
+    aliases: ["pimo-envio", "ficheiro de envio"],
+    definition:
+      "Ficheiro para importar um projeto no PIMO PRO. A importação mostra uma mensagem clara de sucesso ou de erro.",
+    status: "implemented",
+    relatedPaths: ["/pt-pt/guias-utilizador/gerir-projetos/"],
+  },
+  {
     id: "analise-online",
     term: "Análise arquivo completo (online)",
     aliases: ["análise documental"],
