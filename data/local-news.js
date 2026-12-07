@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07n",
+    title: "Medidas da porta só atualizam ao confirmar",
+    description:
+      "No painel Portas, a largura e a altura só são atualizadas quando confirma o valor (Enter ou ao sair do campo). Já não salta para 40 mm a cada tecla enquanto escreve medidas como 278.",
+    publishedAt: "2026-12-08T01:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07m",
     title: "Escolha o número de dobradiças por porta",
     description:
