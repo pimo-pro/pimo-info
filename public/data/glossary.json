@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:03:03.944Z",
+  "generatedAt": "2026-12-07T16:20:08.032Z",
   "items": [
     {
       "id": "modulo-caixa",
@@ -118,11 +118,12 @@
         "SEP",
         "div-sep"
       ],
-      "definition": "Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis, não ao SEPARADOR fixo. Se alterar a profundidade, os furos nas laterais acompanham a nova medida no 3D e nos ficheiros de produção.",
+      "definition": "Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis. Se alterar a profundidade, os furos nas laterais acompanham a nova medida. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).",
       "unit": "mm",
       "status": "implemented",
       "relatedPaths": [
         "/pt-pt/funcionalidades/divisorias-e-separadores/",
+        "/pt-pt/funcionalidades/portas-e-gavetas/",
         "/pt-pt/funcionalidades/lista-de-corte/",
         "/pt-pt/guias-utilizador/criar-caixa/"
       ]

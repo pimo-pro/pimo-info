@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:03:03.946Z",
+  "generatedAt": "2026-12-07T16:20:08.034Z",
   "items": [
     {
       "path": "/",
@@ -1165,7 +1165,7 @@
         "/pt-pt/guias-utilizador/portas-e-gavetas/",
         "/pt-pt/referencia/botoes/"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "status": "",
       "draft": false,
       "noindex": false
@@ -1340,7 +1340,7 @@
       "path": "/pt-pt/funcionalidades/portas-e-gavetas/",
       "file": "pages/pt-pt/funcionalidades/portas-e-gavetas.mdx",
       "title": "Portas e Gavetas",
-      "description": "Configuração de frentes com regras automáticas industriais.",
+      "description": "Portas e gavetas no PIMO PRO: frentes, ferragens e dobradiças que evitam o SEPARADOR.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -1348,10 +1348,12 @@
       ],
       "related": [
         "/pt-pt/guias-utilizador/portas-e-gavetas/",
+        "/pt-pt/funcionalidades/divisorias-e-separadores/",
+        "/pt-pt/funcionalidades/ferragens/",
         "/pt-pt/funcionalidades/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-10-01",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1731,7 +1733,7 @@
       "path": "/pt-pt/guias-utilizador/portas-e-gavetas/",
       "file": "pages/pt-pt/guias-utilizador/portas-e-gavetas.mdx",
       "title": "Portas e Gavetas",
-      "description": "Configure portas e gavetas no PIMO PRO: tipos de frente, folgas, exclusão mútua e verificação de abertura antes da produção.",
+      "description": "Configure portas e gavetas no PIMO PRO: frentes, folgas e dobradiças que ficam a 50 mm do SEPARADOR.",
       "author": "",
       "category": "guia",
       "tags": [
@@ -1741,11 +1743,12 @@
       ],
       "related": [
         "/pt-pt/funcionalidades/portas-e-gavetas/",
+        "/pt-pt/funcionalidades/divisorias-e-separadores/",
         "/pt-pt/guias-utilizador/criar-caixa/",
         "/pt-pt/funcionalidades/ferragens/",
         "/pt-pt/guias-utilizador/desenho-tecnico/"
       ],
-      "lastUpdated": "2026-11-10",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false

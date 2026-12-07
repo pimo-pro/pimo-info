@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07k",
+    title: "Dobradiças afastam-se do SEPARADOR",
+    description:
+      "Quando uma dobradiça da porta coincide com um SEPARADOR, sobe ou desce automaticamente para ficar pelo menos a 50 mm do separador. Aplica-se ao que vê no ecrã e à furação CNC de produção.",
+    publishedAt: "2026-12-07T23:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07j",
     title: "Furos de SEPARADOR e DIVISÓRIO acompanham a profundidade",
     description:

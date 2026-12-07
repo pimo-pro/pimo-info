@@ -1,20 +1,23 @@
 ---
 title: "Portas e Gavetas"
-description: "Configuração de frentes com regras automáticas industriais."
+description: "Portas e gavetas no PIMO PRO: frentes, ferragens e dobradiças que evitam o SEPARADOR."
 category: funcionalidade
 tags:
   - funcionalidade
 related:
   - /pt-pt/guias-utilizador/portas-e-gavetas/
+  - /pt-pt/funcionalidades/divisorias-e-separadores/
+  - /pt-pt/funcionalidades/ferragens/
   - /pt-pt/funcionalidades/
   - /pt-pt/glossario/
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-07
 status: implemented
 ---
 
 import { ServiceHero, InfoAccordion } from "../../../components/PimoVisualSections"
 import { AnimatedHotspotImage } from "../../../components/PimoMediaComponents"
 import { FeatureButtons } from "../../../components/ButtonsCatalog"
+import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
 
 <ServiceHero
   title="Portas e Gavetas"
@@ -33,6 +36,7 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
   <li><strong>Regras automáticas</strong><p>Portas e gavetas são mutuamente exclusivas no mesmo módulo.</p></li>
   <li><strong>Animação de abertura</strong><p>Permite validar interferências com módulos vizinhos antes de exportar.</p></li>
   <li><strong>Ferragens derivadas</strong><p>Dobradiças/corrediças entram no cálculo conforme configuração ativa.</p></li>
+  <li><strong>Dobradiça e SEPARADOR</strong><p>Se a dobradiça coincidir com um SEPARADOR, sobe ou desce sozinha para ficar pelo menos a 50 mm do separador.</p></li>
 </section>
 
 <AnimatedHotspotImage
@@ -49,7 +53,25 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
   items={[
     { title: "Posso ter porta e gavetas ao mesmo tempo?", text: "Não na mesma caixa. O sistema remove a porta ao ativar gavetas, preservando as regras industriais definidas." },
     { title: "Para que serve a animação de porta?", text: "Para verificar colisão/folga em contexto real de layout antes de gerar ficheiros técnicos." },
+    { title: "O que acontece se a dobradiça coincidir com um SEPARADOR?", text: "A dobradiça sobe ou desce automaticamente para ficar pelo menos a 50 mm do SEPARADOR. Vê a posição no ecrã e a mesma regra entra na furação CNC." },
   ]}
 />
 
+## Dobradiças e SEPARADOR
+
+Quando uma dobradiça da porta **coincide com um SEPARADOR**, o PIMO PRO **sobe ou desce** a dobradiça automaticamente para ficar **pelo menos a 50 mm** do separador. Isto aplica-se:
+
+- ao que vê no ecrã 3D;
+- à **furação CNC** gerada para produção.
+
+Assim a ferragem não fica em cima do painel do SEPARADOR. Detalhe do SEPARADOR: [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
+
 <FeatureButtons featureId="portas-e-gavetas" />
+
+<RelatedLinks
+  items={[
+    { href: "/pt-pt/guias-utilizador/portas-e-gavetas/", label: "Guia: portas e gavetas" },
+    { href: "/pt-pt/funcionalidades/divisorias-e-separadores/", label: "Divisórias e separadores" },
+    { href: "/pt-pt/funcionalidades/ferragens/", label: "Ferragens" },
+  ]}
+/>

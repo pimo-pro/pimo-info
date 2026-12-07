@@ -40,17 +40,17 @@ export const features = [
     id: "portas-e-gavetas",
     name: "Portas e Gavetas",
     summary:
-      "Frentes com regras industriais. Portas e gavetas são mutuamente exclusivas na mesma caixa.",
+      "Frentes com regras industriais. Se a dobradiça da porta coincidir com um SEPARADOR, sobe ou desce para ficar pelo menos a 50 mm do separador (ecrã e furação CNC).",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/portas-e-gavetas/",
     guidePath: "/pt-pt/guias-utilizador/portas-e-gavetas/",
-    tags: ["frentes", "regras"],
+    tags: ["frentes", "regras", "dobradica"],
   },
   {
     id: "divisorias-e-separadores",
     name: "Divisórias e separadores",
     summary:
-      "DIVISÓRIO e SEPARADOR na caixa. O SEPARADOR fixo usa a largura exacta do vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis. Ao mudar a profundidade, os furos nas laterais (ou cima/fundo) acompanham a peça no 3D e nos ficheiros de produção.",
+      "DIVISÓRIO e SEPARADOR na caixa. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/divisorias-e-separadores/",
     guidePath: "/pt-pt/guias-utilizador/lista-de-corte/",

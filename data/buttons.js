@@ -3265,11 +3265,12 @@ export const buttons = [
     "area": "paineis-laterais",
     "location": "Nos painéis laterais (caixa e camadas)",
     "action": "Adiciona um separador à caixa com a largura exacta do vão interno.",
-    "effects": "Na vista 3D e na lista de corte o SEPARADOR fixo usa o vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis. Ao mudar a profundidade, os furos nas laterais acompanham a peça no 3D e nos ficheiros de produção.",
+    "effects": "Na vista 3D e na lista de corte o SEPARADOR fixo usa o vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis. Ao mudar a profundidade, os furos acompanham a peça. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).",
     "featureIds": [
       "configurador-3d",
       "divisorias-e-separadores",
-      "lista-de-corte"
+      "lista-de-corte",
+      "portas-e-gavetas"
     ]
   },
   {

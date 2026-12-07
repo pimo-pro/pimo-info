@@ -1,6 +1,6 @@
 ---
 title: "Portas e Gavetas"
-description: "Configure portas e gavetas no PIMO PRO: tipos de frente, folgas, exclusão mútua e verificação de abertura antes da produção."
+description: "Configure portas e gavetas no PIMO PRO: frentes, folgas e dobradiças que ficam a 50 mm do SEPARADOR."
 category: guia
 tags:
   - guia
@@ -8,10 +8,11 @@ tags:
   - gavetas
 related:
   - /pt-pt/funcionalidades/portas-e-gavetas/
+  - /pt-pt/funcionalidades/divisorias-e-separadores/
   - /pt-pt/guias-utilizador/criar-caixa/
   - /pt-pt/funcionalidades/ferragens/
   - /pt-pt/guias-utilizador/desenho-tecnico/
-lastUpdated: 2026-11-10
+lastUpdated: 2026-12-07
 status: implemented
 ---
 
@@ -29,6 +30,10 @@ No PIMO PRO, portas e gavetas definem a frente do módulo e disparam regras auto
 - Abertura da porta no viewport para ver o movimento.
 
 Ferragens (dobradiças, corrediças) seguem a configuração do módulo. Detalhe em [Ferragens](/pt-pt/funcionalidades/ferragens/).
+
+## Dobradiças junto a um SEPARADOR
+
+Se a posição de uma dobradiça da porta **coincidir com um SEPARADOR**, a dobradiça **sobe ou desce automaticamente** para ficar **pelo menos a 50 mm** do separador. Vê a alteração no ecrã e a mesma distância entra na **furação CNC** de produção. Sobre o SEPARADOR: [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
 
 ## Onde está no ecrã
 
@@ -59,6 +64,7 @@ Depois de configurar frentes:
 ## Dicas
 
 - Não force porta e gaveta no mesmo módulo: a app remove a porta ao ativar gavetas.
+- Com SEPARADOR e porta no mesmo módulo, confirme no 3D que as dobradiças ficaram afastadas do separador (mínimo 50 mm).
 - Em telemóvel, a janela de configuração abre como folha inferior; confirme sempre o botão de adicionar ou aplicar.
 - Para um bloco só com gavetas da Linha Branca, veja também o [armário com 3 gavetas](/pt-pt/linha-branca/armario-3-gavetas/).
 
@@ -73,6 +79,7 @@ Funcionalidade: [Portas e gavetas](/pt-pt/funcionalidades/portas-e-gavetas/).
 <RelatedLinks
   items={[
     { href: "/pt-pt/funcionalidades/portas-e-gavetas/", label: "Funcionalidade portas e gavetas" },
+    { href: "/pt-pt/funcionalidades/divisorias-e-separadores/", label: "Divisórias e separadores" },
     { href: "/pt-pt/guias-utilizador/criar-caixa/", label: "Criar caixa" },
     { href: "/pt-pt/funcionalidades/ferragens/", label: "Ferragens" },
     { href: "/pt-pt/guias-utilizador/desenho-tecnico/", label: "Desenho Técnico" },

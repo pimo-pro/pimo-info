@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T16:03:03.947Z
+Generated: 2026-12-07T16:20:08.035Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -67,7 +67,7 @@ Locale: pt-PT
 - Orla: Rebordo/fita de orla aplicada a arestas de painéis. O projeto guarda presets e peças com orla; entra no cálculo industrial e documental.
 - Dimensões (L×A×P): Dimensões do módulo: largura, altura e profundidade. No painel da caixa, a altura mostra o corpo e, com pés, também pés e total; as profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.
 - Lista de corte (cutlist): Lista de peças fabricáveis gerada após «Gerar Design 3D», com dimensões em mm, material, espessura e quantidades. Inclui DIVISÓRIO e SEPARADOR quando existem na caixa.
-- SEPARADOR: Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis, não ao SEPARADOR fixo. Se alterar a profundidade, os furos nas laterais acompanham a nova medida no 3D e nos ficheiros de produção.
+- SEPARADOR: Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis. Se alterar a profundidade, os furos nas laterais acompanham a nova medida. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).
 - DIVISÓRIO: Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede. Se alterar a profundidade, os furos no cima e no fundo acompanham a nova medida no 3D e nos ficheiros de produção.
 - Nesting / Layout de Corte: Distribuição das peças nas chapas. Modo Fast: estimativa rápida. Modo PRO: otimização com rotação quando aplicável (pode afetar orientação de furação, validar TCN/Drill XML).
 - TCN: Formato de ficheiro industrial `.tcn` para centros CNC. No menu de exportação aparece como «Arquivos CNC»; o ficheiro gerado é TCN.
@@ -91,8 +91,8 @@ Locale: pt-PT
 ## Features
 - Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: alinhamento com distância em mm, menu de contexto com seleção múltipla, arranque mais leve, sombras leves e página «não encontrada» se o endereço faltar.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, com espessura e custo. Presets no painel direito só quando o 3D está pronto.
-- Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Portas e gavetas são mutuamente exclusivas na mesma caixa.
-- Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. O SEPARADOR fixo usa a largura exacta do vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis. Ao mudar a profundidade, os furos nas laterais (ou cima/fundo) acompanham a peça no 3D e nos ficheiros de produção.
+- Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Se a dobradiça da porta coincidir com um SEPARADOR, sobe ou desce para ficar pelo menos a 50 mm do separador (ecrã e furação CNC).
+- Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.
 - Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D. O SEPARADOR fixo entra com a largura exacta do vão interno; a profundidade de DIV/SEP mantém os furos alinhados na produção.
 - Nesting Fast/PRO [implemented] https://pimo.info/pt-pt/funcionalidades/nesting-fast-pro/, Layout de corte em chapa: Fast (estimativa) e PRO (otimização).
 - Exportação TCN / Drill XML [implemented] https://pimo.info/pt-pt/funcionalidades/exportacao-tcn-drill-xml/, Ficheiros industriais `.tcn` e Drill XML via menu Arquivos CNC.
@@ -2041,9 +2041,9 @@ features: configurador-3d, divisorias-e-separadores
 area: paineis-laterais
 location: Nos painéis laterais (caixa e camadas)
 action: Adiciona um separador à caixa com a largura exacta do vão interno.
-effects: Na vista 3D e na lista de corte o SEPARADOR fixo usa o vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis. Ao mudar a profundidade, os furos nas laterais acompanham a peça no 3D e nos ficheiros de produção.
+effects: Na vista 3D e na lista de corte o SEPARADOR fixo usa o vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis. Ao mudar a profundidade, os furos acompanham a peça. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).
 shortcut: -
-features: configurador-3d, divisorias-e-separadores, lista-de-corte
+features: configurador-3d, divisorias-e-separadores, lista-de-corte, portas-e-gavetas
 
 ## Button: Apagar caixa
 area: paineis-laterais
@@ -4914,11 +4914,16 @@ A **folga de 1 mm por lado** continua a aplicar-se **apenas às prateleiras móv
 
 Ao alterar a **profundidade** de um SEPARADOR ou DIVISÓRIO, os **furos nas laterais** (ou no cima e no fundo) passam a acompanhar a nova profundidade da peça. Vê a mudança no ecrã 3D e nos ficheiros de produção (furação 3D e CNC).
 
+## SEPARADOR e dobradiças da porta
+
+Se a caixa tiver **porta** e uma dobradiça **coincidir com o SEPARADOR**, a dobradiça **sobe ou desce automaticamente** para ficar **pelo menos a 50 mm** do separador. A posição aparece no ecrã e na furação CNC. Detalhe: [Portas e gavetas](/pt-pt/funcionalidades/portas-e-gavetas/).
+
 ## Onde vê a mudança
 
 - No editor principal, na vista 3D da caixa.
 - Na lista de corte, na linha do SEPARADOR ou DIVISÓRIO.
 - Nos ficheiros de produção, com os furos alinhados à profundidade actual.
+- Nas dobradiças da porta, afastadas do SEPARADOR quando seria necessário.
 
 ## Relacionado
 
@@ -5012,6 +5017,10 @@ As **ferragens** no PIMO PRO descrevem os componentes mecânicos associados a ca
 ## Como funciona
 
 Na aplicação ([pimo.pro](https://pimo.pro)), as ferragens entram no fluxo de projeto após definir caixas, portas ou gavetas. As exportações industriais incluem secções de ferragens no ZIP completo e nos PDFs técnicos. No menu **Exportar** use **Ferragens XLSX** quando precisar da folha de cálculo.
+
+## Dobradiças e SEPARADOR
+
+Se uma dobradiça da porta coincidir com um **SEPARADOR**, o PIMO PRO sobe ou desce a dobradiça automaticamente para ficar **pelo menos a 50 mm** do separador. Vê a posição no ecrã e a mesma regra entra na furação CNC. Guia: [Portas e gavetas](/pt-pt/guias-utilizador/portas-e-gavetas/).
 
 ## Estado
 
@@ -5253,7 +5262,7 @@ Liga cada peça física ao projeto digital através de QR único.
 
 ## Portas e Gavetas
 URL: https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/
-Configuração de frentes com regras automáticas industriais.
+Portas e gavetas no PIMO PRO: frentes, ferragens e dobradiças que evitam o SEPARADOR.
 
 ## O que faz
 
@@ -5262,7 +5271,22 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
  
     Regras automáticas  Portas e gavetas são mutuamente exclusivas no mesmo módulo.  
     Animação de abertura  Permite validar interferências com módulos vizinhos antes de exportar.  
-    Ferragens derivadas  Dobradiças/corrediças entram no cálculo conforme configuração ativa.
+    Ferragens derivadas  Dobradiças/corrediças entram no cálculo conforme configuração ativa.  
+    Dobradiça e SEPARADOR  Se a dobradiça coincidir com um SEPARADOR, sobe ou desce sozinha para ficar pelo menos a 50 mm do separador.  
+ 
+
+ 
+
+ 
+
+## Dobradiças e SEPARADOR
+
+Quando uma dobradiça da porta **coincide com um SEPARADOR**, o PIMO PRO **sobe ou desce** a dobradiça automaticamente para ficar **pelo menos a 50 mm** do separador. Isto aplica-se:
+
+- ao que vê no ecrã 3D;
+- à **furação CNC** gerada para produção.
+
+Assim a ferragem não fica em cima do painel do SEPARADOR. Detalhe do SEPARADOR: [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
 
 ---
 
@@ -6333,7 +6357,7 @@ Aplicar etiquetas antes de mover peças da mesa de corte reduz trocas e ambiguid
 
 ## Portas e Gavetas
 URL: https://pimo.info/pt-pt/guias-utilizador/portas-e-gavetas/
-Configure portas e gavetas no PIMO PRO: tipos de frente, folgas, exclusão mútua e verificação de abertura antes da produção.
+Configure portas e gavetas no PIMO PRO: frentes, folgas e dobradiças que ficam a 50 mm do SEPARADOR.
 
 # Configurar portas, gavetas e frentes
 
@@ -6347,6 +6371,10 @@ No PIMO PRO, portas e gavetas definem a frente do módulo e disparam regras auto
 - Abertura da porta no viewport para ver o movimento.
 
 Ferragens (dobradiças, corrediças) seguem a configuração do módulo. Detalhe em [Ferragens](/pt-pt/funcionalidades/ferragens/).
+
+## Dobradiças junto a um SEPARADOR
+
+Se a posição de uma dobradiça da porta **coincidir com um SEPARADOR**, a dobradiça **sobe ou desce automaticamente** para ficar **pelo menos a 50 mm** do separador. Vê a alteração no ecrã e a mesma distância entra na **furação CNC** de produção. Sobre o SEPARADOR: [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
 
 ## Onde está no ecrã
 
@@ -6377,6 +6405,7 @@ Depois de configurar frentes:
 ## Dicas
 
 - Não force porta e gaveta no mesmo módulo: a app remove a porta ao ativar gavetas.
+- Com SEPARADOR e porta no mesmo módulo, confirme no 3D que as dobradiças ficaram afastadas do separador (mínimo 50 mm).
 - Em telemóvel, a janela de configuração abre como folha inferior; confirme sempre o botão de adicionar ou aplicar.
 - Para um bloco só com gavetas da Linha Branca, veja também o [armário com 3 gavetas](/pt-pt/linha-branca/armario-3-gavetas/).
 
@@ -6938,6 +6967,10 @@ Sim. Visitantes também podem pedir orçamento. Se enviar demasiados pedidos seg
 ## Posso misturar portas e gavetas no mesmo módulo?
 
 Não. Na mesma caixa, portas e gavetas são mutuamente exclusivas. Ao ativar gavetas, a porta é removida automaticamente.
+
+## A dobradiça pode coincidir com um SEPARADOR?
+
+Não fica em cima. Se a posição coincidir, a dobradiça sobe ou desce automaticamente para ficar pelo menos a 50 mm do SEPARADOR, no ecrã e na furação CNC. Guia: [Portas e gavetas](/pt-pt/guias-utilizador/portas-e-gavetas/).
 
 ## Quando devo clicar em "Gerar Design 3D"?
 
