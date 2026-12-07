@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07h",
+    title: "Sessão estável e orçamento para visitantes",
+    description:
+      "A sessão mantém-se ao recarregar o browser até terminar sessão; falhas de rede passageiras já não a cortam. Se a sessão deixar de ser válida, aparece uma mensagem clara e o trabalho local fica guardado. Visitantes continuam a poder pedir orçamento; se houver demasiados pedidos seguidos, a app pede para tentar mais tarde.",
+    publishedAt: "2026-12-07T20:00:00.000Z",
+    type: "update",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07g",
     title: "Alinhamento em mm, menu com várias peças e arranque mais rápido",
     description:

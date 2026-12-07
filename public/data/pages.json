@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:12:30.366Z",
+  "generatedAt": "2026-12-07T15:44:14.245Z",
   "items": [
     {
       "path": "/",
@@ -1251,7 +1251,7 @@
       "path": "/pt-pt/funcionalidades/orcamentos/",
       "file": "pages/pt-pt/funcionalidades/orcamentos.mdx",
       "title": "Orçamentos",
-      "description": "Pedir orçamento no PIMO PRO a partir do Início ou da exportação, com confirmação antes do envio.",
+      "description": "Pedir orçamento no PIMO PRO: visitantes incluídos, confirmação antes do envio e aviso se houver demasiados pedidos.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -1264,7 +1264,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false

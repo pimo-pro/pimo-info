@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:12:30.363Z",
+  "generatedAt": "2026-12-07T15:44:14.243Z",
   "items": [
     {
       "id": "pimo-pt",
@@ -36,7 +36,7 @@
       "summary": "O site oficial da aplicação e plataforma PIMO PRO, configurador paramétrico de mobiliário orientado à produção.",
       "whatIs": "O pimo.pro é o site oficial da aplicação e plataforma PIMO PRO: um configurador paramétrico de mobiliário que liga o desenho em 3D aos ficheiros técnicos de produção.",
       "ecosystemRole": "É o núcleo operacional do produto. É aqui que se configura o mobiliário e se prepara o fluxo técnico (lista de corte, nesting, exportação industrial e rastreio). Os restantes sites do ecossistema apontam para este papel, loja, ajuda, designs futuros e plano de negócio.",
-      "currentState": "Aplicação em produção. A página pública identifica o PIMO PRO como configurador paramétrico de mobiliário com apoio a máquinas CNC, lista de corte e ficheiros industriais (TCN e Drill XML).",
+      "currentState": "Aplicação em produção. Configurador paramétrico de mobiliário com apoio a máquinas CNC, lista de corte e ficheiros industriais (TCN e Drill XML). Ícone e imagem de partilha mais leves; rodapé acessível com teclado.",
       "futurePlans": "Continuar como plataforma oficial da aplicação, com evolução dos módulos da plataforma e ligação crescente aos domínios dedicados (como pimo.casa e pimo.design) quando estes tiverem conteúdo próprio.",
       "relatedIds": [
         "pimo-info",

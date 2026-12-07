@@ -107,7 +107,7 @@ export const features = [
     id: "orcamentos",
     name: "Orçamentos",
     summary:
-      "Pedido de orçamento a partir do Início ou da exportação: envia contacto, projeto, módulos e notas; a equipa confirma os preços na resposta.",
+      "Pedido de orçamento a partir do Início ou da exportação (também para visitantes). Se houver demasiados pedidos seguidos, a app pede para tentar mais tarde.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/orcamentos/",
     guidePath: "/pt-pt/documentacao-tecnica/orcamentos-p39/",
@@ -137,7 +137,7 @@ export const features = [
     id: "conta-e-acesso",
     name: "Conta e acesso",
     summary:
-      "Registo, entrar na conta, gravação online, mensagem clara sem permissão para alterar um projeto, Meus Projetos e partilhas com confirmação.",
+      "Registo e sessão que se mantém ao recarregar; falhas de rede passageiras não terminam a sessão; mensagem clara se a sessão deixar de ser válida, com trabalho local guardado.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/conta-e-acesso/",
     guidePath: "/pt-pt/guias-utilizador/gerir-projetos/",

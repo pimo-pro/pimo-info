@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T15:12:30.367Z
+Generated: 2026-12-07T15:44:14.246Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -96,10 +96,10 @@ Locale: pt-PT
 - PDF Técnico [implemented] https://pimo.info/pt-pt/funcionalidades/pdf-tecnico/, Relatório industrial do projeto (lista, materiais, ferragens). Continua disponível à parte do Desenho Técnico (PDF).
 - Desenho Técnico (PDF) [implemented] https://pimo.info/pt-pt/funcionalidades/desenho-tecnico-pdf/, Vista de linhas no viewer, PDF A4 com arestas e cotas técnicas, e guia na Ajuda. Não substitui o PDF Técnico industrial.
 - PIMO-TRAK [mixed] https://pimo.info/pt-pt/funcionalidades/pimo-trak/, Etiquetas QR (implementado) e rastreio industrial por peça (camada industrial).
-- Orçamentos [implemented] https://pimo.info/pt-pt/funcionalidades/orcamentos/, Pedido de orçamento a partir do Início ou da exportação: envia contacto, projeto, módulos e notas; a equipa confirma os preços na resposta.
+- Orçamentos [implemented] https://pimo.info/pt-pt/funcionalidades/orcamentos/, Pedido de orçamento a partir do Início ou da exportação (também para visitantes). Se houver demasiados pedidos seguidos, a app pede para tentar mais tarde.
 - Relatório final [implemented] https://pimo.info/pt-pt/funcionalidades/relatorio-final/, Vista de fecho do projeto com geometria 3D, botão Abrir projeto 3D, lista de caixas alinhada às etiquetas, PDF profissional e painéis de produção após a ordem de trabalho.
 - Módulo Industrial [mixed] https://pimo.info/pt-pt/funcionalidades/modulo-industrial/, Camada industrial (estações, work-orders, documentação). Evolui por fases; ver docs técnicos.
-- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo, entrar na conta, gravação online, mensagem clara sem permissão para alterar um projeto, Meus Projetos e partilhas com confirmação.
+- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão que se mantém ao recarregar; falhas de rede passageiras não terminam a sessão; mensagem clara se a sessão deixar de ser válida, com trabalho local guardado.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado até haver tradução; a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
 - Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Ambiente 3D de sala (paredes, luz) para contextualizar o mobiliário.
@@ -4792,13 +4792,17 @@ Ao partilhar um projeto com outra conta, o PIMO PRO mostra uma confirmação. Qu
 
 Use o ecrã de login com o email e a palavra-passe da conta. Depois de entrar, ou quando a sessão é renovada, o PIMO PRO tenta levá-lo de volta ao ecrã onde estava. A partir daí pode abrir o painel, **Meus Projetos** e o perfil.
 
+A sessão **mantém-se depois de recarregar o browser**, até escolher **Terminar sessão**. Em **Meus Projetos** e no resto da app continua autenticado sem ter de entrar de novo só por atualizar a página.
+
+Falhas de rede **passageiras** já não terminam a sessão sozinhas. Se a ligação voltar, continua no trabalho.
+
 Se a conta atual **não tiver acesso** a um projeto que exista só como rascunho local noutro contexto, esse rascunho **não abre automaticamente**. A cópia local mantém-se; use **Meus Projetos** para abrir o que a conta pode ver.
 
 Se tentar **gravar** um projeto sem permissão para o alterar, vê uma mensagem a dizer isso (já não aparece «projeto não encontrado»).
 
-## Se a sessão expirar
+## Se a sessão deixar de ser válida
 
-Se a sessão deixar de ser válida (por exemplo ao reabrir a aplicação ou a meio do trabalho), o PIMO PRO encaminha-o para o login de forma natural, como numa navegação normal. Não fica numa sessão antiga a meio: entra de novo e, sempre que possível, regressa ao sítio onde estava.
+Se a sessão deixar de ser válida, o PIMO PRO mostra uma **mensagem clara** e encaminha-o para o login. O **trabalho local** no browser **fica guardado**. Depois de entrar de novo, tenta regressar ao ecrã onde estava.
 
 ## Terminar sessão
 
@@ -5124,11 +5128,11 @@ Consolida as peças da cutlist e organiza o layout de corte, mostrando aproveita
 
 ## Orçamentos
 URL: https://pimo.info/pt-pt/funcionalidades/orcamentos/
-Pedir orçamento no PIMO PRO a partir do Início ou da exportação, com confirmação antes do envio.
+Pedir orçamento no PIMO PRO: visitantes incluídos, confirmação antes do envio e aviso se houver demasiados pedidos.
 
 # Orçamentos
 
-No PIMO PRO pode pedir um orçamento à equipa a partir do **painel Início** ou da janela de **exportação**. O pedido descreve o projeto; não calcula um preço automático.
+No PIMO PRO pode pedir um orçamento à equipa a partir do **painel Início** ou da janela de **exportação**. O pedido descreve o projeto; não calcula um preço automático. **Visitantes** também podem pedir orçamento.
 
 ## Pedir Orçamento no painel Início
 
@@ -5152,6 +5156,10 @@ Cada pedido enviado inclui:
 - notas que escrever
 
 A equipa confirma os preços na resposta. Os valores do resumo financeiro na aplicação só aparecem para contas com permissão para ver preços.
+
+## Demasiados pedidos seguidos
+
+Se enviar **demasiados pedidos seguidos**, o PIMO PRO pede para **tentar mais tarde**. Espere um pouco e volte a enviar quando puder.
 
 ## Relacionado
 
@@ -6856,13 +6864,25 @@ Se abrir um endereço que não existe na aplicação, aparece uma página **«n�
 
 O botão de idioma no cabeçalho mostra PT e fica desativado até haver tradução. A interface permanece em português. Detalhe em [Definições](/pt-pt/funcionalidades/definicoes/).
 
+## O ícone e a partilha de links ficaram mais rápidos?
+
+Sim. O ícone do PIMO PRO no browser e a imagem que aparece ao partilhar um link ficaram mais leves e carregam mais depressa. Os links do rodapé têm nomes acessíveis para teclado e leitores de ecrã.
+
 ## Como entro e saio da conta?
 
 Use **Entrar na conta** no ecrã de login. Depois de entrar (ou quando a sessão é renovada), a app tenta levá-lo de volta ao ecrã onde estava. Para sair, escolha **Terminar sessão**: a app envia-o de novo para o login. Detalhe em [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/).
 
+## A sessão mantém-se se eu atualizar a página?
+
+Sim. Depois de entrar, a sessão mantém-se ao recarregar o browser até fazer **Terminar sessão**. Falhas de rede passageiras já não terminam a sessão. Se a sessão deixar de ser válida, aparece uma mensagem clara e o trabalho local fica guardado. Detalhe em [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/).
+
 ## O que acontece se a sessão expirar?
 
-Se a sessão expirar, o PIMO PRO encaminha-o para o login de forma natural, como numa navegação normal. Depois de entrar de novo, tenta regressar ao ecrã onde estava. Detalhe em [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/).
+Se a sessão deixar de ser válida, o PIMO PRO mostra uma mensagem clara, guarda o trabalho local e encaminha-o para o login. Depois de entrar de novo, tenta regressar ao ecrã onde estava. Detalhe em [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/).
+
+## Posso pedir orçamento sem conta?
+
+Sim. Visitantes também podem pedir orçamento. Se enviar demasiados pedidos seguidos, a app pede para tentar mais tarde. Detalhe: [Orçamentos](/pt-pt/funcionalidades/orcamentos/).
 
 ## Posso misturar portas e gavetas no mesmo módulo?
 
@@ -6920,7 +6940,7 @@ Selecione várias peças com `Ctrl + clique` e use o **menu de contexto** (botã
 
 ## Como peço um orçamento?
 
-No painel **Início** use **Pedir Orçamento**, ou na exportação use **Salvar e pedir orçamento**. Confirme os dados antes de enviar. O pedido leva contacto, projeto, módulos e notas; a equipa confirma os preços na resposta. Abrir o formulário não inicia fabrico. Detalhe: [Orçamentos](/pt-pt/funcionalidades/orcamentos/).
+No painel **Início** use **Pedir Orçamento**, ou na exportação use **Salvar e pedir orçamento**. Confirme os dados antes de enviar. Visitantes também podem pedir. O pedido leva contacto, projeto, módulos e notas; a equipa confirma os preços na resposta. Abrir o formulário não inicia fabrico. Se houver demasiados pedidos seguidos, espere e tente mais tarde. Detalhe: [Orçamentos](/pt-pt/funcionalidades/orcamentos/).
 
 ## Os projetos podem ter o mesmo nome?
 
