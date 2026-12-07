@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:35:35.489Z",
+  "generatedAt": "2026-12-07T13:52:11.644Z",
   "items": [
     {
       "id": "configurador-3d",
@@ -148,7 +148,7 @@
     {
       "id": "conta-e-acesso",
       "name": "Conta e acesso",
-      "summary": "Registo, entrar na conta, visitantes e contas pendentes com gravação online, e Meus Projetos no PIMO PRO.",
+      "summary": "Registo, entrar na conta, visitantes e contas pendentes com gravação online, Meus Projetos e partilhas com confirmação e nome da conta quando conhecido.",
       "status": "implemented",
       "canonicalPath": "/pt-pt/funcionalidades/conta-e-acesso/",
       "guidePath": "/pt-pt/guias-utilizador/gerir-projetos/",

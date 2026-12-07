@@ -1,6 +1,6 @@
 ---
 title: "Gerir Projetos"
-description: "Guardar e abrir projetos no PIMO PRO: estado da gravação, nome como título, Meus Projetos e rascunhos locais."
+description: "Guardar e abrir projetos no PIMO PRO: janela Projetos, botão NOVO, partilhas, nome como título e rascunhos locais."
 category: guia
 tags:
   - guia
@@ -21,6 +21,18 @@ import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
 # Guardar, carregar e gerir projetos
 
 No PIMO PRO pode guardar projetos online na conta e também ter cópias locais no navegador. A lista **Meus Projetos** mostra os projetos da sua conta. Visitantes e contas ainda pendentes também passam a gravar os seus projetos online, não só no aparelho.
+
+## Janela Projetos (barra superior)
+
+No editor, o botão **PROJETO** abre a janela de projetos guardados. A janela cabe no ecrã: a lista faz scroll e o botão **Criar novo projeto** fica sempre visível. Depois de criar um projeto com sucesso, a janela fecha. Pode fechar também com **Escape**.
+
+## Botão NOVO
+
+O botão **NOVO** na barra superior só limpa o trabalho local neste browser e inicia um projeto novo. Os projetos já guardados na conta **não** são apagados. Se houver alterações por guardar, a app pergunta se quer guardar, descartar ou cancelar (Escape cancela).
+
+## Partilhas
+
+Nas partilhas do projeto, ao partilhar com uma conta aparece uma confirmação clara. Quando o nome da conta é conhecido, esse nome é mostrado na lista e na mensagem de sucesso, para reconhecer facilmente com quem partilhou.
 
 ## Estado da gravação
 
@@ -66,29 +78,39 @@ O armazenamento local no navegador continua a servir de apoio (auto-save e expor
 2. **Se a gravação falhar**  
    Prima **Tentar novamente**. O rascunho local mantém-se enquanto a gravação online não concluir.
 
-3. **Abrir Meus Projetos**  
+3. **Abrir a janela Projetos**  
+   No editor, use **PROJETO**. Crie ou carregue um projeto; Escape fecha a janela.
+
+4. **Abrir Meus Projetos**  
    Em `/meus-projetos`: projetos da sua conta, com metadados e miniaturas.
 
-4. **Carregar projeto**  
+5. **Carregar projeto**  
    Selecione o projeto e abra no workspace (só projetos a que a conta tem acesso).
 
-5. **Abrir no editor 3D**  
+6. **Abrir no editor 3D**  
    Use o botão **Abrir no editor 3D** se quiser editar no configurador da página inicial.
 
-6. **Duplicar ou renomear**  
+7. **Começar do zero neste browser**  
+   Use **NOVO** se quiser limpar só o trabalho local. Os projetos na conta mantêm-se.
+
+8. **Partilhar**  
+   Nas partilhas, escolha a conta e confirme. Veja a mensagem de confirmação e o nome quando estiver disponível.
+
+9. **Duplicar ou renomear**  
    Disponível por menu de contexto. Renomear muda só o título; os outros projetos mantêm-se intactos.
 
-7. **Exportar/Importar JSON**  
-   Recomendado para backup externo e partilha.
+10. **Exportar/Importar JSON**  
+    Recomendado para backup externo e partilha de ficheiro.
 
 ## Atenção
 
+- **NOVO** não apaga os projetos da conta: só limpa o trabalho local neste browser.
 - Se limpar os dados do browser, os projetos guardados localmente podem ser removidos. Os projetos da conta em **Meus Projetos** não dependem só do armazenamento local.
 - Um rascunho local de um projeto sem acesso na conta atual não abre sozinho ao iniciar a app.
 - Em falha de gravação online, use **Tentar novamente** antes de trocar de aparelho.
 - Criar, gravar ou renomear com um título já usado não apaga nem substitui outro projeto.
 
-Botões de conta e projetos: [cabeçalho](/pt-pt/referencia/botoes/#area-header).
+Botões de projetos e **NOVO**: [barra superior](/pt-pt/referencia/botoes/#area-barra-superior). Conta: [cabeçalho](/pt-pt/referencia/botoes/#area-header).
 
 <RelatedLinks
   items={[

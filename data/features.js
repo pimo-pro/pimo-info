@@ -137,7 +137,7 @@ export const features = [
     id: "conta-e-acesso",
     name: "Conta e acesso",
     summary:
-      "Registo, entrar na conta, visitantes e contas pendentes com gravação online, e Meus Projetos no PIMO PRO.",
+      "Registo, entrar na conta, visitantes e contas pendentes com gravação online, Meus Projetos e partilhas com confirmação e nome da conta quando conhecido.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/conta-e-acesso/",
     guidePath: "/pt-pt/guias-utilizador/gerir-projetos/",

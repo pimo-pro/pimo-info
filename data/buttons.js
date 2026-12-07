@@ -648,8 +648,22 @@ export const buttons = [
     "shortcut": null,
     "area": "barra-superior",
     "location": "Na janela de confirmação de novo projeto",
-    "action": "Descarta alterações e cria um novo projeto.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "action": "Descarta alterações locais e inicia um projeto novo neste browser.",
+    "effects": "O trabalho local atual é descartado. Os projetos guardados na conta mantêm-se.",
+    "featureIds": [
+      "configurador-3d"
+    ]
+  },
+  {
+    "id": "confirm-cancelar-novo",
+    "label": "Cancelar",
+    "iconName": "adminDocs",
+    "icon": null,
+    "shortcut": "Escape",
+    "area": "barra-superior",
+    "location": "Na janela de confirmação de novo projeto",
+    "action": "Fecha a confirmação sem criar projeto novo.",
+    "effects": "Mantém o trabalho atual. Escape faz o mesmo.",
     "featureIds": [
       "configurador-3d"
     ]
@@ -747,8 +761,8 @@ export const buttons = [
     "shortcut": null,
     "area": "barra-superior",
     "location": "Na janela de confirmação de novo projeto",
-    "action": "Guarda o projeto atual e cria um novo.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "action": "Guarda o projeto atual e inicia um projeto novo neste browser.",
+    "effects": "O projeto atual fica guardado. Depois abre um projeto novo local.",
     "featureIds": [
       "configurador-3d"
     ]
@@ -804,8 +818,8 @@ export const buttons = [
     "shortcut": null,
     "area": "barra-superior",
     "location": "No topo, ações de projeto",
-    "action": "Confirma e limpa o projeto local para iniciar sessão nova.",
-    "effects": "Limpar dados locais e iniciar sessão nova.",
+    "action": "Limpa o trabalho local neste browser e inicia um projeto novo.",
+    "effects": "Só afeta o trabalho local. Os projetos guardados na conta mantêm-se.",
     "featureIds": [
       "configurador-3d"
     ]
@@ -846,8 +860,8 @@ export const buttons = [
     "shortcut": null,
     "area": "barra-superior",
     "location": "No topo, ações de projeto",
-    "action": "Abre a lista/modal de projetos salvos.",
-    "effects": "Projetos salvos.",
+    "action": "Abre a janela de projetos guardados.",
+    "effects": "A janela cabe no ecrã, com botões sempre visíveis. Escape fecha a janela.",
     "featureIds": [
       "configurador-3d"
     ]
@@ -3387,11 +3401,26 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "Na janela Projetos guardados",
-    "action": "Actions.createNewProject.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "location": "Na janela Projetos guardados (botão sempre visível)",
+    "action": "Cria um projeto novo e guarda-o.",
+    "effects": "Após criar com sucesso, a janela fecha. Escape também fecha a janela.",
     "featureIds": [
       "configurador-3d"
+    ]
+  },
+  {
+    "id": "shares-partilhar-conta",
+    "label": "Partilhar com conta",
+    "iconName": "projects",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "Nas partilhas do projeto",
+    "action": "Partilha o projeto com uma conta escolhida.",
+    "effects": "Aparece uma confirmação. Quando o nome da conta é conhecido, esse nome é mostrado.",
+    "featureIds": [
+      "configurador-3d",
+      "conta-e-acesso"
     ]
   },
   {

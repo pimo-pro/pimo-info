@@ -76,7 +76,7 @@ export const pimoSystems = [
     purpose:
       "Listar, abrir e apresentar projetos guardados, separados do workspace de edição do configurador.",
     howItWorks:
-      "A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. A gravação no editor mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.",
+      "A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. No editor, a janela Projetos cabe no ecrã e fecha com Escape após criar. NOVO só limpa o trabalho local. Nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.",
     features: [
       "Índice de projetos da conta",
       "Acesso com sessão iniciada",
@@ -86,6 +86,8 @@ export const pimoSystems = [
       "Gravação online também para visitantes e contas pendentes",
       "Indicador de gravação local / online / falha",
       "Nome como título; criar ou gravar sem apagar outro projeto",
+      "Janela Projetos com botões sempre visíveis e Escape",
+      "Partilhas com confirmação e nome da conta",
     ],
     inputs: [
       "Projetos da conta",
@@ -98,10 +100,10 @@ export const pimoSystems = [
     ],
     relatedSystemIds: ["pimo-trak", "pimo-industrial", "pimo-nesting"],
     relatedFeatureIds: ["configurador-3d", "modulo-industrial", "conta-e-acesso"],
-    relatedButtonAreas: ["header"],
+    relatedButtonAreas: ["header", "barra-superior", "paineis-laterais"],
 
     statusNotes:
-      "Listagem, abertura e gravação online disponíveis. Estado «disponível».",
+      "Listagem, abertura, janela Projetos, partilhas e gravação online disponíveis. Estado «disponível».",
     canonicalPath: "/pt-pt/sistemas-pimo/pimo-projetos/",
   },
   {

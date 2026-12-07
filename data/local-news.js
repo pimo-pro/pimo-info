@@ -6,7 +6,16 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
-    version: "2026-12-07",
+    version: "2026-12-07c",
+    title: "Janela Projetos, botão NOVO e partilhas mais claras",
+    description:
+      "A janela de projetos cabe no ecrã com botões sempre visíveis e fecha com Escape depois de criar. O botão NOVO deixa claro que só limpa o trabalho local neste browser. Nas partilhas aparece uma confirmação e o nome da conta quando é conhecido.",
+    publishedAt: "2026-12-07T15:00:00.000Z",
+    type: "update",
+    author: "Equipa PIMO",
+  },
+  {
+    version: "2026-12-07b",
     title: "Nome do projeto sem apagar outro",
     description:
       "Criar ou gravar um projeto deixa de poder apagar outro com o mesmo nome. Cada projeto fica ligado a um identificador estável; o nome é só o título. Renomear atualiza o título sem substituir ficheiros de outros projetos.",

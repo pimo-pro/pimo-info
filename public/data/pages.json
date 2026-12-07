@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:35:35.492Z",
+  "generatedAt": "2026-12-07T13:52:11.646Z",
   "items": [
     {
       "path": "/",
@@ -991,7 +991,7 @@
       "path": "/pt-pt/funcionalidades/conta-e-acesso/",
       "file": "pages/pt-pt/funcionalidades/conta-e-acesso.mdx",
       "title": "Conta e acesso",
-      "description": "Entrar na conta, registo, visitantes, contas pendentes e Meus Projetos no PIMO PRO, com gravação online.",
+      "description": "Entrar na conta, registo, visitantes, contas pendentes, Meus Projetos e partilhas no PIMO PRO, com gravação online.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -1548,7 +1548,7 @@
       "path": "/pt-pt/guias-utilizador/gerir-projetos/",
       "file": "pages/pt-pt/guias-utilizador/gerir-projetos.mdx",
       "title": "Gerir Projetos",
-      "description": "Guardar e abrir projetos no PIMO PRO: estado da gravação, nome como título, Meus Projetos e rascunhos locais.",
+      "description": "Guardar e abrir projetos no PIMO PRO: janela Projetos, botão NOVO, partilhas, nome como título e rascunhos locais.",
       "author": "",
       "category": "guia",
       "tags": [
@@ -2080,7 +2080,7 @@
         "/pt-pt/funcionalidades/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
