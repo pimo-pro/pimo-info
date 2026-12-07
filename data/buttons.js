@@ -3466,7 +3466,7 @@ export const buttons = [
     "area": "paineis-laterais",
     "location": "No editor, notas do projeto",
     "action": "Escreve ou lê as notas do projeto.",
-    "effects": "As notas ficam guardadas com o projeto e continuam visíveis mesmo com uma caixa selecionada.",
+    "effects": "As notas ficam guardadas com o projeto (já não são só locais) e continuam visíveis mesmo com uma caixa selecionada.",
     "featureIds": [
       "configurador-3d"
     ]

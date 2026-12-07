@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T17:15:50.817Z
+Generated: 2026-12-07T17:19:12.920Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -2153,7 +2153,7 @@ features: conta-e-acesso, configurador-3d
 area: paineis-laterais
 location: No editor, notas do projeto
 action: Escreve ou lê as notas do projeto.
-effects: As notas ficam guardadas com o projeto e continuam visíveis mesmo com uma caixa selecionada.
+effects: As notas ficam guardadas com o projeto (já não são só locais) e continuam visíveis mesmo com uma caixa selecionada.
 shortcut: -
 features: configurador-3d
 
@@ -4783,7 +4783,7 @@ Ao abrir a **Ajuda** a partir do editor, o PIMO PRO pede confirmação antes de 
 
 ## Notas do projeto e seleção
 
-As **notas do projeto** ficam **guardadas com o projeto** e **continuam visíveis** com uma caixa selecionada. A tecla **Esc** limpa a seleção.
+As **notas do projeto** ficam **guardadas com o projeto** (já não são só locais) e **continuam visíveis** com uma caixa selecionada. A tecla **Esc** limpa a seleção.
 
 ## Caixas novas por omissão
 
@@ -5786,7 +5786,7 @@ Nos painéis laterais da caixa pode **Adicionar DIVISÓRIO** ou **Adicionar SEPA
 
 ## Notas do projeto
 
-As **notas do projeto** ficam **guardadas com o projeto** e **continuam visíveis** mesmo com uma caixa selecionada. Pode escrever ou ler as notas sem as perder ao clicar numa caixa.
+As **notas do projeto** ficam **guardadas com o projeto** (já não são só locais) e **continuam visíveis** mesmo com uma caixa selecionada. Pode escrever ou ler as notas sem as perder ao clicar numa caixa.
 
 A tecla **Esc** limpa a seleção da caixa.
 
@@ -7179,7 +7179,7 @@ Sim. Em **Meus Projetos**, o botão **Partilhar** mostra o **nome do projeto** d
 
 ## As notas do projeto desaparecem ao selecionar uma caixa?
 
-Não. As notas ficam guardadas com o projeto e continuam visíveis com uma caixa selecionada. **Esc** limpa a seleção. Guia: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/).
+Não. As notas ficam guardadas com o projeto (já não são só locais) e continuam visíveis com uma caixa selecionada. **Esc** limpa a seleção. Guia: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/).
 
 ## Ainda existe 18 mm no seletor rápido de espessura?
 

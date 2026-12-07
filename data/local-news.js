@@ -27,7 +27,7 @@ export const localNewsEntries = [
     version: "2026-12-07p",
     title: "Notas, caixas novas e Melamina Branco Mate",
     description:
-      "As notas do projeto ficam guardadas e continuam visíveis com uma caixa selecionada. Esc limpa a seleção. Cada caixa nova aparece com 600×720×560 mm ao lado da anterior, com estrutura de 19 mm. Novo material Melamina Branco Mate 19 mm. O cabeçalho da lista de corte e do PDF usa designer e cliente quando existirem. A opção 18 mm saiu do seletor rápido de espessura.",
+      "As notas do projeto ficam guardadas com o projeto (já não são só locais) e continuam visíveis com uma caixa selecionada. Esc limpa a seleção. Cada caixa nova aparece com 600×720×560 mm ao lado da anterior, com estrutura de 19 mm. Novo material Melamina Branco Mate 19 mm. O cabeçalho da lista de corte e do PDF usa designer e cliente quando existirem. A opção 18 mm saiu do seletor rápido de espessura.",
     publishedAt: "2026-12-08T03:00:00.000Z",
     type: "update",
     author: "Equipa PIMO",
