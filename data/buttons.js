@@ -3295,8 +3295,8 @@ export const buttons = [
     "shortcut": null,
     "area": "paineis-laterais",
     "location": "Em cada SEPARADOR (painéis laterais / camadas)",
-    "action": "Insere uma caixa nova no vão sob o SEPARADOR.",
-    "effects": "A caixa fica ligada ao módulo do SEPARADOR, sem pés, e acompanha o módulo se o mover.",
+    "action": "Insere uma caixa nova no vão por baixo do SEPARADOR.",
+    "effects": "A caixa fica ligada ao módulo base, sem pés, e acompanha o módulo base se o mover.",
     "featureIds": [
       "configurador-3d",
       "divisorias-e-separadores"

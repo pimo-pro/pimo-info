@@ -99,7 +99,7 @@ export const glossaryTerms = [
     term: "SEPARADOR",
     aliases: ["separador", "SEP", "div-sep"],
     definition:
-      "Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). Em cada SEPARADOR pode «Inserir caixa nesta secção»: a caixa fica no vão sob o SEP, ligada ao módulo, sem pés, e acompanha o módulo se o mover. A folga de 1 mm por lado aplica-se só às prateleiras móveis. Se alterar a profundidade, os furos nas laterais acompanham a nova medida. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).",
+      "Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). Em cada SEPARADOR pode «Inserir caixa nesta secção»: a caixa fica no vão por baixo do SEP, ligada ao módulo base, sem pés, e acompanha o módulo base se o mover. A folga de 1 mm por lado aplica-se só às prateleiras móveis. Se alterar a profundidade, os furos nas laterais acompanham a nova medida. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).",
     unit: "mm",
     status: "implemented",
     relatedPaths: [
