@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07e",
+    title: "Ícone, imagem de partilha e rodapé mais acessíveis",
+    description:
+      "O ícone do PIMO PRO no browser e a imagem que aparece ao partilhar um link ficaram mais leves, por isso carregam mais depressa. Os links do rodapé passaram a ter nomes acessíveis, o que facilita a navegação só com teclado e com leitores de ecrã.",
+    publishedAt: "2026-12-07T17:00:00.000Z",
+    type: "update",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07d",
     title: "Editor mais estável: Início, zoom, WebGL e Ajuda",
     description:

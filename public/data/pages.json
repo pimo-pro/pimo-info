@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:09:02.035Z",
+  "generatedAt": "2026-12-07T14:31:24.989Z",
   "items": [
     {
       "path": "/",
@@ -1939,7 +1939,7 @@
         "/pt-pt/perguntas-frequentes/",
         "/pt-pt/guias-utilizador/"
       ],
-      "lastUpdated": "2026-11-10",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
