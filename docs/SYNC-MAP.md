@@ -228,9 +228,9 @@ DIVISÓRIO e SEPARADOR no editor (lista de corte e vista 3D). Só o que o utiliz
 | Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
 | Cobertura | `domain-div-sep` em `scripts/generate-coverage.cjs` |
 
-**Adicionado / alterado:** actualizar largura do SEPARADOR fixo (vão interno exacto), folga só em prateleiras móveis, furos que acompanham a profundidade, dobradiças da porta a pelo menos 50 mm do SEPARADOR (ecrã e CNC), e alturas de prateleiras / lado E-D no painel DIVISÓRIOS; regenerar artefactos.  
+**Adicionado / alterado:** actualizar largura do SEPARADOR fixo (vão interno exacto), folga só em prateleiras móveis, furos que acompanham a profundidade, dobradiças da porta a pelo menos 50 mm do SEPARADOR (ecrã e CNC), alturas de prateleiras / lado E-D no painel DIVISÓRIOS, e **«Inserir caixa nesta secção»** em cada SEPARADOR (vão sob o SEP, sem pés, acompanha o módulo); regenerar artefactos.  
 **Removido:** marcar na página se DIV ou SEP deixar de existir; actualizar botões e cobertura.  
-**Ignorar:** detalhe interno de geometria DIV/SEP, caminhos de código, painéis de administração.
+**Ignorar:** detalhe interno de geometria DIV/SEP, IDs de host, caminhos de código, painéis de administração.
 
 ---
 

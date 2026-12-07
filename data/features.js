@@ -60,7 +60,7 @@ export const features = [
     id: "divisorias-e-separadores",
     name: "Divisórias e separadores",
     summary:
-      "DIVISÓRIO e SEPARADOR na caixa. Com DIV, alturas exactas das prateleiras e lado esquerdo/direito no painel DIVISÓRIOS. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.",
+      "DIVISÓRIO e SEPARADOR na caixa. Em cada SEPARADOR pode «Inserir caixa nesta secção» (vão sob o SEP, sem pés, acompanha o módulo). Com DIV, alturas exactas das prateleiras e lado no painel DIVISÓRIOS. SEPARADOR com vão interno exacto e furos que acompanham a profundidade.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/divisorias-e-separadores/",
     guidePath: "/pt-pt/guias-utilizador/lista-de-corte/",

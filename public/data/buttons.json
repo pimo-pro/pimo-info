@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:13:14.462Z",
+  "generatedAt": "2026-12-07T18:22:14.773Z",
   "areas": [
     {
       "id": "header",
@@ -62,7 +62,7 @@
       "name": "Atalhos de teclado"
     }
   ],
-  "count": 314,
+  "count": 315,
   "items": [
     {
       "id": "kbd-history-h",
@@ -3265,6 +3265,21 @@
         "divisorias-e-separadores",
         "lista-de-corte",
         "portas-e-gavetas"
+      ]
+    },
+    {
+      "id": "divsep-inserir-caixa-seccao",
+      "label": "Inserir caixa nesta secção",
+      "iconName": "furniture",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "Em cada SEPARADOR (painéis laterais / camadas)",
+      "action": "Insere uma caixa nova no vão sob o SEPARADOR.",
+      "effects": "A caixa fica ligada ao módulo do SEPARADOR, sem pés, e acompanha o módulo se o mover.",
+      "featureIds": [
+        "configurador-3d",
+        "divisorias-e-separadores"
       ]
     },
     {

@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07x",
+    title: "Inserir caixa nesta secção sob o SEPARADOR",
+    description:
+      "Em cada SEPARADOR pode usar «Inserir caixa nesta secção». A caixa nova fica no vão sob o SEP, ligada ao módulo, sem pés, e acompanha o módulo se o mover.",
+    publishedAt: "2026-12-08T11:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07w",
     title: "Portas com abertura para cima ou para baixo no 3D",
     description:

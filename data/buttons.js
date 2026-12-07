@@ -3288,6 +3288,21 @@ export const buttons = [
     ]
   },
   {
+    "id": "divsep-inserir-caixa-seccao",
+    "label": "Inserir caixa nesta secção",
+    "iconName": "furniture",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "Em cada SEPARADOR (painéis laterais / camadas)",
+    "action": "Insere uma caixa nova no vão sob o SEPARADOR.",
+    "effects": "A caixa fica ligada ao módulo do SEPARADOR, sem pés, e acompanha o módulo se o mover.",
+    "featureIds": [
+      "configurador-3d",
+      "divisorias-e-separadores"
+    ]
+  },
+  {
     "id": "calc-apagar-caixa",
     "label": "Apagar caixa",
     "iconName": "furniture",

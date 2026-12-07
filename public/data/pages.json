@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:13:14.463Z",
+  "generatedAt": "2026-12-07T18:22:14.775Z",
   "items": [
     {
       "path": "/",
@@ -1063,7 +1063,7 @@
       "path": "/pt-pt/funcionalidades/divisorias-e-separadores/",
       "file": "pages/pt-pt/funcionalidades/divisorias-e-separadores.mdx",
       "title": "Divisórias e separadores",
-      "description": "DIVISÓRIO e SEPARADOR no PIMO PRO: alturas de prateleiras no DIV, vão interno exacto e furos que acompanham a profundidade.",
+      "description": "DIVISÓRIO e SEPARADOR no PIMO PRO: inserir caixa na secção, alturas de prateleiras no DIV e vão interno exacto.",
       "author": "",
       "category": "funcionalidade",
       "tags": [

@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T18:13:14.465Z
+Generated: 2026-12-07T18:22:14.777Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -67,7 +67,7 @@ Locale: pt-PT
 - Orla: Rebordo/fita de orla aplicada a arestas de painéis. O projeto guarda presets e peças com orla; entra no cálculo industrial e documental.
 - Dimensões (L×A×P): Dimensões do módulo: largura, altura e profundidade. No painel Dimensões da caixa também há posição X, Y e Z em milímetros. A altura mostra o corpo e, com pés, também pés e total (mínimo dos pés 40 mm). Nas cotas do conjunto, com pés homogéneos, vê A pés, A corpo e A total. As profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.
 - Lista de corte (cutlist): Lista de peças fabricáveis gerada após «Gerar Design 3D», com dimensões em mm, material, espessura e quantidades. Inclui DIVISÓRIO e SEPARADOR quando existem na caixa.
-- SEPARADOR: Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis. Se alterar a profundidade, os furos nas laterais acompanham a nova medida. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).
+- SEPARADOR: Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). Em cada SEPARADOR pode «Inserir caixa nesta secção»: a caixa fica no vão sob o SEP, ligada ao módulo, sem pés, e acompanha o módulo se o mover. A folga de 1 mm por lado aplica-se só às prateleiras móveis. Se alterar a profundidade, os furos nas laterais acompanham a nova medida. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).
 - DIVISÓRIO: Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede. Com DIVISÓRIO, as alturas exactas das prateleiras e o lado esquerdo/direito editam-se no painel DIVISÓRIOS. Se alterar a profundidade, os furos no cima e no fundo acompanham a nova medida no 3D e nos ficheiros de produção.
 - Prateleira: Painel horizontal no interior da caixa. Pode editar a altura (centro vertical) de cada uma. Sem DIVISÓRIO, a ficha de prateleiras define essas alturas; com DIVISÓRIO, as alturas exactas e o lado esquerdo/direito ficam no painel DIVISÓRIOS. Às prateleiras móveis aplica-se folga de 1 mm por lado.
 - Nesting / Layout de Corte: Distribuição das peças nas chapas. Modo Fast: estimativa rápida. Modo PRO: otimização com rotação quando aplicável (pode afetar orientação de furação, validar TCN/Drill XML).
@@ -94,7 +94,7 @@ Locale: pt-PT
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, incluindo Melamina Branco Mate 19 mm. No seletor rápido de espessura a opção 18 mm saiu. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Portas com abertura para cima ou para baixo mantêm a posição no 3D ao editar a altura. Porta dupla Esquerda/direita ou Cima e baixo. Gavetas embutidas na caixa. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.
 - Prateleiras [implemented] https://pimo.info/pt-pt/funcionalidades/prateleiras/, Altura editável de cada prateleira. Sem DIVISÓRIO define na ficha de prateleiras; com DIV as alturas exactas e o lado esquerdo/direito ficam no painel DIVISÓRIOS.
-- Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. Com DIV, alturas exactas das prateleiras e lado esquerdo/direito no painel DIVISÓRIOS. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.
+- Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. Em cada SEPARADOR pode «Inserir caixa nesta secção» (vão sob o SEP, sem pés, acompanha o módulo). Com DIV, alturas exactas das prateleiras e lado no painel DIVISÓRIOS. SEPARADOR com vão interno exacto e furos que acompanham a profundidade.
 - Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D. O cabeçalho usa designer e cliente do projeto quando existirem. O SEPARADOR fixo entra com a largura exacta do vão interno; a profundidade de DIV/SEP mantém os furos alinhados na produção.
 - Nesting Fast/PRO [implemented] https://pimo.info/pt-pt/funcionalidades/nesting-fast-pro/, Layout de corte em chapa: Fast (estimativa) e PRO (otimização).
 - Exportação TCN / Drill XML [implemented] https://pimo.info/pt-pt/funcionalidades/exportacao-tcn-drill-xml/, Ficheiros industriais `.tcn` e Drill XML via menu Arquivos CNC.
@@ -118,12 +118,12 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (314)
+## UI buttons (315)
 - Cabeçalho: 14 controlos
 - Navegação lateral: 9 controlos
 - Barra superior: 38 controlos
 - Ferramentas 3D: 4 controlos
-- Painéis laterais: 54 controlos
+- Painéis laterais: 55 controlos
 - Menu de contexto: 91 controlos
 - Exportação e gravação: 21 controlos
 - Barra inferior: 22 controlos
@@ -2055,6 +2055,14 @@ action: Adiciona um separador à caixa com a largura exacta do vão interno.
 effects: Na vista 3D e na lista de corte o SEPARADOR fixo usa o vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis. Ao mudar a profundidade, os furos acompanham a peça. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).
 shortcut: -
 features: configurador-3d, divisorias-e-separadores, lista-de-corte, portas-e-gavetas
+
+## Button: Inserir caixa nesta secção
+area: paineis-laterais
+location: Em cada SEPARADOR (painéis laterais / camadas)
+action: Insere uma caixa nova no vão sob o SEPARADOR.
+effects: A caixa fica ligada ao módulo do SEPARADOR, sem pés, e acompanha o módulo se o mover.
+shortcut: -
+features: configurador-3d, divisorias-e-separadores
 
 ## Button: Apagar caixa
 area: paineis-laterais
@@ -4991,7 +4999,7 @@ Guia completo: [Guia do Desenho Técnico](/pt-pt/guias-utilizador/desenho-tecnic
 
 ## Divisórias e separadores
 URL: https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/
-DIVISÓRIO e SEPARADOR no PIMO PRO: alturas de prateleiras no DIV, vão interno exacto e furos que acompanham a profundidade.
+DIVISÓRIO e SEPARADOR no PIMO PRO: inserir caixa na secção, alturas de prateleiras no DIV e vão interno exacto.
 
 # Divisórias e separadores
 
@@ -5025,9 +5033,19 @@ No detalhe de cada porta pode escolher de **2 a 7** dobradiças ou **Automático
 
 Se ativar **«Gavetas embutidas na caixa»** e usar um **SEPARADOR**, as **gavetas** ficam na **secção de baixo** e a **porta começa logo acima**. Pode pôr várias gavetas nessa zona. Detalhe: [Portas e gavetas](/pt-pt/funcionalidades/portas-e-gavetas/).
 
+## Inserir caixa nesta secção
+
+Em cada **SEPARADOR** pode usar **«Inserir caixa nesta secção»**. A caixa nova:
+
+- fica no **vão sob o SEPARADOR**;
+- fica **ligada** ao módulo onde está o SEPARADOR;
+- fica **sem pés**;
+- **acompanha** esse módulo se o mover.
+
 ## Onde vê a mudança
 
 - No painel DIVISÓRIOS: altura de cada prateleira e lado esquerdo/direito.
+- Em cada SEPARADOR: acção **«Inserir caixa nesta secção»**.
 - No editor principal, na vista 3D da caixa.
 - Na lista de corte, na linha do SEPARADOR ou DIVISÓRIO.
 - Nos ficheiros de produção, com os furos alinhados à profundidade actual.
@@ -5887,7 +5905,9 @@ Pode **editar a altura** de cada prateleira. **Sem DIVISÓRIO**, faça-o na **fi
 
 ## Divisórias e separadores
 
-Nos painéis laterais da caixa pode **Adicionar DIVISÓRIO** ou **Adicionar SEPARADOR**. O SEPARADOR fixo usa a largura exacta do vão interno; a folga de 1 mm por lado fica só nas prateleiras móveis. Se alterar a profundidade, os furos nas laterais (ou cima/fundo) acompanham a peça no 3D e nos ficheiros de produção. Ver [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
+Nos painéis laterais da caixa pode **Adicionar DIVISÓRIO** ou **Adicionar SEPARADOR**. O SEPARADOR fixo usa a largura exacta do vão interno; a folga de 1 mm por lado fica só nas prateleiras móveis. Se alterar a profundidade, os furos nas laterais (ou cima/fundo) acompanham a peça no 3D e nos ficheiros de produção.
+
+Em cada **SEPARADOR** pode usar **«Inserir caixa nesta secção»**: a caixa nova fica no vão sob o SEP, ligada ao módulo, **sem pés**, e acompanha o módulo se o mover. Ver [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
 
 ## Notas do projeto
 
@@ -6465,7 +6485,7 @@ Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para ele
 Com **Mover** ativo, a seta **Y** controla a elevação da caixa:
 
 - **Caixas sem pés** ou **já libertadas do chão** (por exemplo armários de parede e empilhamento): a seta Y eleva ou desce a caixa de imediato.
-- **Caixas ligadas a uma secção de outra caixa** ficam **sem pés** (não precisam desligar pés à mão).
+- **Caixas ligadas a uma secção de outra caixa** (por exemplo com **«Inserir caixa nesta secção»** num SEPARADOR) ficam **sem pés** e **acompanham** o módulo se o mover.
 - **Caixas de chão com pés**: ficam **assentes no chão por omissão**. Ao arrastar a seta Y, libertam a altura e o PIMO PRO guarda essa posição. A altura mínima dos pés é **40 mm**.
 - **Desativar os pés** no cartão da caixa continua a funcionar: a caixa deixa de ficar presa ao chão pelos pés e pode subir com a seta Y.
 
@@ -7342,6 +7362,10 @@ Com a ferramenta **Mover** (`M`), use a seta **Y** do gizmo. Caixas sem pés ou 
 ## Qual é a altura mínima dos pés?
 
 **40 mm**. Caixas ligadas a uma secção de outra caixa ficam sem pés. O aviso de pés altos não aparece com pés padrão (100 mm) em gavetas típicas; só propõe reduzir quando faz sentido. Nas cotas do conjunto, com pés homogéneos, vê **A pés**, **A corpo** e **A total**. Guia: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) e [Medições e cotas](/pt-pt/guias-utilizador/medicoes-e-cotas/).
+
+## Posso inserir uma caixa sob um SEPARADOR?
+
+Sim. Em cada **SEPARADOR** use **«Inserir caixa nesta secção»**. A caixa fica no vão sob o SEP, ligada ao módulo, **sem pés**, e acompanha o módulo se o mover. Guia: [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
 
 ## Posso colocar a caixa com valores exactos em mm?
 
