@@ -99,7 +99,7 @@ Locale: pt-PT
 - Orçamentos [implemented] https://pimo.info/pt-pt/funcionalidades/orcamentos/, Pedido de orçamento a partir do Início ou da exportação (também para visitantes). Se houver demasiados pedidos seguidos, a app pede para tentar mais tarde.
 - Relatório final [implemented] https://pimo.info/pt-pt/funcionalidades/relatorio-final/, Vista de fecho do projeto com geometria 3D, botão Abrir projeto 3D, lista de caixas alinhada às etiquetas, PDF profissional e painéis de produção após a ordem de trabalho.
 - Módulo Industrial [mixed] https://pimo.info/pt-pt/funcionalidades/modulo-industrial/, Camada industrial (estações, work-orders, documentação). Evolui por fases; ver docs técnicos.
-- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão que se mantém ao recarregar; falhas de rede passageiras não terminam a sessão; mensagem clara se a sessão deixar de ser válida, com trabalho local guardado.
+- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado até haver tradução; a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
 - Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Ambiente 3D de sala (paredes, luz) para contextualizar o mobiliário.

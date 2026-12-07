@@ -205,7 +205,7 @@ Entrar na conta, terminar sessão e perfil (não é um sistema de produto como T
 | FAQ | `/pt-pt/perguntas-frequentes/` (entrar, terminar sessão, sessão expirada) |
 | Cobertura | `route-login`, `route-me`, `domain-auth` em `scripts/generate-coverage.cjs` |
 
-**Adicionado / alterado:** atualizar fluxos públicos (entrar, sair, perfil, sessão expirada).  
+**Adicionado / alterado:** atualizar fluxos públicos (entrar, sair, perfil, sessão estável enquanto trabalha, sessão expirada).  
 **Removido:** marcar na página se um fluxo deixar de existir; atualizar FAQ e cobertura.  
 **Ignorar:** detalhe interno de autenticação, gestão privilegiada, infra.
 

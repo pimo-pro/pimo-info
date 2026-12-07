@@ -148,7 +148,7 @@ export const features = [
     id: "conta-e-acesso",
     name: "Conta e acesso",
     summary:
-      "Registo e sessão que se mantém ao recarregar; falhas de rede passageiras não terminam a sessão; mensagem clara se a sessão deixar de ser válida, com trabalho local guardado.",
+      "Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/conta-e-acesso/",
     guidePath: "/pt-pt/guias-utilizador/gerir-projetos/",

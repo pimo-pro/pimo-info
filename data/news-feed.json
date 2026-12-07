@@ -1,7 +1,15 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-12-07T16:20:08.355Z",
+  "fetchedAt": "2026-12-07T16:32:04.322Z",
   "entries": [
+    {
+      "version": "2026-12-07l",
+      "title": "Sessão estável enquanto trabalha",
+      "description": "A sessão do PIMO PRO mantém-se ativa enquanto trabalha. Já não aparecem pedidos inesperados para voltar a entrar a meio do trabalho",
+      "publishedAt": "2026-12-07T23:30:00.000Z",
+      "type": "fix",
+      "author": "Equipa PIMO"
+    },
     {
       "version": "2026-12-07k",
       "title": "Dobradiças afastam-se do SEPARADOR",

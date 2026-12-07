@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T16:20:08.035Z
+Generated: 2026-12-07T16:32:04.005Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -102,7 +102,7 @@ Locale: pt-PT
 - Orçamentos [implemented] https://pimo.info/pt-pt/funcionalidades/orcamentos/, Pedido de orçamento a partir do Início ou da exportação (também para visitantes). Se houver demasiados pedidos seguidos, a app pede para tentar mais tarde.
 - Relatório final [implemented] https://pimo.info/pt-pt/funcionalidades/relatorio-final/, Vista de fecho do projeto com geometria 3D, botão Abrir projeto 3D, lista de caixas alinhada às etiquetas, PDF profissional e painéis de produção após a ordem de trabalho.
 - Módulo Industrial [mixed] https://pimo.info/pt-pt/funcionalidades/modulo-industrial/, Camada industrial (estações, work-orders, documentação). Evolui por fases; ver docs técnicos.
-- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão que se mantém ao recarregar; falhas de rede passageiras não terminam a sessão; mensagem clara se a sessão deixar de ser válida, com trabalho local guardado.
+- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado até haver tradução; a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
 - Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Ambiente 3D de sala (paredes, luz) para contextualizar o mobiliário.
@@ -4797,7 +4797,9 @@ Ao partilhar um projeto com outra conta, o PIMO PRO mostra uma confirmação. Qu
 
 Use o ecrã de login com o email e a palavra-passe da conta. Depois de entrar, ou quando a sessão é renovada, o PIMO PRO tenta levá-lo de volta ao ecrã onde estava. A partir daí pode abrir o painel, **Meus Projetos** e o perfil.
 
-A sessão **mantém-se depois de recarregar o browser**, até escolher **Terminar sessão**. Em **Meus Projetos** e no resto da app continua autenticado sem ter de entrar de novo só por atualizar a página.
+A sessão **mantém-se ativa enquanto trabalha** e também **depois de recarregar o browser**, até escolher **Terminar sessão**. Em **Meus Projetos** e no resto da app continua autenticado sem ter de entrar de novo só por atualizar a página.
+
+Já **não** aparecem pedidos inesperados para **voltar a entrar a meio do trabalho**. Pode desenhar e gravar com a sessão estável.
 
 Falhas de rede **passageiras** já não terminam a sessão sozinhas. Se a ligação voltar, continua no trabalho.
 
@@ -6954,7 +6956,7 @@ Use **Entrar na conta** no ecrã de login. Depois de entrar (ou quando a sessão
 
 ## A sessão mantém-se se eu atualizar a página?
 
-Sim. Depois de entrar, a sessão mantém-se ao recarregar o browser até fazer **Terminar sessão**. Falhas de rede passageiras já não terminam a sessão. Se a sessão deixar de ser válida, aparece uma mensagem clara e o trabalho local fica guardado. Detalhe em [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/).
+Sim. Depois de entrar, a sessão **mantém-se ativa enquanto trabalha** e também ao recarregar o browser, até fazer **Terminar sessão**. Já não aparecem pedidos inesperados para voltar a entrar a meio do trabalho. Falhas de rede passageiras já não terminam a sessão. Se a sessão deixar de ser válida, aparece uma mensagem clara e o trabalho local fica guardado. Detalhe em [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/).
 
 ## O que acontece se a sessão expirar?
 
