@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:08:17.671Z",
+  "generatedAt": "2026-12-07T13:35:35.492Z",
   "items": [
     {
       "path": "/",
@@ -1548,7 +1548,7 @@
       "path": "/pt-pt/guias-utilizador/gerir-projetos/",
       "file": "pages/pt-pt/guias-utilizador/gerir-projetos.mdx",
       "title": "Gerir Projetos",
-      "description": "Guardar e abrir projetos no PIMO PRO: estado da gravação, Meus Projetos, visitantes e rascunhos locais.",
+      "description": "Guardar e abrir projetos no PIMO PRO: estado da gravação, nome como título, Meus Projetos e rascunhos locais.",
       "author": "",
       "category": "guia",
       "tags": [

@@ -3768,8 +3768,8 @@ export const buttons = [
     "shortcut": null,
     "area": "paineis-laterais",
     "location": "Na janela Projetos guardados",
-    "action": "Entra em modo de renomeação.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "action": "Entra em modo de renomeação do título do projeto.",
+    "effects": "Atualiza o título sem substituir ficheiros de outros projetos.",
     "featureIds": [
       "configurador-3d"
     ]

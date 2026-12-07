@@ -7,6 +7,15 @@
 export const localNewsEntries = [
   {
     version: "2026-12-07",
+    title: "Nome do projeto sem apagar outro",
+    description:
+      "Criar ou gravar um projeto deixa de poder apagar outro com o mesmo nome. Cada projeto fica ligado a um identificador estável; o nome é só o título. Renomear atualiza o título sem substituir ficheiros de outros projetos.",
+    publishedAt: "2026-12-07T14:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
+    version: "2026-12-07",
     title: "Seta Y do gizmo eleva caixas no viewer",
     description:
       "Com Mover ativo, a seta Y eleva caixas sem pés ou já libertadas do chão (armários de parede e empilhamento). Caixas de chão com pés continuam assentes por omissão; ao arrastar Y libertam a altura e guardam a posição. Desativar os pés no cartão da caixa continua a funcionar.",

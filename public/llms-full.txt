@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T13:08:17.672Z
+Generated: 2026-12-07T13:35:35.493Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -74,7 +74,7 @@ Locale: pt-PT
 - Relatório final: Vista de fecho do projeto no PIMO PRO: geometria 3D, botão Abrir projeto 3D, lista de caixas com os mesmos identificadores das etiquetas, PDF profissional alinhado com a vista, imagens atualizadas quando está online, e painéis de produção só depois da ordem de trabalho. Não substitui a análise documental em PIMO PROJETOS nem o PDF Técnico industrial.
 - Desenho Técnico (PDF): Documento A4 horizontal com vistas, arestas de painéis, portas, gavetas e remates, e cotas técnicas. No viewer há o botão Desenho Técnico (vista de linhas sem alterar o projeto). Guia na Ajuda. Não substitui o PDF Técnico industrial. Entra por omissão no ZIP.
 - PIMO TRAK: Sistema de ordens de trabalho e rastreamento da produção, incluindo etiquetas QR UEE v5. Estado parcial no código: work orders e etiquetas existem; algumas páginas agregadas ainda podem estar incompletas.
-- PIMO PROJETOS: Área da app para listar e abrir projetos da conta. No editor, a gravação mostra estado local, online ou falha (com Tentar novamente). Visitantes e contas pendentes também gravam online.
+- PIMO PROJETOS: Área da app para listar e abrir projetos da conta. No editor, a gravação mostra estado local, online ou falha (com Tentar novamente). Visitantes e contas pendentes também gravam online. Cada projeto tem um identificador estável; o nome é só o título, e criar ou gravar não apaga outro projeto com o mesmo nome.
 - PIMO NESTING: Sistema próprio de nesting (Nesting V3): layout manual/automático de peças em chapas com exportação PDF, TCN e etiquetas. Distinto do nesting Fast/PRO do pipeline de exportação do configurador.
 - PIMO INDUSTRIAL: Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial, rotas reais com canvas de demonstração na home.
 - PIMO DRILL: Sistema dedicado de furação (UI 2D/3D), acessível em https://pimo.pro/industrial/pimo-drill. Estado: em desenvolvimento. A exportação Drill XML pelo configurador («Arquivos CNC») está disponível à parte.
@@ -2323,8 +2323,8 @@ features: configurador-3d
 ## Button: Renomear
 area: paineis-laterais
 location: Na janela Projetos guardados
-action: Entra em modo de renomeação.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+action: Entra em modo de renomeação do título do projeto.
+effects: Atualiza o título sem substituir ficheiros de outros projetos.
 shortcut: -
 features: configurador-3d
 
@@ -2750,8 +2750,8 @@ id: pimo-projetos
 status: disponivel
 definition: Área para listar e abrir projetos da conta no PIMO PRO, com showroom e análise quando aplicável.
 purpose: Listar, abrir e apresentar projetos guardados, separados do workspace de edição do configurador.
-howItWorks: A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. A gravação no editor mostra estado local, online ou falha (com Tentar novamente). Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.
-features: Índice de projetos da conta | Acesso com sessão iniciada | Cartões de projeto com navegação | Showroom de projetos | Análise industrial online (quando disponível) | Gravação online também para visitantes e contas pendentes | Indicador de gravação local / online / falha
+howItWorks: A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. A gravação no editor mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.
+features: Índice de projetos da conta | Acesso com sessão iniciada | Cartões de projeto com navegação | Showroom de projetos | Análise industrial online (quando disponível) | Gravação online também para visitantes e contas pendentes | Indicador de gravação local / online / falha | Nome como título; criar ou gravar sem apagar outro projeto
 inputs: Projetos da conta | Sessão iniciada ou modo visitante / conta pendente
 outputs: Lista e abertura de projetos | Vista showroom | Entrada para análise industrial
 relatedSystems: pimo-trak, pimo-industrial, pimo-nesting
@@ -5793,7 +5793,7 @@ Nomes exactos no menu: [Referência de botões (exportação)](/pt-pt/referencia
 
 ## Gerir Projetos
 URL: https://pimo.info/pt-pt/guias-utilizador/gerir-projetos/
-Guardar e abrir projetos no PIMO PRO: estado da gravação, Meus Projetos, visitantes e rascunhos locais.
+Guardar e abrir projetos no PIMO PRO: estado da gravação, nome como título, Meus Projetos e rascunhos locais.
 
 # Guardar, carregar e gerir projetos
 
@@ -5815,9 +5815,11 @@ O indicador ajuda a perceber se pode fechar o browser com segurança ou se ainda
 
 Para entrar na conta, veja [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/). A área [PIMO PROJETOS](/pt-pt/sistemas-pimo/pimo-projetos/) (`/PROJETOS`) também lista projetos da conta para consulta e abertura.
 
-## Nome de um projeto novo
+## Nome e identidade do projeto
 
-Cada projeto novo recebe automaticamente um nome diferente dos projetos já existentes. Se escrever o mesmo nome à mão em projetos diferentes, continuam separados: a lista deixa de mostrar entradas duplicadas.
+Criar ou gravar um projeto deixa de poder apagar outro com o mesmo nome. Cada projeto fica ligado a um identificador estável; o nome é só o título que vê na lista.
+
+Pode ter vários projetos com o mesmo título: continuam separados. Ao **renomear**, atualiza o título sem substituir ficheiros de outros projetos.
 
 ## Abrir no editor 3D
 
@@ -5851,7 +5853,7 @@ O armazenamento local no navegador continua a servir de apoio (auto-save e expor
    Use o botão **Abrir no editor 3D** se quiser editar no configurador da página inicial.
 
 6. **Duplicar ou renomear**  
-   Disponível por menu de contexto.
+   Disponível por menu de contexto. Renomear muda só o título; os outros projetos mantêm-se intactos.
 
 7. **Exportar/Importar JSON**  
    Recomendado para backup externo e partilha.
@@ -5861,6 +5863,7 @@ O armazenamento local no navegador continua a servir de apoio (auto-save e expor
 - Se limpar os dados do browser, os projetos guardados localmente podem ser removidos. Os projetos da conta em **Meus Projetos** não dependem só do armazenamento local.
 - Um rascunho local de um projeto sem acesso na conta atual não abre sozinho ao iniciar a app.
 - Em falha de gravação online, use **Tentar novamente** antes de trocar de aparelho.
+- Criar, gravar ou renomear com um título já usado não apaga nem substitui outro projeto.
 
 Botões de conta e projetos: [cabeçalho](/pt-pt/referencia/botoes/#area-header).
 
@@ -6779,9 +6782,9 @@ Com a ferramenta **Mover** (`M`), use a seta **Y** do gizmo. Caixas sem pés ou 
 
 No painel **Início** use **Pedir Orçamento**, ou na exportação use **Salvar e pedir orçamento**. Confirme os dados antes de enviar. O pedido leva contacto, projeto, módulos e notas; a equipa confirma os preços na resposta. Abrir o formulário não inicia fabrico. Detalhe: [Orçamentos](/pt-pt/funcionalidades/orcamentos/).
 
-## Os projetos novos podem ter o mesmo nome?
+## Os projetos podem ter o mesmo nome?
 
-Cada projeto novo recebe automaticamente um nome diferente dos já existentes. Se escrever o mesmo nome à mão em projetos diferentes, continuam separados e a lista deixa de mostrar duplicados. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+Sim. O nome é só o título. Cada projeto fica ligado a um identificador estável, por isso criar ou gravar um projeto com o mesmo título de outro não o apaga. Renomear atualiza o título sem substituir ficheiros de outros projetos. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
 
 ## Como fazer backup de projetos?
 
@@ -6911,8 +6914,8 @@ Detalhe: [guia de exportação](/pt-pt/guias-utilizador/exportacao/), [Exportaç
 
 ## 9) Guardar e gerir o projeto
 
-1. Guarde manualmente (ou deixe o auto-save atuar no browser).
-2. Em **Meus Projetos** (`/meus-projetos`) vê os projetos da sua conta; pode abrir, duplicar, renomear e exportar/importar JSON.
+1. Guarde manualmente (ou deixe o auto-save atuar no browser). Criar ou gravar com o mesmo título de outro projeto não o apaga: o nome é só o título.
+2. Em **Meus Projetos** (`/meus-projetos`) vê os projetos da sua conta; pode abrir, duplicar, renomear e exportar/importar JSON. Renomear muda só o título.
 
 Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
 
@@ -7076,6 +7079,8 @@ Gestão e visualização de projetos PIMO guardados.
 No espaço de trabalho 3D, o indicador de gravação mostra se o projeto está **local**, **online** ou em **falha**. Em falha, use **Tentar novamente**.
 
 Visitantes e contas pendentes também gravam online. Se a conta atual não tiver acesso a um projeto, o rascunho local desse projeto não abre automaticamente (a cópia local mantém-se).
+
+Criar ou gravar um projeto não apaga outro com o mesmo nome: o nome é só o título; cada projeto tem um identificador estável. Renomear atualiza o título sem substituir ficheiros de outros projetos.
 
 Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/). Conta: [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/).
 

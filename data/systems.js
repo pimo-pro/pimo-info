@@ -76,7 +76,7 @@ export const pimoSystems = [
     purpose:
       "Listar, abrir e apresentar projetos guardados, separados do workspace de edição do configurador.",
     howItWorks:
-      "A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. A gravação no editor mostra estado local, online ou falha (com Tentar novamente). Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.",
+      "A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. A gravação no editor mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.",
     features: [
       "Índice de projetos da conta",
       "Acesso com sessão iniciada",
@@ -85,6 +85,7 @@ export const pimoSystems = [
       "Análise industrial online (quando disponível)",
       "Gravação online também para visitantes e contas pendentes",
       "Indicador de gravação local / online / falha",
+      "Nome como título; criar ou gravar sem apagar outro projeto",
     ],
     inputs: [
       "Projetos da conta",

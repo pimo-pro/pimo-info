@@ -173,7 +173,7 @@ export const glossaryTerms = [
     term: "PIMO PROJETOS",
     aliases: ["PROJETOS", "/PROJETOS"],
     definition:
-      "Área da app para listar e abrir projetos da conta. No editor, a gravação mostra estado local, online ou falha (com Tentar novamente). Visitantes e contas pendentes também gravam online.",
+      "Área da app para listar e abrir projetos da conta. No editor, a gravação mostra estado local, online ou falha (com Tentar novamente). Visitantes e contas pendentes também gravam online. Cada projeto tem um identificador estável; o nome é só o título, e criar ou gravar não apaga outro projeto com o mesmo nome.",
     status: "implemented",
     relatedPaths: [
       "/pt-pt/sistemas-pimo/pimo-projetos/",
