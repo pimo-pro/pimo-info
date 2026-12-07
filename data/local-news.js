@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07u",
+    title: "Pés: mínimo 40 mm, avisos e cotas A pés / A corpo",
+    description:
+      "A altura mínima dos pés continua a ser 40 mm. Caixas ligadas a uma secção de outra caixa ficam sem pés. O aviso de pés altos deixa de aparecer com pés padrão (100 mm) em gavetas típicas e só propõe reduzir quando faz sentido. Nas cotas do conjunto, com pés homogéneos, vê A pés e A corpo além de A total.",
+    publishedAt: "2026-12-08T08:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07t",
     title: "Gavetas embutidas na caixa",
     description:

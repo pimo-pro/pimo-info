@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T17:35:21.099Z
+Generated: 2026-12-07T17:54:41.990Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -65,7 +65,7 @@ Locale: pt-PT
 - Material: Material de painel aplicado à carcaça e/ou frentes. Inclui espessura e custo; frentes (portas/gavetas) podem ter material diferente da carcaça.
 - Espessura: Espessura do painel em milímetros. No seletor rápido, valores comuns incluem 16 mm e 19 mm; a opção 18 mm saiu desse seletor. A cutlist e o nesting agrupam por espessura.
 - Orla: Rebordo/fita de orla aplicada a arestas de painéis. O projeto guarda presets e peças com orla; entra no cálculo industrial e documental.
-- Dimensões (L×A×P): Dimensões do módulo: largura, altura e profundidade. No painel Dimensões da caixa também há posição X, Y e Z em milímetros. A altura mostra o corpo e, com pés, também pés e total; as profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.
+- Dimensões (L×A×P): Dimensões do módulo: largura, altura e profundidade. No painel Dimensões da caixa também há posição X, Y e Z em milímetros. A altura mostra o corpo e, com pés, também pés e total (mínimo dos pés 40 mm). Nas cotas do conjunto, com pés homogéneos, vê A pés, A corpo e A total. As profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.
 - Lista de corte (cutlist): Lista de peças fabricáveis gerada após «Gerar Design 3D», com dimensões em mm, material, espessura e quantidades. Inclui DIVISÓRIO e SEPARADOR quando existem na caixa.
 - SEPARADOR: Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis. Se alterar a profundidade, os furos nas laterais acompanham a nova medida. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR (ecrã e furação CNC).
 - DIVISÓRIO: Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede. Se alterar a profundidade, os furos no cima e no fundo acompanham a nova medida no 3D e nos ficheiros de produção.
@@ -89,7 +89,7 @@ Locale: pt-PT
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
 
 ## Features
-- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: notas do projeto guardadas e visíveis com caixa selecionada, caixas novas 600×720×560 mm com estrutura 19 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
+- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, incluindo Melamina Branco Mate 19 mm. No seletor rápido de espessura a opção 18 mm saiu. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Gavetas embutidas na caixa permitem gavetas, porta e prateleiras no mesmo módulo. Porta dupla Esquerda/direita ou Cima e baixo. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.
 - Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.
@@ -2367,9 +2367,9 @@ features: configurador-3d
 
 ## Button: Pés
 area: paineis-laterais
-location: No painel Móveis (lado esquerdo)
-action: Abre/configura opções de pés no painel de móveis.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+location: No painel Móveis (lado esquerdo) e opções da caixa
+action: Configura os pés da caixa (altura mínima 40 mm).
+effects: Caixas ligadas a uma secção de outra caixa ficam sem pés. O aviso de pés altos não aparece com pés padrão (100 mm) em gavetas típicas; só propõe reduzir quando faz sentido.
 shortcut: -
 features: configurador-3d
 
@@ -4809,6 +4809,12 @@ Cada caixa nova aparece com **600×720×560 mm**, com estrutura de **19 mm**, **
 
 Com uma caixa selecionada, em **Dimensões da caixa** pode definir a **posição X, Y e Z em milímetros**, para colocar a caixa com precisão. O painel também mostra **Altura (corpo)** e, se houver pés, a altura dos pés e o total. Nas profundidades, a externa e a útil interna têm texto de ajuda curto (profundidade total exterior e cavidade interna após costa e folgas).
 
+## Pés: mínimo, secções e avisos
+
+A **altura mínima dos pés** é **40 mm**. **Caixas ligadas a uma secção de outra caixa** ficam **sem pés**. O aviso de **pés altos** deixa de aparecer com pés padrão (**100 mm**) em gavetas típicas; só propõe um valor a reduzir quando a altura fica desproporcional.
+
+Nas **Medidas do Conjunto**, com pés homogéneos, as cotas mostram **A pés** e **A corpo** além de **A total**. Detalhe: [Medições e cotas](/pt-pt/guias-utilizador/medicoes-e-cotas/).
+
 ## Desbloquear / Bloquear na toolbar 3D
 
 Na toolbar 3D da página inicial, o estado **Desbloquear / Bloquear** fica **guardado no projeto** e **mantém-se depois de recarregar a página**.
@@ -5815,8 +5821,14 @@ Com uma caixa selecionada, o painel **Dimensões da caixa** mostra:
 
 - **Posição X, Y e Z** em milímetros: coloca a caixa selecionada com precisão no espaço 3D.
 - **Altura (corpo)**: altura do corpo do módulo.
-- Com pés ativos: texto com a altura dos **pés** e o **total** (corpo + pés).
+- Com pés ativos: texto com a altura dos **pés** e o **total** (corpo + pés). A altura mínima dos pés é **40 mm**.
 - **Profundidade**: valores de profundidade externa e útil interna, cada um com uma frase de ajuda (exterior total da caixa; cavidade interna após costa e folgas).
+
+## Pés da caixa
+
+- A **altura mínima dos pés** é **40 mm**.
+- **Caixas ligadas a uma secção de outra caixa** ficam **sem pés**.
+- O aviso de **pés altos** **não aparece** com pés padrão (**100 mm**) em gavetas típicas. Só propõe um valor a reduzir quando a altura dos pés fica desproporcional.
 
 ## Divisórias e separadores
 
@@ -6308,11 +6320,13 @@ Não substituem o [Desenho Técnico (PDF)](/pt-pt/guias-utilizador/desenho-tecni
 
 ### Painel da caixa
 
-No painel lateral da caixa selecionada, **Altura (corpo)** edita a altura do corpo; com pés ativos vê também pés e total. As profundidades externa e útil interna incluem uma frase de ajuda. Detalhe: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/).
+No painel lateral da caixa selecionada, **Altura (corpo)** edita a altura do corpo; com pés ativos vê também pés e total (mínimo dos pés **40 mm**). As profundidades externa e útil interna incluem uma frase de ajuda. Detalhe: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/).
 
 ### Medidas do Conjunto
 
 Na barra superior do espaço 3D, **Medidas do Conjunto** liga cotas do conjunto no ecrã. O tamanho das etiquetas fica **legível e estável** ao aproximar ou afastar a câmara (escala corrigida). Pode usar em conjunto com a vista de linhas do botão **Desenho Técnico**, sem alterar o projeto.
+
+Quando os **pés são homogéneos** no conjunto, as cotas mostram **A pés** e **A corpo** além de **A total**, para separar a altura dos pés, do corpo e do total.
 
 No painel de medições internas pode medir distâncias pontuais no cenário quando precisar de um vão específico (por exemplo entre duas faces).
 
@@ -6396,7 +6410,8 @@ Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para ele
 Com **Mover** ativo, a seta **Y** controla a elevação da caixa:
 
 - **Caixas sem pés** ou **já libertadas do chão** (por exemplo armários de parede e empilhamento): a seta Y eleva ou desce a caixa de imediato.
-- **Caixas de chão com pés**: ficam **assentes no chão por omissão**. Ao arrastar a seta Y, libertam a altura e o PIMO PRO guarda essa posição.
+- **Caixas ligadas a uma secção de outra caixa** ficam **sem pés** (não precisam desligar pés à mão).
+- **Caixas de chão com pés**: ficam **assentes no chão por omissão**. Ao arrastar a seta Y, libertam a altura e o PIMO PRO guarda essa posição. A altura mínima dos pés é **40 mm**.
 - **Desativar os pés** no cartão da caixa continua a funcionar: a caixa deixa de ficar presa ao chão pelos pés e pode subir com a seta Y.
 
 Use isto para colocar um módulo na parede, empilhar sobre outro ou subir um módulo de chão depois de o libertar.
@@ -7254,6 +7269,10 @@ Não. A opção **18 mm** saiu do seletor rápido. Use as espessuras disponívei
 ## Como elevo uma caixa no viewer 3D?
 
 Com a ferramenta **Mover** (`M`), use a seta **Y** do gizmo. Caixas sem pés ou já libertadas do chão sobem de imediato (armários de parede e empilhamento). Caixas de chão com pés ficam assentes por omissão; ao arrastar Y libertam a altura e guardam a posição. Também pode desativar os pés no cartão da caixa. Guia: [Mover e posicionar](/pt-pt/guias-utilizador/mover-e-posicionar/).
+
+## Qual é a altura mínima dos pés?
+
+**40 mm**. Caixas ligadas a uma secção de outra caixa ficam sem pés. O aviso de pés altos não aparece com pés padrão (100 mm) em gavetas típicas; só propõe reduzir quando faz sentido. Nas cotas do conjunto, com pés homogéneos, vê **A pés**, **A corpo** e **A total**. Guia: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/) e [Medições e cotas](/pt-pt/guias-utilizador/medicoes-e-cotas/).
 
 ## Posso colocar a caixa com valores exactos em mm?
 

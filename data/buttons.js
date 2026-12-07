@@ -3848,9 +3848,9 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Móveis (lado esquerdo)",
-    "action": "Abre/configura opções de pés no painel de móveis.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "location": "No painel Móveis (lado esquerdo) e opções da caixa",
+    "action": "Configura os pés da caixa (altura mínima 40 mm).",
+    "effects": "Caixas ligadas a uma secção de outra caixa ficam sem pés. O aviso de pés altos não aparece com pés padrão (100 mm) em gavetas típicas; só propõe reduzir quando faz sentido.",
     "featureIds": [
       "configurador-3d"
     ]
