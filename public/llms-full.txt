@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T18:32:24.798Z
+Generated: 2026-12-07T21:49:47.194Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -118,9 +118,9 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (315)
+## UI buttons (316)
 - Cabeçalho: 14 controlos
-- Navegação lateral: 9 controlos
+- Navegação lateral: 10 controlos
 - Barra superior: 38 controlos
 - Ferramentas 3D: 4 controlos
 - Painéis laterais: 55 controlos
@@ -1923,8 +1923,16 @@ features: sala-e-ambiente
 ## Button: Info
 area: navegacao-lateral
 location: Na barra lateral esquerda
-action: Abre o painel Info (ajuda rápida no app).
-effects: O painel do lado esquerdo muda para a secção escolhida.
+action: Abre o painel Info (ajuda rápida no app, com o separador Botões).
+effects: O painel do lado esquerdo muda para Info. No separador Botões encontra a descrição em português de cada botão e ícone.
+shortcut: -
+features: configurador-3d
+
+## Button: Botões
+area: navegacao-lateral
+location: No painel Info (barra lateral esquerda)
+action: Mostra o inventário de botões e ícones com descrição em português.
+effects: Lista os controlos da interface para consulta rápida dentro da app.
 shortcut: -
 features: configurador-3d
 
@@ -7557,7 +7565,7 @@ Abra-a quando:
 
 ### [Botões e controlos](/pt-pt/referencia/botoes/)
 
-Catálogo principal: barras, painéis, exportação, atalhos e áreas da interface. Cada entrada liga às funcionalidades relacionadas. Comece aqui na dúvida de rótulo.
+Catálogo principal: barras, painéis, exportação, atalhos e áreas da interface. Na app, o painel Info tem o separador Botões com a mesma ideia em português. Cada entrada liga às funcionalidades relacionadas. Comece aqui na dúvida de rótulo.
 
 ### [Como funciona](/pt-pt/como-funciona/)
 
@@ -7604,13 +7612,15 @@ Catálogo de botões do PIMO PRO: o que fazem, onde aparecem no ecrã e com que 
 
 Guia visual dos controlos do PIMO PRO para quem desenha, vende ou fabrica. Cada entrada mostra o ícone, o nome, onde aparece no ecrã, o que faz, o que acontece a seguir e a ligação à funcionalidade ou guia correspondente.
 
+No painel **Info** da barra lateral existe agora o separador **Botões**, com a descrição em português de cada botão e ícone, para consulta rápida dentro da app. Este catálogo em pimo.info é o espelho completo dessa referência.
+
 Para o fluxo completo (da conta ao projeto final), comece por [Primeiros passos](/pt-pt/primeiros-passos/). Nas páginas de [funcionalidades](/pt-pt/funcionalidades/) encontra os botões ligados a cada área.
 
 ## Áreas principais
 
 - **Cabeçalho**: conta, Meus Projetos, definições, tema e troca entre áreas PIMO (marca Pimo casa)
 - **Barra superior**: **PROJETO** abre a janela de projetos (cabe no ecrã; Escape fecha); **NOVO** só limpa o trabalho local neste browser
-- **Navegação lateral**: Início (Pedir Orçamento, Apagar módulo), Móveis, Modelos, Acessórios, Calculadora, Info
+- **Navegação lateral**: Início (Pedir Orçamento, Apagar módulo), Móveis, Modelos, Acessórios, Calculadora, Info (com o separador Botões)
 - **Barra inferior**: lista de corte, nesting, exportações e ferramentas do dia a dia
 - **Exportação e gravação**: PDF, lista de corte, etiquetas, ficheiros de máquina, pacotes e pedido de orçamento
 - **Menu de contexto**: ações sobre caixas, frentes e sala (clique direito)

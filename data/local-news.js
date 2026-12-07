@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07y",
+    title: "Separador Botões no painel Info",
+    description:
+      "No painel Info do PIMO PRO existe agora o separador «Botões», com a descrição em português de cada botão e ícone.",
+    publishedAt: "2026-12-08T12:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07x",
     title: "Inserir caixa nesta secção sob o SEPARADOR",
     description:

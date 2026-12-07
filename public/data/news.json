@@ -1,7 +1,15 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-12-07T18:32:25.088Z",
+  "fetchedAt": "2026-12-07T21:49:47.622Z",
   "entries": [
+    {
+      "version": "2026-12-07y",
+      "title": "Separador Botões no painel Info",
+      "description": "No painel Info do PIMO PRO existe agora o separador «Botões», com a descrição em português de cada botão e ícone",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "type": "feature",
+      "author": "Equipa PIMO"
+    },
     {
       "version": "2026-12-07x",
       "title": "Inserir caixa nesta secção sob o SEPARADOR",
@@ -2479,14 +2487,6 @@
       "title": "P3.9 - Documentação oficial atualizada: integração completa das Fases 1 - 4 em /documentacao, /project-progress, /paine",
       "description": "P3.9 - Documentação oficial atualizada: integração completa das Fases 1 - 4 em /documentacao, /project-progress, /painel-referencia e nova secção /ajuda. Sistema financeiro industrial P3.9 totalmente documentado",
       "publishedAt": "2026-07-24T17:38:00.828Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0724.1755",
-      "title": "P3.9 - Fases 1 - 3c concluídas: Orçamentos, unificação ferragens, CNC/Drill, desperdício/serragem, chapas reais/MO/logí",
-      "description": "P3.9 - Fases 1 - 3c concluídas: Orçamentos, unificação ferragens, CNC/Drill, desperdício/serragem, chapas reais/MO/logística (modo exclusivo). Baseline intacto com defaults",
-      "publishedAt": "2026-07-24T16:56:13.003Z",
       "type": "feature",
       "author": "pimo-pro"
     }

@@ -3051,8 +3051,22 @@ export const buttons = [
     "shortcut": null,
     "area": "navegacao-lateral",
     "location": "Na barra lateral esquerda",
-    "action": "Abre o painel Info (ajuda rápida no app).",
-    "effects": "O painel do lado esquerdo muda para a secção escolhida.",
+    "action": "Abre o painel Info (ajuda rápida no app, com o separador Botões).",
+    "effects": "O painel do lado esquerdo muda para Info. No separador Botões encontra a descrição em português de cada botão e ícone.",
+    "featureIds": [
+      "configurador-3d"
+    ]
+  },
+  {
+    "id": "info-tab-botoes",
+    "label": "Botões",
+    "iconName": "info",
+    "icon": null,
+    "shortcut": null,
+    "area": "navegacao-lateral",
+    "location": "No painel Info (barra lateral esquerda)",
+    "action": "Mostra o inventário de botões e ícones com descrição em português.",
+    "effects": "Lista os controlos da interface para consulta rápida dentro da app.",
     "featureIds": [
       "configurador-3d"
     ]

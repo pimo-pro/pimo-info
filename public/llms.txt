@@ -115,9 +115,9 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (315)
+## UI buttons (316)
 - Cabeçalho: 14 controlos
-- Navegação lateral: 9 controlos
+- Navegação lateral: 10 controlos
 - Barra superior: 38 controlos
 - Ferramentas 3D: 4 controlos
 - Painéis laterais: 55 controlos

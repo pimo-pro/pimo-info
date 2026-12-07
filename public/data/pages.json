@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:32:24.796Z",
+  "generatedAt": "2026-12-07T21:49:47.193Z",
   "items": [
     {
       "path": "/",
@@ -2111,7 +2111,7 @@
         "/pt-pt/funcionalidades/",
         "/pt-pt/guias-utilizador/atalhos-teclado/"
       ],
-      "lastUpdated": "2026-11-10",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false

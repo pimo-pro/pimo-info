@@ -40,12 +40,15 @@ Se a mudança afetar cobertura de rotas/conceitos, editar também `scripts/gener
 | Página | `/pt-pt/referencia/botoes/` → `pages/pt-pt/referencia/botoes.mdx` |
 | Índice referência | `pages/pt-pt/referencia/index.mdx`, `pages/pt-pt/referencia/_meta.js` |
 | UI que lê o catálogo | `components/ButtonsCatalog.jsx` |
+| Na app | Painel Info → separador **Botões** (descrição em português de cada controlo) |
+| Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
 | Cobertura | `scripts/generate-coverage.cjs` (domínio `domain-buttons`) |
 | Regenerar | `llms.txt`, `llms-full.txt`, `public/data/buttons.json`, sitemap se houver página nova |
 
 **Adicionado:** entrada em `data/buttons.js` + texto na página de botões se o rótulo/área for novo.  
 **Alterado:** atualizar campos (label, location, action, effects, shortcut, icon, sourceFile).  
-**Removido:** retirar a entrada do catálogo; se a área inteira desaparecer, limpar secção na página e referências em features/sistemas.
+**Removido:** retirar a entrada do catálogo; se a área inteira desaparecer, limpar secção na página e referências em features/sistemas.  
+**Ignorar (não publicar):** toggle interno `?btnids=1`, números `£N` sobre controlos, e notas sobre PDF/cutlist/exportações ligadas a esse modo de inventário.
 
 ---
 
