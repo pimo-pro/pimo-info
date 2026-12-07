@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:59:46.255Z",
+  "generatedAt": "2026-12-07T17:08:17.319Z",
   "items": [
     {
       "path": "/",
@@ -1205,7 +1205,7 @@
         "/pt-pt/funcionalidades/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-10-14",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1309,7 +1309,7 @@
         "/pt-pt/guias-utilizador/exportacao/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-11-03",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1636,7 +1636,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false

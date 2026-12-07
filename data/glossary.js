@@ -52,7 +52,7 @@ export const glossaryTerms = [
     term: "Espessura",
     aliases: ["thickness", "espessura_mm"],
     definition:
-      "Espessura do painel em milímetros. Valores comuns industriais no fluxo incluem 16 mm e 19 mm; a cutlist e o nesting agrupam por espessura.",
+      "Espessura do painel em milímetros. No seletor rápido, valores comuns incluem 16 mm e 19 mm; a opção 18 mm saiu desse seletor. A cutlist e o nesting agrupam por espessura.",
     unit: "mm",
     status: "implemented",
     relatedPaths: ["/pt-pt/funcionalidades/lista-de-corte/"],
@@ -205,7 +205,7 @@ export const glossaryTerms = [
     term: "PIMO PROJETOS",
     aliases: ["PROJETOS", "/PROJETOS"],
     definition:
-      "Área da app para listar e abrir projetos da conta. No editor, a janela Projetos cabe no ecrã e fecha com Escape; NOVO só limpa o trabalho local; nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, e criar ou gravar não apaga outro projeto com o mesmo nome.",
+      "Área da app para listar e abrir projetos da conta. Em Meus Projetos, o botão Partilhar mostra o nome do projeto. No editor, a janela Projetos cabe no ecrã e fecha com Escape; NOVO só limpa o trabalho local; nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, e criar ou gravar não apaga outro projeto com o mesmo nome.",
     status: "implemented",
     relatedPaths: [
       "/pt-pt/sistemas-pimo/pimo-projetos/",

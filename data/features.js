@@ -20,7 +20,7 @@ export const features = [
     id: "configurador-3d",
     name: "Configurador 3D",
     summary:
-      "Modelação paramétrica no workspace 3D: posição X, Y e Z em mm na caixa selecionada, Bloquear/Desbloquear da toolbar guardado no projeto, alinhamento com distância em mm e arranque mais leve.",
+      "Modelação paramétrica no workspace 3D: notas do projeto guardadas e visíveis com caixa selecionada, caixas novas 600×720×560 mm com estrutura 19 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/configurador-3d/",
     guidePath: "/pt-pt/guias-utilizador/criar-caixa/",
@@ -30,7 +30,7 @@ export const features = [
     id: "materiais",
     name: "Materiais",
     summary:
-      "Materiais de carcaça e frentes, com espessura e custo. Presets no painel direito só quando o 3D está pronto.",
+      "Materiais de carcaça e frentes, incluindo Melamina Branco Mate 19 mm. No seletor rápido de espessura a opção 18 mm saiu. Presets no painel direito só quando o 3D está pronto.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/materiais/",
     guidePath: "/pt-pt/guias-utilizador/materiais/",
@@ -60,7 +60,7 @@ export const features = [
     id: "lista-de-corte",
     name: "Lista de Corte",
     summary:
-      "Cutlist em mm gerada a partir do design 3D. O SEPARADOR fixo entra com a largura exacta do vão interno; a profundidade de DIV/SEP mantém os furos alinhados na produção.",
+      "Cutlist em mm gerada a partir do design 3D. O cabeçalho usa designer e cliente do projeto quando existirem. O SEPARADOR fixo entra com a largura exacta do vão interno; a profundidade de DIV/SEP mantém os furos alinhados na produção.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/lista-de-corte/",
     guidePath: "/pt-pt/guias-utilizador/lista-de-corte/",

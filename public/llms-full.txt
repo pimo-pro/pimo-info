@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T16:59:46.257Z
+Generated: 2026-12-07T17:08:17.321Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -63,7 +63,7 @@ Locale: pt-PT
 - Módulo / Caixa: Unidade de mobiliário no projeto (ex.: base de cozinha, roupeiro). Na aplicação fala-se em caixa ou módulo para o mesmo conceito.
 - Peça: Painel ou elemento fabricável derivado do módulo (lateral, cima, fundo, frente, etc.), com dimensões em milímetros na lista de corte.
 - Material: Material de painel aplicado à carcaça e/ou frentes. Inclui espessura e custo; frentes (portas/gavetas) podem ter material diferente da carcaça.
-- Espessura: Espessura do painel em milímetros. Valores comuns industriais no fluxo incluem 16 mm e 19 mm; a cutlist e o nesting agrupam por espessura.
+- Espessura: Espessura do painel em milímetros. No seletor rápido, valores comuns incluem 16 mm e 19 mm; a opção 18 mm saiu desse seletor. A cutlist e o nesting agrupam por espessura.
 - Orla: Rebordo/fita de orla aplicada a arestas de painéis. O projeto guarda presets e peças com orla; entra no cálculo industrial e documental.
 - Dimensões (L×A×P): Dimensões do módulo: largura, altura e profundidade. No painel Dimensões da caixa também há posição X, Y e Z em milímetros. A altura mostra o corpo e, com pés, também pés e total; as profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.
 - Lista de corte (cutlist): Lista de peças fabricáveis gerada após «Gerar Design 3D», com dimensões em mm, material, espessura e quantidades. Inclui DIVISÓRIO e SEPARADOR quando existem na caixa.
@@ -76,7 +76,7 @@ Locale: pt-PT
 - Relatório final: Vista de fecho do projeto no PIMO PRO: geometria 3D, botão Abrir projeto 3D, lista de caixas com os mesmos identificadores das etiquetas, PDF profissional alinhado com a vista, imagens atualizadas quando está online, e painéis de produção só depois da ordem de trabalho. Não substitui a análise documental em PIMO PROJETOS nem o PDF Técnico industrial.
 - Desenho Técnico (PDF): Documento A4 horizontal com vistas, arestas de painéis, portas, gavetas e remates, e cotas técnicas. No viewer há o botão Desenho Técnico (vista de linhas sem alterar o projeto). Guia na Ajuda. Não substitui o PDF Técnico industrial. Entra por omissão no ZIP.
 - PIMO TRAK: Sistema de ordens de trabalho e rastreamento da produção, incluindo etiquetas QR UEE v5. Estado parcial no código: work orders e etiquetas existem; algumas páginas agregadas ainda podem estar incompletas.
-- PIMO PROJETOS: Área da app para listar e abrir projetos da conta. No editor, a janela Projetos cabe no ecrã e fecha com Escape; NOVO só limpa o trabalho local; nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, e criar ou gravar não apaga outro projeto com o mesmo nome.
+- PIMO PROJETOS: Área da app para listar e abrir projetos da conta. Em Meus Projetos, o botão Partilhar mostra o nome do projeto. No editor, a janela Projetos cabe no ecrã e fecha com Escape; NOVO só limpa o trabalho local; nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, e criar ou gravar não apaga outro projeto com o mesmo nome.
 - PIMO NESTING: Sistema próprio de nesting (Nesting V3): layout manual/automático de peças em chapas com exportação PDF, TCN e etiquetas. Distinto do nesting Fast/PRO do pipeline de exportação do configurador.
 - PIMO INDUSTRIAL: Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial, rotas reais com canvas de demonstração na home.
 - PIMO DRILL: Sistema dedicado de furação (UI 2D/3D), acessível em https://pimo.pro/industrial/pimo-drill. Estado: em desenvolvimento. A exportação Drill XML pelo configurador («Arquivos CNC») está disponível à parte.
@@ -89,11 +89,11 @@ Locale: pt-PT
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
 
 ## Features
-- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: posição X, Y e Z em mm na caixa selecionada, Bloquear/Desbloquear da toolbar guardado no projeto, alinhamento com distância em mm e arranque mais leve.
-- Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, com espessura e custo. Presets no painel direito só quando o 3D está pronto.
+- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: notas do projeto guardadas e visíveis com caixa selecionada, caixas novas 600×720×560 mm com estrutura 19 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
+- Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, incluindo Melamina Branco Mate 19 mm. No seletor rápido de espessura a opção 18 mm saiu. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. No painel Portas, largura e altura só atualizam ao confirmar (Enter ou sair do campo). No detalhe de cada porta escolhe 2 a 7 dobradiças ou Automático; a distribuição evita separadores com folga de 50 mm.
 - Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.
-- Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D. O SEPARADOR fixo entra com a largura exacta do vão interno; a profundidade de DIV/SEP mantém os furos alinhados na produção.
+- Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D. O cabeçalho usa designer e cliente do projeto quando existirem. O SEPARADOR fixo entra com a largura exacta do vão interno; a profundidade de DIV/SEP mantém os furos alinhados na produção.
 - Nesting Fast/PRO [implemented] https://pimo.info/pt-pt/funcionalidades/nesting-fast-pro/, Layout de corte em chapa: Fast (estimativa) e PRO (otimização).
 - Exportação TCN / Drill XML [implemented] https://pimo.info/pt-pt/funcionalidades/exportacao-tcn-drill-xml/, Ficheiros industriais `.tcn` e Drill XML via menu Arquivos CNC.
 - PDF Técnico [implemented] https://pimo.info/pt-pt/funcionalidades/pdf-tecnico/, Relatório industrial do projeto (lista, materiais, ferragens). Continua disponível à parte do Desenho Técnico (PDF).
@@ -116,12 +116,12 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (308)
+## UI buttons (312)
 - Cabeçalho: 14 controlos
 - Navegação lateral: 9 controlos
 - Barra superior: 38 controlos
 - Ferramentas 3D: 4 controlos
-- Painéis laterais: 48 controlos
+- Painéis laterais: 52 controlos
 - Menu de contexto: 91 controlos
 - Exportação e gravação: 21 controlos
 - Barra inferior: 22 controlos
@@ -2141,6 +2141,38 @@ effects: Aparece uma confirmação. Quando o nome da conta é conhecido, esse no
 shortcut: -
 features: configurador-3d, conta-e-acesso
 
+## Button: Partilhar
+area: paineis-laterais
+location: Em Meus Projetos, no cartão do projeto
+action: Abre a partilha do projeto desse cartão.
+effects: O botão mostra o nome do projeto, para não partilhar o cartão errado quando há vários parecidos.
+shortcut: -
+features: conta-e-acesso, configurador-3d
+
+## Button: Notas do projeto
+area: paineis-laterais
+location: No editor, notas do projeto
+action: Escreve ou lê as notas do projeto.
+effects: As notas ficam guardadas com o projeto e continuam visíveis mesmo com uma caixa selecionada.
+shortcut: -
+features: configurador-3d
+
+## Button: Espessura rápida
+area: paineis-laterais
+location: No seletor rápido de espessura (materiais / caixa)
+action: Escolhe uma espessura rápida para a estrutura.
+effects: A opção 18 mm saiu do seletor rápido. Use as espessuras disponíveis (por exemplo 16 mm e 19 mm).
+shortcut: -
+features: materiais, configurador-3d
+
+## Button: Melamina Branco Mate 19 mm
+area: paineis-laterais
+location: No painel Materiais / biblioteca de materiais
+action: Aplica o material Melamina Branco Mate 19 mm.
+effects: Fica disponível como material de estrutura ou frente com 19 mm.
+shortcut: -
+features: materiais
+
 ## Button: Criar sala
 area: paineis-laterais
 location: No painel Sala
@@ -2795,8 +2827,8 @@ id: pimo-projetos
 status: disponivel
 definition: Área para listar e abrir projetos da conta no PIMO PRO, com showroom e análise quando aplicável.
 purpose: Listar, abrir e apresentar projetos guardados, separados do workspace de edição do configurador.
-howItWorks: A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. No editor, a janela Projetos cabe no ecrã e fecha com Escape após criar. NOVO só limpa o trabalho local. Nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.
-features: Índice de projetos da conta | Acesso com sessão iniciada | Cartões de projeto com navegação | Showroom de projetos | Análise industrial online (quando disponível) | Gravação online também para visitantes e contas pendentes | Indicador de gravação local / online / falha | Nome como título; criar ou gravar sem apagar outro projeto | Janela Projetos com botões sempre visíveis e Escape | Partilhas com confirmação e nome da conta
+howItWorks: A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. Em Meus Projetos, o botão Partilhar mostra o nome do projeto para evitar o cartão errado. No editor, a janela Projetos cabe no ecrã e fecha com Escape após criar. NOVO só limpa o trabalho local. Nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.
+features: Índice de projetos da conta | Acesso com sessão iniciada | Cartões de projeto com navegação | Showroom de projetos | Análise industrial online (quando disponível) | Gravação online também para visitantes e contas pendentes | Indicador de gravação local / online / falha | Nome como título; criar ou gravar sem apagar outro projeto | Janela Projetos com botões sempre visíveis e Escape | Partilhas com confirmação e nome da conta | Botão Partilhar com o nome do projeto em Meus Projetos
 inputs: Projetos da conta | Sessão iniciada ou modo visitante / conta pendente
 outputs: Lista e abertura de projetos | Vista showroom | Entrada para análise industrial
 relatedSystems: pimo-trak, pimo-industrial, pimo-nesting
@@ -4749,6 +4781,14 @@ O botão **Início** na barra lateral abre o painel Início sem recarregar a pá
 
 Ao abrir a **Ajuda** a partir do editor, o PIMO PRO pede confirmação antes de sair. O trabalho local no browser mantém-se; a confirmação serve para lembrar de gravar online o que precisa.
 
+## Notas do projeto e seleção
+
+As **notas do projeto** ficam **guardadas com o projeto** e **continuam visíveis** com uma caixa selecionada. A tecla **Esc** limpa a seleção.
+
+## Caixas novas por omissão
+
+Cada caixa nova aparece com **600×720×560 mm**, com estrutura de **19 mm**, **ao lado** da anterior.
+
 ## Painel da caixa: posição, altura e profundidade
 
 Com uma caixa selecionada, em **Dimensões da caixa** pode definir a **posição X, Y e Z em milímetros**, para colocar a caixa com precisão. O painel também mostra **Altura (corpo)** e, se houver pés, a altura dos pés e o total. Nas profundidades, a externa e a útil interna têm texto de ajuda curto (profundidade total exterior e cavidade interna após costa e folgas).
@@ -4820,7 +4860,7 @@ O indicador de gravação (local / online / falha) e o botão **Tentar novamente
 
 ## Partilhas
 
-Ao partilhar um projeto com outra conta, o PIMO PRO mostra uma confirmação. Quando o nome da conta é conhecido, esse nome aparece na lista e na mensagem de sucesso. Detalhe em [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+Em **Meus Projetos**, o botão **Partilhar** mostra o **nome do projeto**, para não abrir o cartão errado quando há vários parecidos. Ao partilhar com outra conta, o PIMO PRO mostra uma confirmação. Quando o nome da conta é conhecido, esse nome aparece na lista e na mensagem de sucesso. Detalhe em [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
 
 ## Entrar na conta
 
@@ -5071,7 +5111,12 @@ Após o cálculo 3D, o sistema apresenta todas as peças técnicas por módulo, 
     Dimensões em mm  Formato técnico direto para operação e fabrico.  
     Separação estrutural/frentes  Carcaça e frentes são discriminadas de forma clara.  
     Integração com ferragens  Os itens associados ficam acessíveis no separador dedicado.  
+    Cabeçalho do projeto  O cabeçalho da lista e do PDF usa o designer e o cliente do projeto quando existirem.  
  
+
+## Cabeçalho com designer e cliente
+
+O cabeçalho da **lista de corte** e do **PDF** mostra o **designer** e o **cliente** do projeto quando esses dados existem no projeto.
 
 ## SEPARADOR e vão interno
 
@@ -5092,11 +5137,21 @@ No fluxo real da app, cada caixa pode ter material de estrutura e material de fr
     Frentes independentes  Portas e gavetas podem usar materiais próprios via menu de contexto.  
     Cálculo de custo integrado  Resumo financeiro acompanha área e custo por m² dos materiais ativos.  
     Presets só com o 3D pronto  No painel Materiais (lado direito), a escolha de um preset fica indisponível até o visualizador 3D estar pronto, para evitar cliques sem efeito.  
+    Melamina Branco Mate 19 mm  Novo material disponível na biblioteca, com 19 mm.  
+    Espessura rápida  A opção 18 mm saiu do seletor rápido de espessura.  
  
 
  
 
  
+
+## Melamina Branco Mate 19 mm
+
+Está disponível o material **Melamina Branco Mate 19 mm** na biblioteca de materiais do PIMO PRO.
+
+## Seletor rápido de espessura
+
+A opção **18 mm** **saiu** do seletor rápido de espessura. Escolha entre as espessuras que o seletor continua a mostrar (por exemplo **16 mm** e **19 mm**).
 
 ## Painel Materiais (lado direito)
 
@@ -5265,7 +5320,12 @@ Não confundir com o **Desenho Técnico (PDF)**, que é o documento A4 horizonta
     Formato de partilha  Facilita comunicação interna e validação com cliente.  
     Integração com o fluxo  É gerado no mesmo menu de exportação usado para Desenho Técnico, TCN e Drill XML.  
     Aviso se falhar  Se a geração falhar, aparece a mensagem  Erro ao gerar PDF técnico.  em vez de falhar em silêncio. Cutlist e etiquetas mantêm o comportamento habitual.  
+    Designer e cliente  O cabeçalho do PDF usa o designer e o cliente do projeto quando existirem.  
  
+
+## Cabeçalho com designer e cliente
+
+Quando o projeto tem **designer** e **cliente**, esses nomes entram no **cabeçalho** do PDF técnico e da lista de corte.
 
 ## Se a geração falhar
 
@@ -5620,7 +5680,7 @@ Esta lista segue os atalhos reais da ajuda e do catálogo de controlos da aplica
 | `D` | Mostrar ou ocultar cotas do módulo (largura, altura e profundidade em centímetros). |
 | `G` | Mostrar ou ocultar a grelha do chão. |
 | `Home` | Repor a câmara na vista isométrica padrão. |
-| `Escape` | Cancelar a seleção e voltar à ferramenta de seleção. Também fecha a janela Projetos e a confirmação de **NOVO**. |
+| `Escape` | Limpa a seleção da caixa e volta à ferramenta de seleção. Também fecha a janela Projetos e a confirmação de **NOVO**. |
 
 ## Edição e histórico
 
@@ -5693,7 +5753,7 @@ No PIMO PRO escolhe o módulo no painel **Móveis**, confirma a configuração e
    Ajuste pés, tipo de porta, número de gavetas e prateleiras. Pode deixar zero gavetas ou sem porta: a configuração confirmada aplica-se só a este módulo e já não altera outro módulo selecionado por engano.
 
 4. **Adicionar ao projeto**  
-   Clique em **+ Adicionar ao projeto**. Se não houver outro módulo selecionado, o novo fica alinhado ao lado dos existentes (em vez de aparecer por cima).
+   Clique em **+ Adicionar ao projeto**. Cada caixa nova aparece com **600×720×560 mm** (largura × altura × profundidade), com estrutura de **19 mm**, **ao lado** da anterior (em vez de aparecer por cima).
 
 5. **Gerar Design 3D**  
    Clique em **Gerar Design 3D** para converter os placeholders em módulos calculados com painéis, ferragens, furação e custos.
@@ -5724,9 +5784,16 @@ Com uma caixa selecionada, o painel **Dimensões da caixa** mostra:
 
 Nos painéis laterais da caixa pode **Adicionar DIVISÓRIO** ou **Adicionar SEPARADOR**. O SEPARADOR fixo usa a largura exacta do vão interno; a folga de 1 mm por lado fica só nas prateleiras móveis. Se alterar a profundidade, os furos nas laterais (ou cima/fundo) acompanham a peça no 3D e nos ficheiros de produção. Ver [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
 
+## Notas do projeto
+
+As **notas do projeto** ficam **guardadas com o projeto** e **continuam visíveis** mesmo com uma caixa selecionada. Pode escrever ou ler as notas sem as perder ao clicar numa caixa.
+
+A tecla **Esc** limpa a seleção da caixa.
+
 ## Notas importantes
 
 - Pode adicionar vários módulos seguidos sem sair do painel Móveis.
+- Caixas novas entram com 600×720×560 mm, estrutura 19 mm, ao lado da anterior.
 - Caixas novas já não mostram o aviso de rotação inválida logo após criar: as rotações X, Y e Z começam com valor neutro.
 - Gavetas e portas não coexistem no mesmo módulo.
 
@@ -6003,6 +6070,8 @@ O botão **NOVO** na barra superior só limpa o trabalho local neste browser e i
 
 ## Partilhas
 
+Em **Meus Projetos**, o botão **Partilhar** de cada cartão **mostra o nome do projeto**. Assim evita abrir a partilha do cartão errado quando há vários projetos parecidos.
+
 Nas partilhas do projeto, ao partilhar com uma conta aparece uma confirmação clara. Quando o nome da conta é conhecido, esse nome é mostrado na lista e na mensagem de sucesso, para reconhecer facilmente com quem partilhou.
 
 ## Estado da gravação
@@ -6071,7 +6140,7 @@ O armazenamento local no navegador continua a servir de apoio (auto-save e expor
    Use **NOVO** se quiser limpar só o trabalho local. Os projetos na conta mantêm-se.
 
 8. **Partilhar**  
-   Nas partilhas, escolha a conta e confirme. Veja a mensagem de confirmação e o nome quando estiver disponível.
+   Em Meus Projetos, confirme no botão o **nome do projeto** antes de partilhar. Nas partilhas, escolha a conta e confirme. Veja a mensagem de confirmação e o nome da conta quando estiver disponível.
 
 9. **Duplicar ou renomear**  
    Disponível por menu de contexto. Renomear muda só o título; os outros projetos mantêm-se intactos.
@@ -6105,19 +6174,22 @@ A cutlist é gerada após **Gerar Design 3D** e apresenta peças prontas para pr
 1. **Abrir Cutlist**  
    Na barra inferior, entre em Cutlist / Lista de Corte.
 
-2. **Ler cada linha**  
-   Veja peça, dimensões em mm, espessura, material e custo.
+2. **Ler o cabeçalho**  
+   Quando o projeto tem **designer** e **cliente**, esses nomes aparecem no cabeçalho da lista e do PDF.
 
-3. **Rever painéis estruturais**  
+3. **Ler cada linha**  
+   Veja peça, dimensões em mm, espessura e material.
+
+4. **Rever painéis estruturais**  
    Laterais, tampo, fundo, costa e prateleiras entram automaticamente no cálculo.
 
-4. **Rever DIVISÓRIO e SEPARADOR**  
+5. **Rever DIVISÓRIO e SEPARADOR**  
    Se a caixa tiver divisória ou separador, confirme as medidas na lista e na vista 3D. O **SEPARADOR** fixo usa a largura exacta do vão interno (exemplo: caixa 650 mm, chapa 19 mm, separador **612 mm**). A folga de 1 mm por lado aplica-se só às prateleiras móveis. Se mudar a profundidade, confira também os furos nas laterais (ou cima/fundo): acompanham a peça no 3D e nos ficheiros de produção.
 
-5. **Rever frentes**  
+6. **Rever frentes**  
    Portas e frentes de gavetas surgem em linhas próprias.
 
-6. **Consultar Ferragens**  
+7. **Consultar Ferragens**  
    Use o separador dedicado para dobradiças, corrediças e restantes ferragens.
 
 ## Boa prática
@@ -6145,22 +6217,27 @@ Cada caixa pode combinar material estrutural e material de frente (portas/gaveta
    No painel lateral, abra o separador de modelos/material; no lado direito use o painel Materiais para presets.
 
 3. **Escolher material da carcaça**  
-   Selecione o material da estrutura (ex.: MDF Branco 19, Carvalho, Nogueira).
+   Selecione o material da estrutura (ex.: Melamina Branco Mate 19 mm, MDF Branco 19, Carvalho, Nogueira).
 
 4. **Material da frente**  
    Use botão direito em porta ou gaveta para alterar o material da frente separadamente.
 
-5. **Confirmar custo**  
-   O resumo financeiro atualiza com base na área e no custo por m².
+5. **Espessura rápida**  
+   No seletor rápido, a opção **18 mm** já **não** aparece. Use **16 mm** ou **19 mm** (ou outra espessura ainda listada).
 
 ## Presets no painel Materiais
 
 A escolha de um preset de material no painel Materiais (lado direito) fica **indisponível** até o visualizador 3D estar pronto. Assim evita cliques sem efeito enquanto a vista ainda está a carregar. Quando o 3D fica pronto, o preset volta a estar disponível.
 
+## Melamina Branco Mate 19 mm
+
+Na biblioteca de materiais está disponível **Melamina Branco Mate 19 mm** para estrutura ou frentes.
+
 ## Boas práticas
 
 - Defina materiais antes de gerar o design 3D.
 - Espere o visualizador 3D ficar pronto antes de aplicar presets no painel da direita.
+- Não procure 18 mm no seletor rápido: essa opção foi removida.
 - A biblioteca de materiais está disponível na aplicação PIMO PRO.
 
 Funcionalidade: [Materiais](/pt-pt/funcionalidades/materiais/).
@@ -6328,7 +6405,7 @@ Se mover módulos depois de gerar, volte a gerar antes de exportar para produç�
 - Na seleção múltipla, use o botão direito e a opção de alinhar; confirme a distância em mm.
 - Para armários de parede ou empilhar, use a seta Y sem desligar pés em caixas que já estão livres do chão.
 - Em caixas de chão com pés, um primeiro arrasto em Y liberta a altura; a posição fica guardada.
-- `Escape` cancela a seleção se estiver «preso» numa ferramenta.
+- `Escape` limpa a seleção da caixa e cancela se estiver «preso» numa ferramenta.
 - `Ctrl + Z` desfaz um movimento errado.
 
 ## Erros comuns
@@ -7092,6 +7169,18 @@ Se a conta atual não tiver acesso a esse projeto, o rascunho local deixa de abr
 
 Em ecrãs de detalhe do projeto use o botão **Abrir no editor 3D** para ir ao configurador na página inicial. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
 
+## O botão Partilhar mostra qual projeto?
+
+Sim. Em **Meus Projetos**, o botão **Partilhar** mostra o **nome do projeto** do cartão, para não partilhar o errado quando há vários parecidos. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+
+## As notas do projeto desaparecem ao selecionar uma caixa?
+
+Não. As notas ficam guardadas com o projeto e continuam visíveis com uma caixa selecionada. **Esc** limpa a seleção. Guia: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/).
+
+## Ainda existe 18 mm no seletor rápido de espessura?
+
+Não. A opção **18 mm** saiu do seletor rápido. Use as espessuras disponíveis, por exemplo 16 mm e 19 mm. Há também **Melamina Branco Mate 19 mm** na biblioteca. Guia: [Materiais](/pt-pt/guias-utilizador/materiais/).
+
 ## Como elevo uma caixa no viewer 3D?
 
 Com a ferramenta **Mover** (`M`), use a seta **Y** do gizmo. Caixas sem pés ou já libertadas do chão sobem de imediato (armários de parede e empilhamento). Caixas de chão com pés ficam assentes por omissão; ao arrastar Y libertam a altura e guardam a posição. Também pode desativar os pés no cartão da caixa. Guia: [Mover e posicionar](/pt-pt/guias-utilizador/mover-e-posicionar/).
@@ -7202,7 +7291,7 @@ Detalhe: [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/). Guia: [Gerir 
 1. Abra o painel **Móveis**.
 2. Escolha um módulo (cozinha, roupeiro ou PI Models).
 3. Configure dimensões e opções (pés, portas, gavetas, prateleiras).
-4. Clique em **+ Adicionar ao projeto** para inserir placeholders no workspace.
+4. Clique em **+ Adicionar ao projeto**: a caixa nova entra com **600×720×560 mm**, estrutura **19 mm**, ao lado da anterior.
 
 Guia: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/). Funcionalidade: [Configurador 3D](/pt-pt/funcionalidades/configurador-3d/).
 
@@ -7216,9 +7305,10 @@ Guia: [Mover e posicionar](/pt-pt/guias-utilizador/mover-e-posicionar/).
 
 ## 5) Materiais e frentes
 
-1. Defina o material da carcaça em cada caixa.
+1. Defina o material da carcaça em cada caixa (por exemplo **Melamina Branco Mate 19 mm**).
 2. Nas portas e gavetas, escolha o material da frente (menu de contexto ou painel Materiais).
-3. No painel Materiais (lado direito), os presets só ficam disponíveis quando o visualizador 3D estiver pronto.
+3. No seletor rápido de espessura, a opção **18 mm** já não aparece.
+4. No painel Materiais (lado direito), os presets só ficam disponíveis quando o visualizador 3D estiver pronto.
 
 Guia: [Materiais](/pt-pt/guias-utilizador/materiais/). Funcionalidade: [Materiais](/pt-pt/funcionalidades/materiais/).
 

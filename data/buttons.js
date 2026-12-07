@@ -3443,6 +3443,64 @@ export const buttons = [
     ]
   },
   {
+    "id": "meus-projetos-partilhar",
+    "label": "Partilhar",
+    "iconName": "projects",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "Em Meus Projetos, no cartão do projeto",
+    "action": "Abre a partilha do projeto desse cartão.",
+    "effects": "O botão mostra o nome do projeto, para não partilhar o cartão errado quando há vários parecidos.",
+    "featureIds": [
+      "conta-e-acesso",
+      "configurador-3d"
+    ]
+  },
+  {
+    "id": "projeto-notas",
+    "label": "Notas do projeto",
+    "iconName": "projects",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No editor, notas do projeto",
+    "action": "Escreve ou lê as notas do projeto.",
+    "effects": "As notas ficam guardadas com o projeto e continuam visíveis mesmo com uma caixa selecionada.",
+    "featureIds": [
+      "configurador-3d"
+    ]
+  },
+  {
+    "id": "materiais-espessura-rapida",
+    "label": "Espessura rápida",
+    "iconName": "furniture",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No seletor rápido de espessura (materiais / caixa)",
+    "action": "Escolhe uma espessura rápida para a estrutura.",
+    "effects": "A opção 18 mm saiu do seletor rápido. Use as espessuras disponíveis (por exemplo 16 mm e 19 mm).",
+    "featureIds": [
+      "materiais",
+      "configurador-3d"
+    ]
+  },
+  {
+    "id": "materiais-melamina-branco-mate-19",
+    "label": "Melamina Branco Mate 19 mm",
+    "iconName": "furniture",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Materiais / biblioteca de materiais",
+    "action": "Aplica o material Melamina Branco Mate 19 mm.",
+    "effects": "Fica disponível como material de estrutura ou frente com 19 mm.",
+    "featureIds": [
+      "materiais"
+    ]
+  },
+  {
     "id": "sala-criar",
     "label": "Criar sala",
     "iconName": "room",

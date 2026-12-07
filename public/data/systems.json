@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:59:46.255Z",
+  "generatedAt": "2026-12-07T17:08:17.319Z",
   "count": 5,
   "items": [
     {
@@ -56,7 +56,7 @@
       "status": "disponivel",
       "definition": "Área para listar e abrir projetos da conta no PIMO PRO, com showroom e análise quando aplicável.",
       "purpose": "Listar, abrir e apresentar projetos guardados, separados do workspace de edição do configurador.",
-      "howItWorks": "A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. No editor, a janela Projetos cabe no ecrã e fecha com Escape após criar. NOVO só limpa o trabalho local. Nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.",
+      "howItWorks": "A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. Em Meus Projetos, o botão Partilhar mostra o nome do projeto para evitar o cartão errado. No editor, a janela Projetos cabe no ecrã e fecha com Escape após criar. NOVO só limpa o trabalho local. Nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.",
       "features": [
         "Índice de projetos da conta",
         "Acesso com sessão iniciada",
@@ -67,7 +67,8 @@
         "Indicador de gravação local / online / falha",
         "Nome como título; criar ou gravar sem apagar outro projeto",
         "Janela Projetos com botões sempre visíveis e Escape",
-        "Partilhas com confirmação e nome da conta"
+        "Partilhas com confirmação e nome da conta",
+        "Botão Partilhar com o nome do projeto em Meus Projetos"
       ],
       "inputs": [
         "Projetos da conta",
