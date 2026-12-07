@@ -1010,7 +1010,7 @@ add({
 ;[
   {
     id: "home-adicionar-caixote",
-    label: "Adicionar Caixote",
+    label: "Adicionar Caixa",
     action: "Adiciona uma nova caixa (`addWorkspaceBox`).",
     sourceFile: "src/components/layout/left-panel/HomeLeftPanelSelected.tsx",
   },

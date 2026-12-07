@@ -1566,14 +1566,14 @@ export const buttons = [
   },
   {
     "id": "header-lang",
-    "label": "Idioma: português (tradução em breve)",
+    "label": "Idioma (Tradução em breve)",
     "iconName": "globe",
     "icon": null,
     "shortcut": null,
     "area": "header",
     "location": "No topo do ecrã",
-    "action": "Botão de idioma desativado até haver tradução; a interface permanece em português.",
-    "effects": "Não altera o idioma; fica visível como PT desativado.",
+    "action": "Botão de idioma desativado; mostra Tradução em breve.",
+    "effects": "Não altera o idioma. A interface permanece em português.",
     "featureIds": [
       "definicoes"
     ]
@@ -3243,14 +3243,14 @@ export const buttons = [
   },
   {
     "id": "home-adicionar-caixote",
-    "label": "Adicionar Caixote",
+    "label": "Adicionar Caixa",
     "iconName": "furniture",
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
     "location": "Nos painéis laterais (caixa e camadas)",
     "action": "Adiciona uma nova caixa.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "effects": "Na documentação e na interface o termo é caixa (já não caixote). O ecrã e o projeto atualizam-se conforme a ação.",
     "featureIds": [
       "configurador-3d"
     ]

@@ -21,7 +21,7 @@ export const glossaryTerms = [
     term: "Módulo / Caixa",
     aliases: ["módulo", "caixa", "box"],
     definition:
-      "Unidade de mobiliário no projeto (ex.: base de cozinha, roupeiro). Na aplicação fala-se em caixa ou módulo para o mesmo conceito.",
+      "Unidade de mobiliário no projeto (ex.: base de cozinha, roupeiro). Na aplicação e na documentação o termo visível é caixa (já não caixote); módulo refere o mesmo conceito.",
     status: "implemented",
     relatedPaths: ["/pt-pt/guias-utilizador/criar-caixa/"],
   },

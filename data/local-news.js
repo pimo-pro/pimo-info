@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07r",
+    title: "Documentação usa o termo caixa",
+    description:
+      "Na ajuda e na documentação visível do PIMO PRO o termo é caixa (já não caixote). O botão de idioma no cabeçalho continua desativado, com a indicação Tradução em breve.",
+    publishedAt: "2026-12-08T05:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07q",
     title: "Partilhar mostra o nome do projeto",
     description:

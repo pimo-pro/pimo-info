@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:08:17.317Z",
+  "generatedAt": "2026-12-07T17:15:50.813Z",
   "items": [
     {
       "id": "configurador-3d",
@@ -175,7 +175,7 @@
     {
       "id": "definicoes",
       "name": "Definições",
-      "summary": "Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado até haver tradução; a interface permanece em português.",
+      "summary": "Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado («Tradução em breve»); a interface permanece em português.",
       "status": "implemented",
       "canonicalPath": "/pt-pt/funcionalidades/definicoes/",
       "tags": [

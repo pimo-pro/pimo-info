@@ -158,7 +158,7 @@ export const features = [
     id: "definicoes",
     name: "Definições",
     summary:
-      "Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado até haver tradução; a interface permanece em português.",
+      "Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado («Tradução em breve»); a interface permanece em português.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/definicoes/",
     tags: ["preferencias"],

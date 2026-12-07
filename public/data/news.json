@@ -1,7 +1,15 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-12-07T17:08:17.636Z",
+  "fetchedAt": "2026-12-07T17:15:51.096Z",
   "entries": [
+    {
+      "version": "2026-12-07r",
+      "title": "Documentação usa o termo caixa",
+      "description": "Na ajuda e na documentação visível do PIMO PRO o termo é caixa (já não caixote). O botão de idioma no cabeçalho continua desativado, com a indicação Tradução em breve",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "type": "fix",
+      "author": "Equipa PIMO"
+    },
     {
       "version": "2026-12-07q",
       "title": "Partilhar mostra o nome do projeto",
@@ -2439,14 +2447,6 @@
       "title": "Release v6.0722.2307",
       "description": "Release v6.0722.2307",
       "publishedAt": "2026-07-22T22:07:46.857Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0722.2258",
-      "title": "Release v6.0722.2258",
-      "description": "Release v6.0722.2258",
-      "publishedAt": "2026-07-22T21:59:00.123Z",
       "type": "update",
       "author": "pimo-pro"
     }

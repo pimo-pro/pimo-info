@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T17:08:17.321Z
+Generated: 2026-12-07T17:15:50.817Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -60,7 +60,7 @@ Locale: pt-PT
 - Arquivo completo (ZIP) (.zip): Pacote com cutlist PDF, PDF Técnico da lista industrial, Desenho Técnico (PDF) com vistas e cotas (incluído por omissão), PDF unificado, ferragens PDF/XLSX, secções industriais, etiquetas UEE, layouts PRO por material/espessura, layout de corte manual, ficheiros TCN, Drill XML e manifesto industrial.
 
 ## Glossary terms
-- Módulo / Caixa: Unidade de mobiliário no projeto (ex.: base de cozinha, roupeiro). Na aplicação fala-se em caixa ou módulo para o mesmo conceito.
+- Módulo / Caixa: Unidade de mobiliário no projeto (ex.: base de cozinha, roupeiro). Na aplicação e na documentação o termo visível é caixa (já não caixote); módulo refere o mesmo conceito.
 - Peça: Painel ou elemento fabricável derivado do módulo (lateral, cima, fundo, frente, etc.), com dimensões em milímetros na lista de corte.
 - Material: Material de painel aplicado à carcaça e/ou frentes. Inclui espessura e custo; frentes (portas/gavetas) podem ter material diferente da carcaça.
 - Espessura: Espessura do painel em milímetros. No seletor rápido, valores comuns incluem 16 mm e 19 mm; a opção 18 mm saiu desse seletor. A cutlist e o nesting agrupam por espessura.
@@ -103,7 +103,7 @@ Locale: pt-PT
 - Relatório final [implemented] https://pimo.info/pt-pt/funcionalidades/relatorio-final/, Vista de fecho do projeto com geometria 3D, botão Abrir projeto 3D, lista de caixas alinhada às etiquetas, PDF profissional e painéis de produção após a ordem de trabalho.
 - Módulo Industrial [mixed] https://pimo.info/pt-pt/funcionalidades/modulo-industrial/, Camada industrial (estações, work-orders, documentação). Evolui por fases; ver docs técnicos.
 - Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão.
-- Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado até haver tradução; a interface permanece em português.
+- Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado («Tradução em breve»); a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
 - Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Ambiente 3D de sala (paredes, luz) para contextualizar o mobiliário.
 - Modo foto [implemented] https://pimo.info/pt-pt/funcionalidades/modo-foto/, Capturas do projeto 3D e Exportar linhas (PNG) com contornos técnicos de painéis, portas e frentes.
@@ -1077,11 +1077,11 @@ effects: O ecrã e o projeto atualizam-se conforme a ação.
 shortcut: -
 features: definicoes
 
-## Button: Idioma: português (tradução em breve)
+## Button: Idioma (Tradução em breve)
 area: header
 location: No topo do ecrã
-action: Botão de idioma desativado até haver tradução; a interface permanece em português.
-effects: Não altera o idioma; fica visível como PT desativado.
+action: Botão de idioma desativado; mostra Tradução em breve.
+effects: Não altera o idioma. A interface permanece em português.
 shortcut: -
 features: definicoes
 
@@ -2029,11 +2029,11 @@ effects: O ecrã e o projeto atualizam-se conforme a ação.
 shortcut: -
 features: modulo-industrial
 
-## Button: Adicionar Caixote
+## Button: Adicionar Caixa
 area: paineis-laterais
 location: Nos painéis laterais (caixa e camadas)
 action: Adiciona uma nova caixa.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+effects: Na documentação e na interface o termo é caixa (já não caixote). O ecrã e o projeto atualizam-se conforme a ação.
 shortcut: -
 features: configurador-3d
 
@@ -4902,7 +4902,7 @@ Preferências pessoais e do projeto no PIMO PRO (rota /definicoes), tema e idiom
 
 # Definições
 
-Em **Definições** (`/definicoes`) ajusta preferências da sua conta e opções ligadas ao projeto em que está a trabalhar. É preciso ter sessão iniciada. No cabeçalho pode também alternar o tema claro/escuro. O botão de **idioma** aparece como PT e fica desativado até haver tradução; a interface permanece em português.
+Em **Definições** (`/definicoes`) ajusta preferências da sua conta e opções ligadas ao projeto em que está a trabalhar. É preciso ter sessão iniciada. No cabeçalho pode também alternar o tema claro/escuro. O botão de **idioma** fica **desativado** e mostra **«Tradução em breve»**; a interface permanece em português.
 
 ## O que pode configurar
 
@@ -4911,7 +4911,7 @@ Em **Definições** (`/definicoes`) ajusta preferências da sua conta e opções
 | Conta / perfil | `/definicoes`, perfil | Preferências pessoais |
 | Projeto | contexto do projeto | Unidades, materiais por defeito |
 | Sala e ambiente | definições de sala na app | Ambiente 3D (paredes, luz) |
-| Cabeçalho | ícone de tema / idioma | Tema claro/escuro; idioma PT (desativado até haver tradução) |
+| Cabeçalho | ícone de tema / idioma | Tema claro/escuro; idioma desativado («Tradução em breve») |
 
 O detalhe de cada opção aparece na própria interface do PIMO PRO.
 
@@ -5739,7 +5739,7 @@ Criar e configurar módulos no PIMO PRO: painel Móveis, opções, telemóvel e 
 
 # Criar e configurar uma nova caixa
 
-No PIMO PRO escolhe o módulo no painel **Móveis**, confirma a configuração e adiciona-o ao projeto. A estrutura técnica completa fica pronta depois de **Gerar Design 3D**.
+No PIMO PRO escolhe o módulo no painel **Móveis**, confirma a configuração e adiciona-o ao projeto. Na documentação e na interface o termo é **caixa** (já não «caixote»). A estrutura técnica completa fica pronta depois de **Gerar Design 3D**.
 
 ## Passo a passo
 
@@ -7089,7 +7089,11 @@ Se abrir um endereço que não existe na aplicação, aparece uma página **«n�
 
 ## Posso mudar o idioma da aplicação?
 
-O botão de idioma no cabeçalho mostra PT e fica desativado até haver tradução. A interface permanece em português. Detalhe em [Definições](/pt-pt/funcionalidades/definicoes/).
+O botão de idioma no cabeçalho fica **desativado** e mostra **«Tradução em breve»**. A interface permanece em português. Detalhe em [Definições](/pt-pt/funcionalidades/definicoes/).
+
+## Como se chama o módulo na documentação?
+
+Na documentação e na interface do PIMO PRO o termo é **caixa** (já não «caixote»). Guia: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/).
 
 ## O ícone e a partilha de links ficaram mais rápidos?
 

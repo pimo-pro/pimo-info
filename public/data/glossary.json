@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:08:17.316Z",
+  "generatedAt": "2026-12-07T17:15:50.813Z",
   "items": [
     {
       "id": "modulo-caixa",
@@ -9,7 +9,7 @@
         "caixa",
         "box"
       ],
-      "definition": "Unidade de mobiliário no projeto (ex.: base de cozinha, roupeiro). Na aplicação fala-se em caixa ou módulo para o mesmo conceito.",
+      "definition": "Unidade de mobiliário no projeto (ex.: base de cozinha, roupeiro). Na aplicação e na documentação o termo visível é caixa (já não caixote); módulo refere o mesmo conceito.",
       "status": "implemented",
       "relatedPaths": [
         "/pt-pt/guias-utilizador/criar-caixa/"
