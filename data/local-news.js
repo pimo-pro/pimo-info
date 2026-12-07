@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07j",
+    title: "Furos de SEPARADOR e DIVISÓRIO acompanham a profundidade",
+    description:
+      "Ao alterar a profundidade de um SEPARADOR ou DIVISÓRIO, os furos nas laterais (ou no cima e no fundo) acompanham a nova profundidade da peça. A mudança aparece no ecrã 3D e nos ficheiros de produção.",
+    publishedAt: "2026-12-07T22:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07i",
     title: "SEPARADOR com a largura exacta do vão interno",
     description:

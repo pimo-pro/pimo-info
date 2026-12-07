@@ -1,7 +1,15 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-12-07T15:45:29.979Z",
+  "fetchedAt": "2026-12-07T16:03:04.382Z",
   "entries": [
+    {
+      "version": "2026-12-07j",
+      "title": "Furos de SEPARADOR e DIVISÓRIO acompanham a profundidade",
+      "description": "Ao alterar a profundidade de um SEPARADOR ou DIVISÓRIO, os furos nas laterais (ou no cima e no fundo) acompanham a nova profundidade da peça. A mudança aparece no ecrã 3D e nos ficheiros de produção",
+      "publishedAt": "2026-12-07T22:00:00.000Z",
+      "type": "fix",
+      "author": "Equipa PIMO"
+    },
     {
       "version": "2026-12-07i",
       "title": "SEPARADOR com a largura exacta do vão interno",
@@ -2391,14 +2399,6 @@
       "title": "Release v6.0722.2225",
       "description": "Release v6.0722.2225",
       "publishedAt": "2026-07-22T21:25:52.111Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0722.2215",
-      "title": "Release v6.0722.2215",
-      "description": "Release v6.0722.2215",
-      "publishedAt": "2026-07-22T21:15:35.393Z",
       "type": "update",
       "author": "pimo-pro"
     }

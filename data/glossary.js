@@ -99,7 +99,7 @@ export const glossaryTerms = [
     term: "SEPARADOR",
     aliases: ["separador", "SEP", "div-sep"],
     definition:
-      "Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis, não ao SEPARADOR fixo.",
+      "Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis, não ao SEPARADOR fixo. Se alterar a profundidade, os furos nas laterais acompanham a nova medida no 3D e nos ficheiros de produção.",
     unit: "mm",
     status: "implemented",
     relatedPaths: [
@@ -113,7 +113,7 @@ export const glossaryTerms = [
     term: "DIVISÓRIO",
     aliases: ["divisório", "divisoria", "DIV"],
     definition:
-      "Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede.",
+      "Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede. Se alterar a profundidade, os furos no cima e no fundo acompanham a nova medida no 3D e nos ficheiros de produção.",
     status: "implemented",
     relatedPaths: [
       "/pt-pt/funcionalidades/divisorias-e-separadores/",

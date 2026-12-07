@@ -3250,7 +3250,7 @@ export const buttons = [
     "area": "paineis-laterais",
     "location": "Nos painéis laterais (caixa e camadas)",
     "action": "Adiciona um divisório à caixa.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "effects": "O ecrã e o projeto atualizam-se. Se mudar a profundidade depois, os furos no cima e no fundo acompanham a peça no 3D e nos ficheiros de produção.",
     "featureIds": [
       "configurador-3d",
       "divisorias-e-separadores"
@@ -3265,7 +3265,7 @@ export const buttons = [
     "area": "paineis-laterais",
     "location": "Nos painéis laterais (caixa e camadas)",
     "action": "Adiciona um separador à caixa com a largura exacta do vão interno.",
-    "effects": "Na vista 3D e na lista de corte o SEPARADOR fixo usa o vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis.",
+    "effects": "Na vista 3D e na lista de corte o SEPARADOR fixo usa o vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis. Ao mudar a profundidade, os furos nas laterais acompanham a peça no 3D e nos ficheiros de produção.",
     "featureIds": [
       "configurador-3d",
       "divisorias-e-separadores",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:45:30.029Z",
+  "generatedAt": "2026-12-07T16:03:04.437Z",
   "totals": {
     "items": 67,
     "byStatus": {
@@ -397,10 +397,10 @@
       "id": "domain-div-sep",
       "kind": "domain",
       "name": "Divisórias e separadores",
-      "purpose": "DIVISÓRIO e SEPARADOR; vão interno exacto no SEPARADOR fixo",
+      "purpose": "DIVISÓRIO e SEPARADOR; vão interno exacto; furos acompanham profundidade",
       "page": "/pt-pt/funcionalidades/divisorias-e-separadores/",
       "status": "coberto",
-      "notes": "Folga 1 mm por lado só em prateleiras móveis; cutlist e vista 3D (dez 2026)",
+      "notes": "Folga 1 mm só em prateleiras móveis; furos laterais/cima-fundo seguem profundidade no 3D e CNC (dez 2026)",
       "pageExists": true
     },
     {

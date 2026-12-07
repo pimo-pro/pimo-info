@@ -50,17 +50,17 @@ export const features = [
     id: "divisorias-e-separadores",
     name: "Divisórias e separadores",
     summary:
-      "DIVISÓRIO e SEPARADOR na caixa. O SEPARADOR fixo usa a largura exacta do vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis.",
+      "DIVISÓRIO e SEPARADOR na caixa. O SEPARADOR fixo usa a largura exacta do vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis. Ao mudar a profundidade, os furos nas laterais (ou cima/fundo) acompanham a peça no 3D e nos ficheiros de produção.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/divisorias-e-separadores/",
     guidePath: "/pt-pt/guias-utilizador/lista-de-corte/",
-    tags: ["divisoria", "separador", "cutlist"],
+    tags: ["divisoria", "separador", "cutlist", "furacao"],
   },
   {
     id: "lista-de-corte",
     name: "Lista de Corte",
     summary:
-      "Cutlist em mm gerada a partir do design 3D. O SEPARADOR fixo entra com a largura exacta do vão interno.",
+      "Cutlist em mm gerada a partir do design 3D. O SEPARADOR fixo entra com a largura exacta do vão interno; a profundidade de DIV/SEP mantém os furos alinhados na produção.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/lista-de-corte/",
     guidePath: "/pt-pt/guias-utilizador/lista-de-corte/",
