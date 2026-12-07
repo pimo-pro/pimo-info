@@ -40,7 +40,7 @@ export const features = [
     id: "portas-e-gavetas",
     name: "Portas e Gavetas",
     summary:
-      "Frentes com regras industriais. Porta dupla com Esquerda/direita ou Cima e baixo (alturas por folha). Largura e altura só atualizam ao confirmar. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.",
+      "Frentes com regras industriais. Gavetas embutidas na caixa permitem gavetas, porta e prateleiras no mesmo módulo. Porta dupla Esquerda/direita ou Cima e baixo. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/portas-e-gavetas/",
     guidePath: "/pt-pt/guias-utilizador/portas-e-gavetas/",

@@ -33,7 +33,7 @@ import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
 Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras internas do sistema.
 
 <section className="pimo-service-benefits">
-  <li><strong>Regras automáticas</strong><p>Portas e gavetas são mutuamente exclusivas no mesmo módulo.</p></li>
+  <li><strong>Gavetas embutidas</strong><p>Ative «Gavetas embutidas na caixa» para ter gavetas, porta e prateleiras no mesmo módulo.</p></li>
   <li><strong>Animação de abertura</strong><p>Permite validar interferências com módulos vizinhos antes de exportar.</p></li>
   <li><strong>Ferragens derivadas</strong><p>Dobradiças/corrediças entram no cálculo conforme configuração ativa.</p></li>
   <li><strong>Porta dupla</strong><p>Escolha Esquerda/direita ou Cima e baixo; em cima/baixo cada folha tem a sua altura.</p></li>
@@ -54,7 +54,8 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
 
 <InfoAccordion
   items={[
-    { title: "Posso ter porta e gavetas ao mesmo tempo?", text: "Não na mesma caixa. O sistema remove a porta ao ativar gavetas, preservando as regras industriais definidas." },
+    { title: "Posso ter porta e gavetas ao mesmo tempo?", text: "Sim, se ativar «Gavetas embutidas na caixa» no painel Gavetas: fica com gavetas, porta e prateleiras no mesmo módulo. Sem essa opção, ao ativar só gavetas a porta é removida." },
+    { title: "O que acontece com SEPARADOR e gavetas embutidas?", text: "Com SEPARADOR, as gavetas ficam na secção de baixo e a porta começa logo acima delas. Pode pôr várias gavetas nessa zona." },
     { title: "Para que serve a animação de porta?", text: "Para verificar colisão/folga em contexto real de layout antes de gerar ficheiros técnicos." },
     { title: "O que acontece se a dobradiça coincidir com um SEPARADOR?", text: "A distribuição evita os separadores com folga de 50 mm. Se ainda assim coincidir, a dobradiça sobe ou desce automaticamente. Vê a posição no ecrã e a mesma regra entra na furação CNC." },
     { title: "Posso escolher quantas dobradiças tem a porta?", text: "Sim. No detalhe de cada porta, no card Portas, escolha de 2 a 7 dobradiças ou Automático, que segue as Regras da Porta." },
@@ -62,6 +63,14 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
     { title: "A porta dupla só abre para os lados?", text: "Não. Pode escolher Esquerda/direita (como antes) ou Cima e baixo. Em cima/baixo, cada folha tem a sua altura editável e as folgas ficam correctas. Projetos antigos sem esta opção continuam com esquerda/direita." },
   ]}
 />
+
+## Gavetas embutidas na caixa
+
+No painel **Gavetas** pode ativar **«Gavetas embutidas na caixa»**. Assim o mesmo módulo pode ter **gavetas**, **porta** e **prateleiras**.
+
+Se usar um **SEPARADOR**, as gavetas ficam na **secção de baixo** e a **porta começa logo acima** delas. Pode pôr **várias gavetas** nessa zona.
+
+Sem esta opção, ao ativar só gavetas a porta continua a ser removida (comportamento anterior).
 
 ## Porta dupla: Esquerda/direita ou Cima e baixo
 

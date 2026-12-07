@@ -3587,6 +3587,21 @@ export const buttons = [
     ]
   },
   {
+    "id": "gavetas-embutidas-caixa",
+    "label": "Gavetas embutidas na caixa",
+    "iconName": "furniture",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "Na página principal, painel Gavetas",
+    "action": "Ativa gavetas embutidas na caixa, com porta e prateleiras no mesmo módulo.",
+    "effects": "Com SEPARADOR, as gavetas ficam na secção de baixo e a porta começa logo acima. Pode pôr várias gavetas nessa zona.",
+    "featureIds": [
+      "portas-e-gavetas",
+      "divisorias-e-separadores"
+    ]
+  },
+  {
     "id": "portas-num-dobradicas",
     "label": "Número de dobradiças",
     "iconName": "furniture",

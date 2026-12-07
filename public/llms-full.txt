@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T17:23:49.647Z
+Generated: 2026-12-07T17:35:21.099Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -91,7 +91,7 @@ Locale: pt-PT
 ## Features
 - Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: notas do projeto guardadas e visíveis com caixa selecionada, caixas novas 600×720×560 mm com estrutura 19 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, incluindo Melamina Branco Mate 19 mm. No seletor rápido de espessura a opção 18 mm saiu. Presets no painel direito só quando o 3D está pronto.
-- Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Porta dupla com Esquerda/direita ou Cima e baixo (alturas por folha). Largura e altura só atualizam ao confirmar. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.
+- Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Gavetas embutidas na caixa permitem gavetas, porta e prateleiras no mesmo módulo. Porta dupla Esquerda/direita ou Cima e baixo. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.
 - Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.
 - Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D. O cabeçalho usa designer e cliente do projeto quando existirem. O SEPARADOR fixo entra com a largura exacta do vão interno; a profundidade de DIV/SEP mantém os furos alinhados na produção.
 - Nesting Fast/PRO [implemented] https://pimo.info/pt-pt/funcionalidades/nesting-fast-pro/, Layout de corte em chapa: Fast (estimativa) e PRO (otimização).
@@ -116,12 +116,12 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (313)
+## UI buttons (314)
 - Cabeçalho: 14 controlos
 - Navegação lateral: 9 controlos
 - Barra superior: 38 controlos
 - Ferramentas 3D: 4 controlos
-- Painéis laterais: 53 controlos
+- Painéis laterais: 54 controlos
 - Menu de contexto: 91 controlos
 - Exportação e gravação: 21 controlos
 - Barra inferior: 22 controlos
@@ -2221,6 +2221,14 @@ effects: O ecrã e o projeto atualizam-se conforme a ação.
 shortcut: -
 features: portas-e-gavetas
 
+## Button: Gavetas embutidas na caixa
+area: paineis-laterais
+location: Na página principal, painel Gavetas
+action: Ativa gavetas embutidas na caixa, com porta e prateleiras no mesmo módulo.
+effects: Com SEPARADOR, as gavetas ficam na secção de baixo e a porta começa logo acima. Pode pôr várias gavetas nessa zona.
+shortcut: -
+features: portas-e-gavetas, divisorias-e-separadores
+
 ## Button: Número de dobradiças
 area: paineis-laterais
 location: Na página principal, no card Portas, no detalhe de cada porta
@@ -4085,7 +4093,7 @@ Este guia resume práticas de fabrico alinhadas com a documentação do centro d
 
 ## Exclusividade no mesmo módulo
 
-No PIMO, **portas e gavetas são mutuamente exclusivas** numa mesma caixa: ao activar gavetas, as portas desse módulo são removidas automaticamente, e vice-versa. Isto reflecte a realidade construtiva, não se fabrica uma porta basculante e três gavetas na mesma abertura sem soluções especiais.
+No PIMO PRO, por omissão ao activar só gavetas a porta do módulo é removida. Com **«Gavetas embutidas na caixa»** pode ter gavetas, porta e prateleiras no mesmo módulo; com SEPARADOR, as gavetas ficam em baixo e a porta começa acima.
 
 Para a fábrica, a implicação é simples: **cada módulo na lista de peças** deve bater certo com o tipo de frente do projeto. Se alguém alterar manualmente uma peça «à mão» no CAD ou na CNC, pode criar um conjunto impossível de montar. Antes de iniciar produção, confirme no relatório ou na pré-visualização 3D o tipo de frente por módulo, seguindo o [guia de portas e gavetas](/pt-pt/guias-utilizador/portas-e-gavetas/).
 
@@ -4997,6 +5005,10 @@ Ao alterar a **profundidade** de um SEPARADOR ou DIVISÓRIO, os **furos nas late
 
 No detalhe de cada porta pode escolher de **2 a 7** dobradiças ou **Automático**. A distribuição **evita os separadores** com folga de **50 mm**. Se uma dobradiça ainda assim **coincidir com o SEPARADOR**, sobe ou desce automaticamente. A posição aparece no ecrã e na furação CNC. Detalhe: [Portas e gavetas](/pt-pt/funcionalidades/portas-e-gavetas/).
 
+## SEPARADOR com gavetas embutidas
+
+Se ativar **«Gavetas embutidas na caixa»** e usar um **SEPARADOR**, as **gavetas** ficam na **secção de baixo** e a **porta começa logo acima**. Pode pôr várias gavetas nessa zona. Detalhe: [Portas e gavetas](/pt-pt/funcionalidades/portas-e-gavetas/).
+
 ## Onde vê a mudança
 
 - No editor principal, na vista 3D da caixa.
@@ -5368,7 +5380,7 @@ Portas e gavetas no PIMO PRO: frentes, ferragens e dobradiças que evitam o SEPA
 Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras internas do sistema.
 
  
-    Regras automáticas  Portas e gavetas são mutuamente exclusivas no mesmo módulo.  
+    Gavetas embutidas  Ative «Gavetas embutidas na caixa» para ter gavetas, porta e prateleiras no mesmo módulo.  
     Animação de abertura  Permite validar interferências com módulos vizinhos antes de exportar.  
     Ferragens derivadas  Dobradiças/corrediças entram no cálculo conforme configuração ativa.  
     Porta dupla  Escolha Esquerda/direita ou Cima e baixo; em cima/baixo cada folha tem a sua altura.  
@@ -5380,6 +5392,14 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
  
 
  
+
+## Gavetas embutidas na caixa
+
+No painel **Gavetas** pode ativar **«Gavetas embutidas na caixa»**. Assim o mesmo módulo pode ter **gavetas**, **porta** e **prateleiras**.
+
+Se usar um **SEPARADOR**, as gavetas ficam na **secção de baixo** e a **porta começa logo acima** delas. Pode pôr **várias gavetas** nessa zona.
+
+Sem esta opção, ao ativar só gavetas a porta continua a ser removida (comportamento anterior).
 
 ## Porta dupla: Esquerda/direita ou Cima e baixo
 
@@ -5813,7 +5833,7 @@ A tecla **Esc** limpa a seleção da caixa.
 - Pode adicionar vários módulos seguidos sem sair do painel Móveis.
 - Caixas novas entram com 600×720×560 mm, estrutura 19 mm, ao lado da anterior.
 - Caixas novas já não mostram o aviso de rotação inválida logo após criar: as rotações X, Y e Z começam com valor neutro.
-- Gavetas e portas não coexistem no mesmo módulo.
+- Por omissão, ao ativar só gavetas a porta é removida; com **«Gavetas embutidas na caixa»** pode ter gavetas, porta e prateleiras no mesmo módulo.
 
 Nomes exactos dos controlos: [Referência de botões](/pt-pt/referencia/botoes/). Detalhe do serviço: [Configurador 3D](/pt-pt/funcionalidades/configurador-3d/). Pedido comercial: [Orçamentos](/pt-pt/funcionalidades/orcamentos/).
 
@@ -6512,19 +6532,29 @@ Configure portas e gavetas no PIMO PRO: frentes, folgas e dobradiças que ficam 
 
 # Configurar portas, gavetas e frentes
 
-No PIMO PRO, portas e gavetas definem a frente do módulo e disparam regras automáticas de folgas e ferragens. A regra mais importante: **no mesmo módulo, portas e gavetas não coexistem**. Ao ativar gavetas, a porta é removida.
+No PIMO PRO, portas e gavetas definem a frente do módulo e disparam regras automáticas de folgas e ferragens. Por omissão, ao ativar só gavetas a porta é removida. Com **«Gavetas embutidas na caixa»** pode ter **gavetas, porta e prateleiras** no mesmo módulo.
 
 ## O que pode configurar
 
 - Tipo de porta: sem porta, simples ou dupla.
 - Em **Porta dupla**: distribuição **Esquerda/direita** ou **Cima e baixo** (com altura editável por folha).
-- Número de gavetas (tipicamente 1 a 4): o sistema distribui alturas segundo as regras internas.
+- **Gavetas embutidas na caixa**: gavetas com porta e prateleiras no mesmo módulo; com SEPARADOR, gavetas em baixo e porta acima.
+- Número de gavetas (tipicamente 1 a 4, ou várias na zona embutida): o sistema distribui alturas segundo as regras internas.
 - **Largura e altura** da porta no painel Portas: só atualizam ao confirmar (Enter ou sair do campo).
 - **Número de dobradiças** por porta: de **2 a 7**, ou **Automático** (Regras da Porta).
 - Materiais das frentes no painel Materiais.
 - Abertura da porta no viewport para ver o movimento.
 
 Ferragens (dobradiças, corrediças) seguem a configuração do módulo. Detalhe em [Ferragens](/pt-pt/funcionalidades/ferragens/).
+
+## Gavetas embutidas na caixa
+
+1. Abra o painel **Gavetas**.
+2. Ative **«Gavetas embutidas na caixa»**.
+3. Configure a porta e as prateleiras no mesmo módulo.
+4. Se adicionar um **SEPARADOR**, as gavetas ficam na **secção de baixo** e a **porta começa logo acima**; pode pôr **várias gavetas** nessa zona.
+
+Sem esta opção, o comportamento antigo mantém-se: ao ativar só gavetas, a porta é removida.
 
 ## Porta dupla: Esquerda/direita ou Cima e baixo
 
@@ -6579,7 +6609,8 @@ Depois de configurar frentes:
 
 ## Dicas
 
-- Não force porta e gaveta no mesmo módulo: a app remove a porta ao ativar gavetas.
+- Para porta e gavetas no mesmo módulo, ative **«Gavetas embutidas na caixa»**.
+- Com SEPARADOR e gavetas embutidas, confirme no 3D que as gavetas ficaram em baixo e a porta acima.
 - Nas medidas do painel Portas, confirme com Enter ou ao sair do campo; a porta não atualiza a cada tecla.
 - Com SEPARADOR e porta no mesmo módulo, confirme no 3D que as dobradiças ficaram afastadas do separador (mínimo 50 mm).
 - Em telemóvel, a janela de configuração abre como folha inferior; confirme sempre o botão de adicionar ou aplicar.
@@ -6587,7 +6618,8 @@ Depois de configurar frentes:
 
 ## Erros comuns
 
-- Configurar porta e depois adicionar gavetas sem notar que a porta desapareceu.
+- Ativar só gavetas sem «Gavetas embutidas na caixa» e estranhar que a porta desapareceu.
+- Esquecer o SEPARADOR quando quer gavetas em baixo e porta em cima.
 - Escrever a medida no painel Portas e esperar que atualize sem confirmar (Enter ou sair do campo).
 - Esquecer de testar a abertura junto a um canto ou a outro módulo.
 - Exportar sem gerar o design 3D após mudar o número de gavetas.
@@ -6938,7 +6970,7 @@ Depois de desenhado no PIMO PRO: peça orçamento, levante na fábrica (montagem
 
 ## Erros comuns
 
-- Pedir porta e três gavetas no mesmo módulo: no PIMO PRO a porta sai ao ativar gavetas.
+- Pedir porta e três gavetas no mesmo módulo: ative **«Gavetas embutidas na caixa»**; sem essa opção, a porta sai ao ativar só gavetas.
 - Misturar larguras sem alinhar a frente: use o alinhamento do menu de contexto.
 - Esquecer a troca de pés 100 mm → 15 mm quando a bancada já tem outro sistema de altura.
 
@@ -6977,7 +7009,7 @@ Montagem não incluída; levantamento na fábrica.
 
 1. No painel **Móveis**, escolha um módulo inferior na largura desejada.
 2. Na configuração, defina prateleiras (duas, alinhado a este modelo) e o tipo de porta: sem porta, simples ou conforme o projeto.
-3. Não ative gavetas neste módulo se quer manter a porta: no PIMO PRO são mutuamente exclusivas.
+3. Se quiser gavetas e porta no mesmo módulo, ative **«Gavetas embutidas na caixa»**; sem essa opção, ao ativar só gavetas a porta é removida.
 4. Aplique material da carcaça e da frente.
 5. Adicione ao projeto e alinhe a frente com vizinhos (gavetas ou [garrafeira 20 cm](/pt-pt/linha-branca/garrafeira-20/)).
 6. Gere o design 3D; exporte lista de corte ou Desenho Técnico para fabrico.
@@ -7147,7 +7179,7 @@ Sim. Visitantes também podem pedir orçamento. Se enviar demasiados pedidos seg
 
 ## Posso misturar portas e gavetas no mesmo módulo?
 
-Não. Na mesma caixa, portas e gavetas são mutuamente exclusivas. Ao ativar gavetas, a porta é removida automaticamente.
+Sim, se ativar **«Gavetas embutidas na caixa»** no painel **Gavetas**: fica com gavetas, porta e prateleiras no mesmo módulo. Com **SEPARADOR**, as gavetas ficam em baixo e a porta começa logo acima. Sem essa opção, ao ativar só gavetas a porta é removida. Guia: [Portas e gavetas](/pt-pt/guias-utilizador/portas-e-gavetas/).
 
 ## Posso escolher o número de dobradiças?
 

@@ -20,19 +20,29 @@ import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
 
 # Configurar portas, gavetas e frentes
 
-No PIMO PRO, portas e gavetas definem a frente do módulo e disparam regras automáticas de folgas e ferragens. A regra mais importante: **no mesmo módulo, portas e gavetas não coexistem**. Ao ativar gavetas, a porta é removida.
+No PIMO PRO, portas e gavetas definem a frente do módulo e disparam regras automáticas de folgas e ferragens. Por omissão, ao ativar só gavetas a porta é removida. Com **«Gavetas embutidas na caixa»** pode ter **gavetas, porta e prateleiras** no mesmo módulo.
 
 ## O que pode configurar
 
 - Tipo de porta: sem porta, simples ou dupla.
 - Em **Porta dupla**: distribuição **Esquerda/direita** ou **Cima e baixo** (com altura editável por folha).
-- Número de gavetas (tipicamente 1 a 4): o sistema distribui alturas segundo as regras internas.
+- **Gavetas embutidas na caixa**: gavetas com porta e prateleiras no mesmo módulo; com SEPARADOR, gavetas em baixo e porta acima.
+- Número de gavetas (tipicamente 1 a 4, ou várias na zona embutida): o sistema distribui alturas segundo as regras internas.
 - **Largura e altura** da porta no painel Portas: só atualizam ao confirmar (Enter ou sair do campo).
 - **Número de dobradiças** por porta: de **2 a 7**, ou **Automático** (Regras da Porta).
 - Materiais das frentes no painel Materiais.
 - Abertura da porta no viewport para ver o movimento.
 
 Ferragens (dobradiças, corrediças) seguem a configuração do módulo. Detalhe em [Ferragens](/pt-pt/funcionalidades/ferragens/).
+
+## Gavetas embutidas na caixa
+
+1. Abra o painel **Gavetas**.
+2. Ative **«Gavetas embutidas na caixa»**.
+3. Configure a porta e as prateleiras no mesmo módulo.
+4. Se adicionar um **SEPARADOR**, as gavetas ficam na **secção de baixo** e a **porta começa logo acima**; pode pôr **várias gavetas** nessa zona.
+
+Sem esta opção, o comportamento antigo mantém-se: ao ativar só gavetas, a porta é removida.
 
 ## Porta dupla: Esquerda/direita ou Cima e baixo
 
@@ -87,7 +97,8 @@ Depois de configurar frentes:
 
 ## Dicas
 
-- Não force porta e gaveta no mesmo módulo: a app remove a porta ao ativar gavetas.
+- Para porta e gavetas no mesmo módulo, ative **«Gavetas embutidas na caixa»**.
+- Com SEPARADOR e gavetas embutidas, confirme no 3D que as gavetas ficaram em baixo e a porta acima.
 - Nas medidas do painel Portas, confirme com Enter ou ao sair do campo; a porta não atualiza a cada tecla.
 - Com SEPARADOR e porta no mesmo módulo, confirme no 3D que as dobradiças ficaram afastadas do separador (mínimo 50 mm).
 - Em telemóvel, a janela de configuração abre como folha inferior; confirme sempre o botão de adicionar ou aplicar.
@@ -95,7 +106,8 @@ Depois de configurar frentes:
 
 ## Erros comuns
 
-- Configurar porta e depois adicionar gavetas sem notar que a porta desapareceu.
+- Ativar só gavetas sem «Gavetas embutidas na caixa» e estranhar que a porta desapareceu.
+- Esquecer o SEPARADOR quando quer gavetas em baixo e porta em cima.
 - Escrever a medida no painel Portas e esperar que atualize sem confirmar (Enter ou sair do campo).
 - Esquecer de testar a abertura junto a um canto ou a outro módulo.
 - Exportar sem gerar o design 3D após mudar o número de gavetas.

@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07t",
+    title: "Gavetas embutidas na caixa",
+    description:
+      "No painel Gavetas pode ativar «Gavetas embutidas na caixa» para ter gavetas, porta e prateleiras no mesmo módulo. Com SEPARADOR, as gavetas ficam na secção de baixo e a porta começa logo acima; pode pôr várias gavetas nessa zona.",
+    publishedAt: "2026-12-08T07:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07s",
     title: "Porta dupla também em cima e baixo",
     description:

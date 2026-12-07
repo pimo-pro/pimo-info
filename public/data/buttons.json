@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:23:49.643Z",
+  "generatedAt": "2026-12-07T17:35:21.097Z",
   "areas": [
     {
       "id": "header",
@@ -62,7 +62,7 @@
       "name": "Atalhos de teclado"
     }
   ],
-  "count": 313,
+  "count": 314,
   "items": [
     {
       "id": "kbd-history-h",
@@ -3564,6 +3564,21 @@
       "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
       "featureIds": [
         "portas-e-gavetas"
+      ]
+    },
+    {
+      "id": "gavetas-embutidas-caixa",
+      "label": "Gavetas embutidas na caixa",
+      "iconName": "furniture",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "Na página principal, painel Gavetas",
+      "action": "Ativa gavetas embutidas na caixa, com porta e prateleiras no mesmo módulo.",
+      "effects": "Com SEPARADOR, as gavetas ficam na secção de baixo e a porta começa logo acima. Pode pôr várias gavetas nessa zona.",
+      "featureIds": [
+        "portas-e-gavetas",
+        "divisorias-e-separadores"
       ]
     },
     {
