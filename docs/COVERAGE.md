@@ -1,6 +1,6 @@
 # Matriz de cobertura PIMO PRO → pimo.info
 
-Gerado: 2026-12-07T18:06:38.586Z
+Gerado: 2026-12-07T18:13:14.795Z
 
 Total de itens: **68**
 

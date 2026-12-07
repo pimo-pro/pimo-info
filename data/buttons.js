@@ -3626,7 +3626,7 @@ export const buttons = [
     "area": "paineis-laterais",
     "location": "Na página principal, no painel Portas (camadas)",
     "action": "Edita a largura e a altura da porta.",
-    "effects": "A medida só atualiza quando confirma com Enter ou ao sair do campo. Enquanto escreve (por exemplo 278), a porta já não salta para 40 mm a cada tecla.",
+    "effects": "A medida só atualiza quando confirma com Enter ou ao sair do campo. Portas com abertura para cima ou para baixo mantêm a posição e o sentido de abertura no visualizador 3D ao mudar a altura (já não passam a abrir à esquerda).",
     "featureIds": [
       "portas-e-gavetas"
     ]

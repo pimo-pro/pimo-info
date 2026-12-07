@@ -1,7 +1,15 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-12-07T18:06:38.534Z",
+  "fetchedAt": "2026-12-07T18:13:14.758Z",
   "entries": [
+    {
+      "version": "2026-12-07w",
+      "title": "Portas com abertura para cima ou para baixo no 3D",
+      "description": "As portas com abertura para cima ou para baixo mantêm a posição correcta no visualizador 3D ao editar a altura. Já não passam a abrir sempre à esquerda depois de alterar a medida",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "type": "fix",
+      "author": "Equipa PIMO"
+    },
     {
       "version": "2026-12-07v",
       "title": "Altura de cada prateleira e lado no DIV",

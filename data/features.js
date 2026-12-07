@@ -40,7 +40,7 @@ export const features = [
     id: "portas-e-gavetas",
     name: "Portas e Gavetas",
     summary:
-      "Frentes com regras industriais. Gavetas embutidas na caixa permitem gavetas, porta e prateleiras no mesmo módulo. Porta dupla Esquerda/direita ou Cima e baixo. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.",
+      "Frentes com regras industriais. Portas com abertura para cima ou para baixo mantêm a posição no 3D ao editar a altura. Porta dupla Esquerda/direita ou Cima e baixo. Gavetas embutidas na caixa. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/portas-e-gavetas/",
     guidePath: "/pt-pt/guias-utilizador/portas-e-gavetas/",

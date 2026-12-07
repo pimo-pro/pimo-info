@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T18:06:38.171Z
+Generated: 2026-12-07T18:13:14.465Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -92,7 +92,7 @@ Locale: pt-PT
 ## Features
 - Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, incluindo Melamina Branco Mate 19 mm. No seletor rápido de espessura a opção 18 mm saiu. Presets no painel direito só quando o 3D está pronto.
-- Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Gavetas embutidas na caixa permitem gavetas, porta e prateleiras no mesmo módulo. Porta dupla Esquerda/direita ou Cima e baixo. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.
+- Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Portas com abertura para cima ou para baixo mantêm a posição no 3D ao editar a altura. Porta dupla Esquerda/direita ou Cima e baixo. Gavetas embutidas na caixa. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.
 - Prateleiras [implemented] https://pimo.info/pt-pt/funcionalidades/prateleiras/, Altura editável de cada prateleira. Sem DIVISÓRIO define na ficha de prateleiras; com DIV as alturas exactas e o lado esquerdo/direito ficam no painel DIVISÓRIOS.
 - Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. Com DIV, alturas exactas das prateleiras e lado esquerdo/direito no painel DIVISÓRIOS. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.
 - Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D. O cabeçalho usa designer e cliente do projeto quando existirem. O SEPARADOR fixo entra com a largura exacta do vão interno; a profundidade de DIV/SEP mantém os furos alinhados na produção.
@@ -2244,7 +2244,7 @@ features: portas-e-gavetas, ferragens, divisorias-e-separadores
 area: paineis-laterais
 location: Na página principal, no painel Portas (camadas)
 action: Edita a largura e a altura da porta.
-effects: A medida só atualiza quando confirma com Enter ou ao sair do campo. Enquanto escreve (por exemplo 278), a porta já não salta para 40 mm a cada tecla.
+effects: A medida só atualiza quando confirma com Enter ou ao sair do campo. Portas com abertura para cima ou para baixo mantêm a posição e o sentido de abertura no visualizador 3D ao mudar a altura (já não passam a abrir à esquerda).
 shortcut: -
 features: portas-e-gavetas
 
@@ -5401,6 +5401,7 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
     Animação de abertura  Permite validar interferências com módulos vizinhos antes de exportar.  
     Ferragens derivadas  Dobradiças/corrediças entram no cálculo conforme configuração ativa.  
     Porta dupla  Escolha Esquerda/direita ou Cima e baixo; em cima/baixo cada folha tem a sua altura.  
+    Abertura cima ou baixo  Ao editar a altura, a porta mantém a posição no 3D e o sentido de abertura (já não volta à esquerda).  
     Medidas ao confirmar  No painel Portas, largura e altura só atualizam com Enter ou ao sair do campo.  
     Número de dobradiças  No detalhe de cada porta escolhe de 2 a 7 dobradiças, ou Automático (Regras da Porta).  
     Dobradiça e SEPARADOR  A distribuição evita os separadores, com folga de 50 mm. Se coincidir, a dobradiça sobe ou desce sozinha.  
@@ -5409,6 +5410,10 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
  
 
  
+
+## Abertura para cima ou para baixo no visualizador 3D
+
+As portas com **abertura para cima** ou **para baixo** mantêm a **posição correcta** no visualizador 3D quando edita a **altura**. O sentido de abertura **não volta automaticamente à esquerda** depois de alterar a medida.
 
 ## Gavetas embutidas na caixa
 
@@ -6634,6 +6639,14 @@ Projetos antigos sem esta opção ficam em **Esquerda/direita**.
 
 No **painel Portas** (camadas), escreva a largura ou a altura e **confirme** com **Enter** ou ao **sair do campo**. Só então a porta atualiza a medida. Assim pode escrever valores como 278 sem a porta saltar para 40 mm a cada tecla.
 
+Se a porta abre **para cima** ou **para baixo**, ao mudar a altura ela **mantém a posição** no visualizador 3D e **continua a abrir no mesmo sentido** (já não passa a abrir sempre à esquerda).
+
+## Abertura para cima ou para baixo no 3D
+
+1. Configure a porta com abertura **para cima** ou **para baixo**.
+2. Edite a **altura** no painel Portas e confirme com Enter ou ao sair do campo.
+3. Confirme no viewport que a porta ficou no sítio certo e que a animação de abertura continua para cima ou para baixo.
+
 ## Número de dobradiças
 
 No **card Portas** da página principal, abra o detalhe de cada porta e escolha quantas dobradiças quer (**2 a 7**) ou deixe em **Automático**. Com Automático, o PIMO PRO continua a seguir as **Regras da Porta**.
@@ -6677,6 +6690,7 @@ Depois de configurar frentes:
 - Para porta e gavetas no mesmo módulo, ative **«Gavetas embutidas na caixa»**.
 - Com SEPARADOR e gavetas embutidas, confirme no 3D que as gavetas ficaram em baixo e a porta acima.
 - Nas medidas do painel Portas, confirme com Enter ou ao sair do campo; a porta não atualiza a cada tecla.
+- Em abertura para cima ou para baixo, depois de mudar a altura confira no 3D que o sentido de abertura se manteve.
 - Com SEPARADOR e porta no mesmo módulo, confirme no 3D que as dobradiças ficaram afastadas do separador (mínimo 50 mm).
 - Em telemóvel, a janela de configuração abre como folha inferior; confirme sempre o botão de adicionar ou aplicar.
 - Para um bloco só com gavetas da Linha Branca, veja também o [armário com 3 gavetas](/pt-pt/linha-branca/armario-3-gavetas/).
@@ -6686,6 +6700,7 @@ Depois de configurar frentes:
 - Ativar só gavetas sem «Gavetas embutidas na caixa» e estranhar que a porta desapareceu.
 - Esquecer o SEPARADOR quando quer gavetas em baixo e porta em cima.
 - Escrever a medida no painel Portas e esperar que atualize sem confirmar (Enter ou sair do campo).
+- Esperar que uma porta de abertura para cima ou para baixo passe a abrir à esquerda só por mudar a altura (já não acontece).
 - Esquecer de testar a abertura junto a um canto ou a outro módulo.
 - Exportar sem gerar o design 3D após mudar o número de gavetas.
 
@@ -7257,6 +7272,10 @@ Não. No **painel Portas**, a largura e a altura só atualizam quando confirma c
 ## A porta dupla pode ser cima e baixo?
 
 Sim. No **Tipo de porta**, no cartão **Portas**, com **Porta dupla** escolha **Esquerda/direita** ou **Cima e baixo**. Em cima/baixo, cada folha tem a sua altura e as folgas ficam correctas. Projetos antigos sem esta opção continuam com esquerda/direita. Guia: [Portas e gavetas](/pt-pt/guias-utilizador/portas-e-gavetas/).
+
+## Ao mudar a altura, a porta de cima ou de baixo continua correcta no 3D?
+
+Sim. Portas com **abertura para cima** ou **para baixo** mantêm a **posição** no visualizador 3D ao editar a altura e **não passam a abrir à esquerda**. Guia: [Portas e gavetas](/pt-pt/guias-utilizador/portas-e-gavetas/).
 
 ## A dobradiça pode coincidir com um SEPARADOR?
 
