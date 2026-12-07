@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T13:52:11.648Z
+Generated: 2026-12-07T14:09:02.036Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -65,7 +65,7 @@ Locale: pt-PT
 - Material: Material de painel aplicado à carcaça e/ou frentes. Inclui espessura e custo; frentes (portas/gavetas) podem ter material diferente da carcaça.
 - Espessura: Espessura do painel em milímetros. Valores comuns industriais no fluxo incluem 16 mm e 19 mm; a cutlist e o nesting agrupam por espessura.
 - Orla: Rebordo/fita de orla aplicada a arestas de painéis. O projeto guarda presets e peças com orla; entra no cálculo industrial e documental.
-- Dimensões (L×A×P): Dimensões do módulo: largura, altura e profundidade. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.
+- Dimensões (L×A×P): Dimensões do módulo: largura, altura e profundidade. No painel da caixa, a altura mostra o corpo e, com pés, também pés e total; as profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.
 - Lista de corte (cutlist): Lista de peças fabricáveis gerada após «Gerar Design 3D», com dimensões em mm, material, espessura e quantidades.
 - Nesting / Layout de Corte: Distribuição das peças nas chapas. Modo Fast: estimativa rápida. Modo PRO: otimização com rotação quando aplicável (pode afetar orientação de furação, validar TCN/Drill XML).
 - TCN: Formato de ficheiro industrial `.tcn` para centros CNC. No menu de exportação aparece como «Arquivos CNC»; o ficheiro gerado é TCN.
@@ -86,7 +86,7 @@ Locale: pt-PT
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
 
 ## Features
-- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D, com gizmo Mover (seta Y para elevar), aviso se o visualizador não carregar e recuperação se houver erro inesperado.
+- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: Início sem recarregar a rota, zoom mais suave, altura corpo/pés/total e ajuda nas profundidades, aviso sem WebGL ou com memória local cheia, confirmação ao ir à Ajuda e 404 real se a página faltar.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, com espessura e custo. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Portas e gavetas são mutuamente exclusivas na mesma caixa.
 - Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D.
@@ -99,7 +99,7 @@ Locale: pt-PT
 - Relatório final [implemented] https://pimo.info/pt-pt/funcionalidades/relatorio-final/, Vista de fecho do projeto com geometria 3D, botão Abrir projeto 3D, lista de caixas alinhada às etiquetas, PDF profissional e painéis de produção após a ordem de trabalho.
 - Módulo Industrial [mixed] https://pimo.info/pt-pt/funcionalidades/modulo-industrial/, Camada industrial (estações, work-orders, documentação). Evolui por fases; ver docs técnicos.
 - Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo, entrar na conta, visitantes e contas pendentes com gravação online, Meus Projetos e partilhas com confirmação e nome da conta quando conhecido.
-- Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO.
+- Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado até haver tradução; a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
 - Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Ambiente 3D de sala (paredes, luz) para contextualizar o mobiliário.
 - Modo foto [implemented] https://pimo.info/pt-pt/funcionalidades/modo-foto/, Capturas do projeto 3D e Exportar linhas (PNG) com contornos técnicos de painéis, portas e frentes.
@@ -1064,11 +1064,11 @@ effects: O ecrã e o projeto atualizam-se conforme a ação.
 shortcut: -
 features: definicoes
 
-## Button: Idioma atual: PT
+## Button: Idioma: português (tradução em breve)
 area: header
 location: No topo do ecrã
-action: Controlo de idioma (atualmente fixo em PT; troca marcada como @PIMO-SOON).
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+action: Botão de idioma desativado até haver tradução; a interface permanece em português.
+effects: Não altera o idioma; fica visível como PT desativado.
 shortcut: -
 features: definicoes
 
@@ -1915,8 +1915,8 @@ features: configurador-3d
 ## Button: Início
 area: navegacao-lateral
 location: Na barra lateral esquerda
-action: Navega para a home  e seleciona o painel Início.
-effects: O painel do lado esquerdo muda para a secção escolhida.
+action: Abre o painel Início sem recarregar a rota nem a página.
+effects: O painel do lado esquerdo muda para Início; o espaço 3D mantém-se.
 shortcut: -
 features: configurador-3d
 
@@ -4699,7 +4699,7 @@ Permite selecionar módulos, configurar dimensões/opções e organizar o layout
 
  
     Fluxo orientado a produção  Os módulos entram como placeholders e são calculados em bloco com «Gerar Design 3D». Sem outro selecionado, o novo alinha-se ao lado dos existentes.  
-    Movimento e rotação direta  Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Caixas de chão com pés ficam assentes por omissão.  
+    Movimento e rotação direta  Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Caixas de chão com pés ficam assentes por omissão. O zoom com a roda do rato fica mais suave.  
     Visualização operacional  Feedback de layout e composição antes de avançar para cutlist/nesting.  
  
 
@@ -4711,9 +4711,31 @@ Permite selecionar módulos, configurar dimensões/opções e organizar o layout
 
  
 
+## Botão Início e navegação
+
+O botão **Início** na barra lateral abre o painel Início sem recarregar a página nem mudar a rota. Assim o espaço 3D mantém-se estável e o painel muda de imediato.
+
+Ao abrir a **Ajuda** a partir do editor, o PIMO PRO pede confirmação antes de sair. O trabalho local no browser mantém-se; a confirmação serve para lembrar de gravar online o que precisa.
+
+## Painel da caixa: altura e profundidade
+
+Com uma caixa selecionada, o painel mostra **Altura (corpo)** e, se houver pés, a altura dos pés e o total. Nas profundidades, a externa e a útil interna têm texto de ajuda curto (profundidade total exterior e cavidade interna após costa e folgas).
+
+## Zoom no visualizador
+
+O zoom com a roda do rato no visualizador 3D fica mais suave, com limite mínimo de aproximação mais confortável para trabalhar.
+
 ## Se o visualizador 3D falhar
 
-Se o visualizador 3D não conseguir carregar, o PIMO PRO mostra um aviso claro no espaço de design. Não fica um ecrã vazio sem explicação: sabe que a vista 3D não ficou pronta e pode tentar de novo ou sair desse ecrã.
+Se o dispositivo ou o browser não tiver WebGL, o PIMO PRO mostra uma mensagem clara: o editor 3D não pode arrancar nesse ambiente. Noutros casos em que o visualizador não carrega, aparece um aviso no espaço de design em vez de um ecrã vazio. Pode tentar de novo noutro browser, atualizar a página ou sair desse ecrã.
+
+## Memória local do browser
+
+Se a memória local do browser encher, surge um aviso. O trabalho pode deixar de gravar neste dispositivo até libertar espaço ou exportar o projeto.
+
+## Páginas em falta
+
+Se abrir um endereço que não existe na aplicação, o PIMO PRO mostra uma página **404** real («Página não encontrada»), com ligação para voltar ao início.
 
 ## Erro inesperado no espaço de trabalho
 
@@ -4784,7 +4806,7 @@ Preferências pessoais e do projeto no PIMO PRO (rota /definicoes), tema e idiom
 
 # Definições
 
-Em **Definições** (`/definicoes`) ajusta preferências da sua conta e opções ligadas ao projeto em que está a trabalhar. É preciso ter sessão iniciada. No cabeçalho pode também alternar o tema claro/escuro e ver o idioma atual (PT).
+Em **Definições** (`/definicoes`) ajusta preferências da sua conta e opções ligadas ao projeto em que está a trabalhar. É preciso ter sessão iniciada. No cabeçalho pode também alternar o tema claro/escuro. O botão de **idioma** aparece como PT e fica desativado até haver tradução; a interface permanece em português.
 
 ## O que pode configurar
 
@@ -4793,7 +4815,7 @@ Em **Definições** (`/definicoes`) ajusta preferências da sua conta e opções
 | Conta / perfil | `/definicoes`, perfil | Preferências pessoais |
 | Projeto | contexto do projeto | Unidades, materiais por defeito |
 | Sala e ambiente | definições de sala na app | Ambiente 3D (paredes, luz) |
-| Cabeçalho | ícone de tema / idioma | Tema claro/escuro e idioma PT |
+| Cabeçalho | ícone de tema / idioma | Tema claro/escuro; idioma PT (desativado até haver tradução) |
 
 O detalhe de cada opção aparece na própria interface do PIMO PRO.
 
@@ -5499,6 +5521,8 @@ No ecrã de nesting, os atalhos mudam de papel:
 | `+` ou `=` | Aproxima (zoom in). |
 | `-` | Afasta (zoom out). |
 
+No visualizador 3D, o zoom com a roda do rato fica mais suave do que em versões anteriores.
+
 ## Como usar no dia a dia
 
 1. Clique no viewport para focar o espaço 3D.
@@ -5547,10 +5571,18 @@ Em ecrãs estreitos, a janela de configuração abre dentro da área visível, c
 
 ## Painel Início
 
-No painel **Início** pode:
+O botão **Início** na barra lateral abre este painel sem recarregar a página. No painel **Início** pode:
 
 - **Pedir Orçamento**: abre o formulário de contacto; o pedido só é enviado depois de confirmar os dados.
 - **Apagar módulo** (ícone de lixo): aparece quando há um módulo selecionado e remove-o do projeto. Pode desfazer com **Desfazer**.
+
+## Dimensões no painel da caixa
+
+Com uma caixa selecionada, o painel mostra:
+
+- **Altura (corpo)**: altura do corpo do módulo.
+- Com pés ativos: texto com a altura dos **pés** e o **total** (corpo + pés).
+- **Profundidade**: valores de profundidade externa e útil interna, cada um com uma frase de ajuda (exterior total da caixa; cavidade interna após costa e folgas).
 
 ## Notas importantes
 
@@ -6006,6 +6038,10 @@ Não substituem o [Desenho Técnico (PDF)](/pt-pt/guias-utilizador/desenho-tecni
 3. Leia L, A e P em centímetros.
 4. Selecione outro módulo: as cotas atualizam-se.
 5. Prima `D` de novo para ocultar.
+
+### Painel da caixa
+
+No painel lateral da caixa selecionada, **Altura (corpo)** edita a altura do corpo; com pés ativos vê também pés e total. As profundidades externa e útil interna incluem uma frase de ajuda. Detalhe: [Criar caixa](/pt-pt/guias-utilizador/criar-caixa/).
 
 ### Medidas do Conjunto
 
@@ -6768,7 +6804,23 @@ Se algo correr mal de forma inesperada, o PIMO PRO deixa de mostrar um ecrã em 
 
 ## O visualizador 3D não carrega?
 
-Se o visualizador 3D não conseguir carregar, aparece um aviso claro no espaço de trabalho. Pode tentar atualizar a página ou voltar ao início. Detalhe em [Configurador 3D](/pt-pt/funcionalidades/configurador-3d/).
+Se o dispositivo ou o browser não tiver WebGL, o PIMO PRO mostra uma mensagem clara a explicar que o editor 3D não pode arrancar. Noutros casos, aparece um aviso no espaço de trabalho. Pode tentar noutro browser, atualizar a página ou voltar ao início. Detalhe em [Configurador 3D](/pt-pt/funcionalidades/configurador-3d/).
+
+## Porque é que a Ajuda pede confirmação?
+
+Ao sair do editor para a **Ajuda**, o PIMO PRO pede confirmação. O trabalho local no browser mantém-se; a pergunta serve para lembrar de gravar online o que precisa antes de mudar de ecrã. Detalhe em [Configurador 3D](/pt-pt/funcionalidades/configurador-3d/).
+
+## O que significa o aviso de memória local cheia?
+
+Se a memória local do browser encher, surge um aviso. O trabalho pode deixar de gravar neste dispositivo até libertar espaço ou exportar o projeto. Detalhe em [Configurador 3D](/pt-pt/funcionalidades/configurador-3d/).
+
+## O que vejo se o endereço não existir?
+
+Se abrir um endereço que não existe na aplicação, aparece uma página **404** («Página não encontrada») com ligação para voltar ao início.
+
+## Posso mudar o idioma da aplicação?
+
+O botão de idioma no cabeçalho mostra PT e fica desativado até haver tradução. A interface permanece em português. Detalhe em [Definições](/pt-pt/funcionalidades/definicoes/).
 
 ## Como entro e saio da conta?
 

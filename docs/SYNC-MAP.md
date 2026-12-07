@@ -211,6 +211,29 @@ Entrar na conta, terminar sessão e perfil (não é um sistema de produto como T
 
 ---
 
+### `sistemas/editor`
+
+Editor / workspace 3D (rota `/`, painel da caixa, viewer, navegação Início, idioma no cabeçalho). Só o que o utilizador final vê.
+
+| O quê | Onde no pimo.info |
+|---|---|
+| Página canónica | `/pt-pt/funcionalidades/configurador-3d/` → `pages/pt-pt/funcionalidades/configurador-3d.mdx` |
+| Guia criar caixa / painel | `/pt-pt/guias-utilizador/criar-caixa/` |
+| Mover / zoom / atalhos | `/pt-pt/guias-utilizador/mover-e-posicionar/`, `/pt-pt/guias-utilizador/atalhos-teclado/` |
+| Idioma / preferências | `/pt-pt/funcionalidades/definicoes/` |
+| FAQ (WebGL, Ajuda, memória local, 404) | `/pt-pt/perguntas-frequentes/` |
+| Botões | `data/buttons.js` (Início, idioma, controlos do viewer) |
+| Feature | `data/features.js` (`configurador-3d`) |
+| Glossário | `data/glossary.js` (dimensões L×A×P) |
+| Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
+| Cobertura | `route-legacy-root`, `route-ajuda`, `domain-error-ui`, `domain-boxes` em `scripts/generate-coverage.cjs` |
+
+**Adicionado / alterado:** atualizar a página do configurador e os guias ligados; regenerar artefactos.  
+**Removido:** marcar na página se um controlo ou aviso deixar de existir; atualizar botões e cobertura.  
+**Ignorar:** detalhe interno de WebGL/engine, caminhos de código, SEO técnico da app.
+
+---
+
 ### `sistemas/ajuda`
 
 Ajuda embutida na app (secções do help center in-app) e o espelho em pimo.info. Só conteúdo para utilizador final.

@@ -20,7 +20,7 @@ export const features = [
     id: "configurador-3d",
     name: "Configurador 3D",
     summary:
-      "Modelação paramétrica no workspace 3D, com gizmo Mover (seta Y para elevar), aviso se o visualizador não carregar e recuperação se houver erro inesperado.",
+      "Modelação paramétrica no workspace 3D: Início sem recarregar a rota, zoom mais suave, altura corpo/pés/total e ajuda nas profundidades, aviso sem WebGL ou com memória local cheia, confirmação ao ir à Ajuda e 404 real se a página faltar.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/configurador-3d/",
     guidePath: "/pt-pt/guias-utilizador/criar-caixa/",
@@ -146,7 +146,8 @@ export const features = [
   {
     id: "definicoes",
     name: "Definições",
-    summary: "Preferências do utilizador e do projeto no PIMO PRO.",
+    summary:
+      "Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado até haver tradução; a interface permanece em português.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/definicoes/",
     tags: ["preferencias"],

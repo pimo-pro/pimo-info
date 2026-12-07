@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07d",
+    title: "Editor mais estável: Início, zoom, WebGL e Ajuda",
+    description:
+      "O botão Início já não recarrega a rota. O zoom no visualizador 3D fica mais suave. No painel da caixa, a Altura mostra corpo, pés e total, e as profundidades têm texto de ajuda. Sem WebGL aparece uma mensagem clara. O idioma fica desativado até haver tradução. Ao ir à Ajuda pede confirmação. Se a memória local encher, surge um aviso. Páginas em falta mostram um 404 real.",
+    publishedAt: "2026-12-07T16:00:00.000Z",
+    type: "update",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07c",
     title: "Janela Projetos, botão NOVO e partilhas mais claras",
     description:

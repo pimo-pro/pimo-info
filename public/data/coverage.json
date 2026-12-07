@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:52:12.020Z",
+  "generatedAt": "2026-12-07T14:09:02.405Z",
   "totals": {
     "items": 66,
     "byStatus": {
@@ -149,7 +149,7 @@
       "purpose": "Editor 3D principal",
       "page": "/pt-pt/funcionalidades/configurador-3d/",
       "status": "coberto",
-      "notes": "Aviso se o visualizador 3D não carregar; erro inesperado mantém cabeçalho e opção de voltar ao início (out 2026)",
+      "notes": "Início sem recarregar rota; zoom mais suave; altura corpo/pés/total; ajuda nas profundidades; aviso sem WebGL; memória local cheia; 404 real (dez 2026)",
       "pageExists": true
     },
     {
@@ -159,7 +159,7 @@
       "purpose": "Help embutido na app",
       "page": "/pt-pt/guias-utilizador/",
       "status": "coberto",
-      "notes": "Ajuda pública em pimo.pro/ajuda; guias espelhados no help center incl. Desenho Técnico (nov 2026)",
+      "notes": "Confirmação ao sair do editor para a Ajuda; guias espelhados no help center incl. Desenho Técnico (dez 2026)",
       "pageExists": true
     },
     {
@@ -343,7 +343,7 @@
       "purpose": "Mensagem Algo correu mal + Voltar ao início em vez de ecrã em branco",
       "page": "/pt-pt/perguntas-frequentes/",
       "status": "coberto",
-      "notes": "No workspace 3D o cabeçalho mantém-se; aviso se o visualizador não carregar (out 2026)",
+      "notes": "Aviso sem WebGL; memória local cheia; 404 real; cabeçalho mantém-se no workspace (dez 2026)",
       "pageExists": true
     },
     {
@@ -353,7 +353,7 @@
       "purpose": "Criar e editar caixas",
       "page": "/pt-pt/guias-utilizador/criar-caixa/",
       "status": "coberto",
-      "notes": "Config do catálogo aplicada ao módulo; alinhamento ao lado; telemóvel em folha inferior; sem aviso de rotação inválida ao criar; Apagar módulo no Início (nov 2026)",
+      "notes": "Painel da caixa: Altura corpo/pés/total e textos de ajuda nas profundidades; Início sem recarregar (dez 2026)",
       "pageExists": true
     },
     {

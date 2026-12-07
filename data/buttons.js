@@ -1552,14 +1552,14 @@ export const buttons = [
   },
   {
     "id": "header-lang",
-    "label": "Idioma atual: PT",
+    "label": "Idioma: português (tradução em breve)",
     "iconName": "globe",
     "icon": null,
     "shortcut": null,
     "area": "header",
     "location": "No topo do ecrã",
-    "action": "Controlo de idioma (atualmente fixo em PT; troca marcada como @PIMO-SOON).",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "action": "Botão de idioma desativado até haver tradução; a interface permanece em português.",
+    "effects": "Não altera o idioma; fica visível como PT desativado.",
     "featureIds": [
       "definicoes"
     ]
@@ -3050,8 +3050,8 @@ export const buttons = [
     "shortcut": null,
     "area": "navegacao-lateral",
     "location": "Na barra lateral esquerda",
-    "action": "Navega para a home  e seleciona o painel Início.",
-    "effects": "O painel do lado esquerdo muda para a secção escolhida.",
+    "action": "Abre o painel Início sem recarregar a rota nem a página.",
+    "effects": "O painel do lado esquerdo muda para Início; o espaço 3D mantém-se.",
     "featureIds": [
       "configurador-3d"
     ]

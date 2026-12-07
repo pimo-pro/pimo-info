@@ -34,7 +34,7 @@ Permite selecionar módulos, configurar dimensões/opções e organizar o layout
 
 <section className="pimo-service-benefits">
   <li><strong>Fluxo orientado a produção</strong><p>Os módulos entram como placeholders e são calculados em bloco com «Gerar Design 3D». Sem outro selecionado, o novo alinha-se ao lado dos existentes.</p></li>
-  <li><strong>Movimento e rotação direta</strong><p>Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Caixas de chão com pés ficam assentes por omissão.</p></li>
+  <li><strong>Movimento e rotação direta</strong><p>Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Caixas de chão com pés ficam assentes por omissão. O zoom com a roda do rato fica mais suave.</p></li>
   <li><strong>Visualização operacional</strong><p>Feedback de layout e composição antes de avançar para cutlist/nesting.</p></li>
 </section>
 
@@ -60,14 +60,36 @@ Permite selecionar módulos, configurar dimensões/opções e organizar o layout
   items={[
     { title: "Quando devo gerar o design 3D?", text: "Depois de posicionar e configurar os módulos principais; o cálculo técnico usa o estado do projeto nesse instante." },
     { title: "Posso ajustar manualmente o auto-layout?", text: "Sim. O auto-posicionamento acelera o arranque, mas pode mover/rodar caixas manualmente sem perder controlo. Com Mover ativo, a seta Y eleva caixas sem pés ou já libertadas do chão; com pés no chão, o primeiro arrasto Y liberta a altura." },
-    { title: "O visualizador 3D não carrega?", text: "Se o visualizador 3D não conseguir carregar, aparece um aviso claro no espaço de trabalho. Pode atualizar a página ou voltar ao início." },
+    { title: "O visualizador 3D não carrega?", text: "Se o dispositivo ou o browser não tiver WebGL, aparece uma mensagem clara a explicar que o editor 3D não pode arrancar. Noutros casos de falha, surge um aviso no espaço de trabalho. Pode atualizar a página ou voltar ao início." },
     { title: "E se houver um erro inesperado no workspace?", text: "O cabeçalho mantém-se e o resto da aplicação continua disponível. Surge a opção de voltar ao início para retomar o trabalho noutro ecrã." },
   ]}
 />
 
+## Botão Início e navegação
+
+O botão **Início** na barra lateral abre o painel Início sem recarregar a página nem mudar a rota. Assim o espaço 3D mantém-se estável e o painel muda de imediato.
+
+Ao abrir a **Ajuda** a partir do editor, o PIMO PRO pede confirmação antes de sair. O trabalho local no browser mantém-se; a confirmação serve para lembrar de gravar online o que precisa.
+
+## Painel da caixa: altura e profundidade
+
+Com uma caixa selecionada, o painel mostra **Altura (corpo)** e, se houver pés, a altura dos pés e o total. Nas profundidades, a externa e a útil interna têm texto de ajuda curto (profundidade total exterior e cavidade interna após costa e folgas).
+
+## Zoom no visualizador
+
+O zoom com a roda do rato no visualizador 3D fica mais suave, com limite mínimo de aproximação mais confortável para trabalhar.
+
 ## Se o visualizador 3D falhar
 
-Se o visualizador 3D não conseguir carregar, o PIMO PRO mostra um aviso claro no espaço de design. Não fica um ecrã vazio sem explicação: sabe que a vista 3D não ficou pronta e pode tentar de novo ou sair desse ecrã.
+Se o dispositivo ou o browser não tiver WebGL, o PIMO PRO mostra uma mensagem clara: o editor 3D não pode arrancar nesse ambiente. Noutros casos em que o visualizador não carrega, aparece um aviso no espaço de design em vez de um ecrã vazio. Pode tentar de novo noutro browser, atualizar a página ou sair desse ecrã.
+
+## Memória local do browser
+
+Se a memória local do browser encher, surge um aviso. O trabalho pode deixar de gravar neste dispositivo até libertar espaço ou exportar o projeto.
+
+## Páginas em falta
+
+Se abrir um endereço que não existe na aplicação, o PIMO PRO mostra uma página **404** real («Página não encontrada»), com ligação para voltar ao início.
 
 ## Erro inesperado no espaço de trabalho
 

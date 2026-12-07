@@ -69,12 +69,16 @@ export const glossaryTerms = [
   {
     id: "dimensoes",
     term: "Dimensões (L×A×P)",
-    aliases: ["largura", "altura", "profundidade"],
+    aliases: ["largura", "altura", "profundidade", "altura corpo", "pés", "profundidade externa", "profundidade útil"],
     definition:
-      "Dimensões do módulo: largura, altura e profundidade. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.",
+      "Dimensões do módulo: largura, altura e profundidade. No painel da caixa, a altura mostra o corpo e, com pés, também pés e total; as profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.",
     unit: "cm (viewport) / mm (cutlist)",
     status: "implemented",
-    relatedPaths: ["/pt-pt/guias-utilizador/medicoes-e-cotas/"],
+    relatedPaths: [
+      "/pt-pt/guias-utilizador/medicoes-e-cotas/",
+      "/pt-pt/guias-utilizador/criar-caixa/",
+      "/pt-pt/funcionalidades/configurador-3d/",
+    ],
   },
   {
     id: "lista-de-corte",
