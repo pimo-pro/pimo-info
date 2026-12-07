@@ -72,22 +72,23 @@ export const pimoSystems = [
     route: "/PROJETOS",
     status: "disponivel",
     definition:
-      "Área de gestão e visualização de projetos PIMO da conta (páginas/projeto com snapshot industrial).",
+      "Área para listar e abrir projetos da conta no PIMO PRO, com showroom e análise quando aplicável.",
     purpose:
-      "Listar, abrir e apresentar projetos industriais guardados, incluindo showroom e análise online quando aplicável, separados do workspace de edição do configurador.",
+      "Listar, abrir e apresentar projetos guardados, separados do workspace de edição do configurador.",
     howItWorks:
-      "A rota /PROJETOS lista os projetos industriais da conta. É preciso ter sessão iniciada. Cartões abrem o projeto; há painel de showroom e análise industrial online ligada ao snapshot.",
+      "A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. A gravação no editor mostra estado local, online ou falha (com Tentar novamente). Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.",
     features: [
-      "Índice de projetos industriais guardados",
+      "Índice de projetos da conta",
       "Acesso com sessão iniciada",
       "Cartões de projeto com navegação",
       "Showroom de projetos",
       "Análise industrial online (quando disponível)",
+      "Gravação online também para visitantes e contas pendentes",
+      "Indicador de gravação local / online / falha",
     ],
     inputs: [
       "Projetos da conta",
-      "Snapshots (projectState + viewer + room)",
-      "Sessão iniciada",
+      "Sessão iniciada ou modo visitante / conta pendente",
     ],
     outputs: [
       "Lista e abertura de projetos",
@@ -95,11 +96,11 @@ export const pimoSystems = [
       "Entrada para análise industrial",
     ],
     relatedSystemIds: ["pimo-trak", "pimo-industrial", "pimo-nesting"],
-    relatedFeatureIds: ["configurador-3d", "modulo-industrial"],
+    relatedFeatureIds: ["configurador-3d", "modulo-industrial", "conta-e-acesso"],
     relatedButtonAreas: ["header"],
 
     statusNotes:
-      "Listagem e abertura de projetos disponíveis na app. Estado «disponível».",
+      "Listagem, abertura e gravação online disponíveis. Estado «disponível».",
     canonicalPath: "/pt-pt/sistemas-pimo/pimo-projetos/",
   },
   {

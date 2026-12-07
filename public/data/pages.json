@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-11T18:34:54.484Z",
+  "generatedAt": "2026-12-07T12:31:52.185Z",
   "items": [
     {
       "path": "/",
@@ -991,7 +991,7 @@
       "path": "/pt-pt/funcionalidades/conta-e-acesso/",
       "file": "pages/pt-pt/funcionalidades/conta-e-acesso.mdx",
       "title": "Conta e acesso",
-      "description": "Entrar na conta, registo, recuperação de palavra-passe, perfil e Meus Projetos no PIMO PRO.",
+      "description": "Entrar na conta, registo, visitantes, contas pendentes e Meus Projetos no PIMO PRO, com gravação online.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -1005,7 +1005,7 @@
         "/pt-pt/primeiros-passos/",
         "/pt-pt/referencia/botoes/"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "status": "",
       "draft": false,
       "noindex": false
@@ -1548,7 +1548,7 @@
       "path": "/pt-pt/guias-utilizador/gerir-projetos/",
       "file": "pages/pt-pt/guias-utilizador/gerir-projetos.mdx",
       "title": "Gerir Projetos",
-      "description": "Guardar, abrir e gerir projetos no PIMO PRO: Meus Projetos e abertura no editor 3D.",
+      "description": "Guardar e abrir projetos no PIMO PRO: estado da gravação, Meus Projetos, visitantes e rascunhos locais.",
       "author": "",
       "category": "guia",
       "tags": [
@@ -1558,11 +1558,12 @@
       "related": [
         "/pt-pt/guias-utilizador/",
         "/pt-pt/funcionalidades/conta-e-acesso/",
+        "/pt-pt/sistemas-pimo/pimo-projetos/",
         "/pt-pt/funcionalidades/configurador-3d/",
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1986,7 +1987,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-11-10",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -2032,7 +2033,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/perguntas-frequentes/"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -2189,7 +2190,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-10-01",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false

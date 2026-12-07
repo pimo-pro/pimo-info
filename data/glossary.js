@@ -173,9 +173,12 @@ export const glossaryTerms = [
     term: "PIMO PROJETOS",
     aliases: ["PROJETOS", "/PROJETOS"],
     definition:
-      "Área da app para listar e abrir projetos industriais da conta, com showroom e análise online.",
+      "Área da app para listar e abrir projetos da conta. No editor, a gravação mostra estado local, online ou falha (com Tentar novamente). Visitantes e contas pendentes também gravam online.",
     status: "implemented",
-    relatedPaths: ["/pt-pt/sistemas-pimo/pimo-projetos/"],
+    relatedPaths: [
+      "/pt-pt/sistemas-pimo/pimo-projetos/",
+      "/pt-pt/guias-utilizador/gerir-projetos/",
+    ],
   },
   {
     id: "pimo-nesting-sistema",

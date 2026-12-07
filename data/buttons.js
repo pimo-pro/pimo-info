@@ -1680,6 +1680,21 @@ export const buttons = [
     ]
   },
   {
+    "id": "save-retry",
+    "label": "Tentar novamente",
+    "iconName": "refresh",
+    "icon": null,
+    "shortcut": null,
+    "area": "barra-superior",
+    "location": "Junto ao indicador de estado da gravação",
+    "action": "Repete a gravação online quando o estado mostra falha.",
+    "effects": "Tenta gravar de novo na conta. O rascunho local mantém-se.",
+    "featureIds": [
+      "conta-e-acesso",
+      "configurador-3d"
+    ]
+  },
+  {
     "id": "ctx-cutlist-open",
     "label": "Abrir / consultar cutlist",
     "iconName": "mouse",

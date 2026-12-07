@@ -1,6 +1,6 @@
 ---
 title: "Gerir Projetos"
-description: "Guardar, abrir e gerir projetos no PIMO PRO: Meus Projetos e abertura no editor 3D."
+description: "Guardar e abrir projetos no PIMO PRO: estado da gravação, Meus Projetos, visitantes e rascunhos locais."
 category: guia
 tags:
   - guia
@@ -8,10 +8,11 @@ tags:
 related:
   - /pt-pt/guias-utilizador/
   - /pt-pt/funcionalidades/conta-e-acesso/
+  - /pt-pt/sistemas-pimo/pimo-projetos/
   - /pt-pt/funcionalidades/configurador-3d/
   - /pt-pt/referencia/botoes/
   - /pt-pt/glossario/
-lastUpdated: 2026-11-02
+lastUpdated: 2026-12-07
 status: implemented
 ---
 
@@ -19,13 +20,23 @@ import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
 
 # Guardar, carregar e gerir projetos
 
-No PIMO PRO pode guardar projetos na conta e também ter cópias locais no navegador. A lista **Meus Projetos** mostra os projetos da sua conta.
+No PIMO PRO pode guardar projetos online na conta e também ter cópias locais no navegador. A lista **Meus Projetos** mostra os projetos da sua conta. Visitantes e contas ainda pendentes também passam a gravar os seus projetos online, não só no aparelho.
+
+## Estado da gravação
+
+Enquanto trabalha, o PIMO PRO mostra um indicador claro do estado da gravação:
+
+- **Local**: a cópia no navegador está atualizada.
+- **Online**: a gravação na conta foi concluída.
+- **Falha**: a gravação online não concluiu; use **Tentar novamente** para repetir sem perder o trabalho local.
+
+O indicador ajuda a perceber se pode fechar o browser com segurança ou se ainda precisa de repetir a gravação.
 
 ## Meus Projetos (`/meus-projetos`)
 
 **Meus Projetos** lista os projetos da sua conta, com metadados e miniaturas. A partir daí pode abrir um projeto no workspace.
 
-Para entrar na conta, veja [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/).
+Para entrar na conta, veja [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/). A área [PIMO PROJETOS](/pt-pt/sistemas-pimo/pimo-projetos/) (`/PROJETOS`) também lista projetos da conta para consulta e abertura.
 
 ## Nome de um projeto novo
 
@@ -35,39 +46,51 @@ Cada projeto novo recebe automaticamente um nome diferente dos projetos já exis
 
 Em alguns ecrãs de detalhe do projeto há o botão **Abrir no editor 3D**. Leva-o para o editor na página inicial da aplicação, onde continua a trabalhar o projeto no configurador.
 
+## Rascunhos locais e acesso
+
+O navegador pode guardar um rascunho local do projeto em que está a trabalhar. Se a conta atual **não tiver acesso** a esse projeto, o rascunho local **deixa de abrir automaticamente**. A cópia local mantém-se no aparelho; não é apagada só por mudar de conta.
+
+Assim evita abrir por engano um projeto a que a conta atual não deve aceder. Pode continuar a usar **Meus Projetos** ou a importação JSON para abrir o que tem permissão.
+
 ## Projetos locais no navegador
 
-O armazenamento local no navegador permite auto-save e exportação/importação JSON. Serve de apoio e backup. A lista **Meus Projetos** mostra o que está na sua conta.
+O armazenamento local no navegador continua a servir de apoio (auto-save e exportação/importação JSON). A lista **Meus Projetos** mostra o que está na sua conta. Visitantes e contas pendentes passam a gravar também online, para o trabalho não ficar só no browser.
 
 ## Passo a passo
 
 1. **Guardar**  
-   Auto-save ativo e opção de guardar manualmente na barra superior.
+   Auto-save ativo e opção de guardar na barra superior. Confirme o indicador (local / online / falha).
 
-2. **Abrir Meus Projetos**  
+2. **Se a gravação falhar**  
+   Prima **Tentar novamente**. O rascunho local mantém-se enquanto a gravação online não concluir.
+
+3. **Abrir Meus Projetos**  
    Em `/meus-projetos`: projetos da sua conta, com metadados e miniaturas.
 
-3. **Carregar projeto**  
-   Selecione o projeto e abra no workspace.
+4. **Carregar projeto**  
+   Selecione o projeto e abra no workspace (só projetos a que a conta tem acesso).
 
-4. **Abrir no editor 3D**  
+5. **Abrir no editor 3D**  
    Use o botão **Abrir no editor 3D** se quiser editar no configurador da página inicial.
 
-5. **Duplicar ou renomear**  
+6. **Duplicar ou renomear**  
    Disponível por menu de contexto.
 
-6. **Exportar/Importar JSON**  
+7. **Exportar/Importar JSON**  
    Recomendado para backup externo e partilha.
 
 ## Atenção
 
-Se limpar os dados do browser, os projetos guardados localmente podem ser removidos. Os projetos da conta em **Meus Projetos** não dependem só do armazenamento local do navegador.
+- Se limpar os dados do browser, os projetos guardados localmente podem ser removidos. Os projetos da conta em **Meus Projetos** não dependem só do armazenamento local.
+- Um rascunho local de um projeto sem acesso na conta atual não abre sozinho ao iniciar a app.
+- Em falha de gravação online, use **Tentar novamente** antes de trocar de aparelho.
 
 Botões de conta e projetos: [cabeçalho](/pt-pt/referencia/botoes/#area-header).
 
 <RelatedLinks
   items={[
     { href: "/pt-pt/funcionalidades/conta-e-acesso/", label: "Conta e acesso" },
+    { href: "/pt-pt/sistemas-pimo/pimo-projetos/", label: "PIMO PROJETOS" },
     { href: "/pt-pt/funcionalidades/configurador-3d/", label: "Configurador 3D" },
     { href: "/pt-pt/primeiros-passos/", label: "Primeiros passos" },
     { href: "/pt-pt/perguntas-frequentes/", label: "Perguntas frequentes" },

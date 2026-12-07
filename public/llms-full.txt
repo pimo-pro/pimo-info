@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-11-11T18:34:54.485Z
+Generated: 2026-12-07T12:31:52.186Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -74,7 +74,7 @@ Locale: pt-PT
 - Relatório final: Vista de fecho do projeto no PIMO PRO: geometria 3D, botão Abrir projeto 3D, lista de caixas com os mesmos identificadores das etiquetas, PDF profissional alinhado com a vista, imagens atualizadas quando está online, e painéis de produção só depois da ordem de trabalho. Não substitui a análise documental em PIMO PROJETOS nem o PDF Técnico industrial.
 - Desenho Técnico (PDF): Documento A4 horizontal com vistas, arestas de painéis, portas, gavetas e remates, e cotas técnicas. No viewer há o botão Desenho Técnico (vista de linhas sem alterar o projeto). Guia na Ajuda. Não substitui o PDF Técnico industrial. Entra por omissão no ZIP.
 - PIMO TRAK: Sistema de ordens de trabalho e rastreamento da produção, incluindo etiquetas QR UEE v5. Estado parcial no código: work orders e etiquetas existem; algumas páginas agregadas ainda podem estar incompletas.
-- PIMO PROJETOS: Área da app para listar e abrir projetos industriais da conta, com showroom e análise online.
+- PIMO PROJETOS: Área da app para listar e abrir projetos da conta. No editor, a gravação mostra estado local, online ou falha (com Tentar novamente). Visitantes e contas pendentes também gravam online.
 - PIMO NESTING: Sistema próprio de nesting (Nesting V3): layout manual/automático de peças em chapas com exportação PDF, TCN e etiquetas. Distinto do nesting Fast/PRO do pipeline de exportação do configurador.
 - PIMO INDUSTRIAL: Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial, rotas reais com canvas de demonstração na home.
 - PIMO DRILL: Sistema dedicado de furação (UI 2D/3D), acessível em https://pimo.pro/industrial/pimo-drill. Estado: em desenvolvimento. A exportação Drill XML pelo configurador («Arquivos CNC») está disponível à parte.
@@ -98,7 +98,7 @@ Locale: pt-PT
 - Orçamentos [implemented] https://pimo.info/pt-pt/funcionalidades/orcamentos/, Pedido de orçamento a partir do Início ou da exportação: envia contacto, projeto, módulos e notas; a equipa confirma os preços na resposta.
 - Relatório final [implemented] https://pimo.info/pt-pt/funcionalidades/relatorio-final/, Vista de fecho do projeto com geometria 3D, botão Abrir projeto 3D, lista de caixas alinhada às etiquetas, PDF profissional e painéis de produção após a ordem de trabalho.
 - Módulo Industrial [mixed] https://pimo.info/pt-pt/funcionalidades/modulo-industrial/, Camada industrial (estações, work-orders, documentação). Evolui por fases; ver docs técnicos.
-- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo, entrar na conta, sessão e Meus Projetos no PIMO PRO.
+- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo, entrar na conta, visitantes e contas pendentes com gravação online, e Meus Projetos no PIMO PRO.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
 - Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Ambiente 3D de sala (paredes, luz) para contextualizar o mobiliário.
@@ -107,15 +107,15 @@ Locale: pt-PT
 
 ## PIMO systems
 - PIMO TRAK [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-trak/, Sistema de ordens de trabalho e rastreamento da produção na fábrica, incluindo etiquetas QR por peça (UEE v5).
-- PIMO PROJETOS [disponivel] https://pimo.info/pt-pt/sistemas-pimo/pimo-projetos/, Área de gestão e visualização de projetos PIMO da conta (páginas/projeto com snapshot industrial).
+- PIMO PROJETOS [disponivel] https://pimo.info/pt-pt/sistemas-pimo/pimo-projetos/, Área para listar e abrir projetos da conta no PIMO PRO, com showroom e análise quando aplicável.
 - PIMO NESTING [disponivel] https://pimo.info/pt-pt/sistemas-pimo/pimo-nesting/, Motor e UI próprios de otimização da distribuição das peças nas chapas (Nesting V3), com redução de desperdício via auto-layout e colocação manual.
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (302)
+## UI buttons (303)
 - Cabeçalho: 14 controlos
 - Navegação lateral: 9 controlos
-- Barra superior: 36 controlos
+- Barra superior: 37 controlos
 - Ferramentas 3D: 4 controlos
 - Painéis laterais: 44 controlos
 - Menu de contexto: 91 controlos
@@ -1135,6 +1135,14 @@ action: Importa projeto PIMO a partir de ficheiro JSON/ZIP (Shift+clique: pasta)
 effects: O ecrã e o projeto atualizam-se conforme a ação.
 shortcut: -
 features: conta-e-acesso
+
+## Button: Tentar novamente
+area: barra-superior
+location: Junto ao indicador de estado da gravação
+action: Repete a gravação online quando o estado mostra falha.
+effects: Tenta gravar de novo na conta. O rascunho local mantém-se.
+shortcut: -
+features: conta-e-acesso, configurador-3d
 
 ## Button: Abrir / consultar cutlist
 area: menu-contexto
@@ -2740,14 +2748,14 @@ statusNotes: Ordens de fabrico, etiquetas UEE e ecrãs de operador/estações es
 ## System: PIMO PROJETOS
 id: pimo-projetos
 status: disponivel
-definition: Área de gestão e visualização de projetos PIMO da conta (páginas/projeto com snapshot industrial).
-purpose: Listar, abrir e apresentar projetos industriais guardados, incluindo showroom e análise online quando aplicável, separados do workspace de edição do configurador.
-howItWorks: A rota /PROJETOS lista os projetos industriais da conta. É preciso ter sessão iniciada. Cartões abrem o projeto; há painel de showroom e análise industrial online ligada ao snapshot.
-features: Índice de projetos industriais guardados | Acesso com sessão iniciada | Cartões de projeto com navegação | Showroom de projetos | Análise industrial online (quando disponível)
-inputs: Projetos da conta | Snapshots (projectState + viewer + room) | Sessão iniciada
+definition: Área para listar e abrir projetos da conta no PIMO PRO, com showroom e análise quando aplicável.
+purpose: Listar, abrir e apresentar projetos guardados, separados do workspace de edição do configurador.
+howItWorks: A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. A gravação no editor mostra estado local, online ou falha (com Tentar novamente). Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.
+features: Índice de projetos da conta | Acesso com sessão iniciada | Cartões de projeto com navegação | Showroom de projetos | Análise industrial online (quando disponível) | Gravação online também para visitantes e contas pendentes | Indicador de gravação local / online / falha
+inputs: Projetos da conta | Sessão iniciada ou modo visitante / conta pendente
 outputs: Lista e abertura de projetos | Vista showroom | Entrada para análise industrial
 relatedSystems: pimo-trak, pimo-industrial, pimo-nesting
-statusNotes: Listagem e abertura de projetos disponíveis na app. Estado «disponível».
+statusNotes: Listagem, abertura e gravação online disponíveis. Estado «disponível».
 
 ## System: PIMO NESTING
 id: pimo-nesting
@@ -4703,11 +4711,11 @@ A rota `/projects/viewer` abre o showroom de projetos quando a sua conta tem ace
 
 ## Conta e acesso
 URL: https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/
-Entrar na conta, registo, recuperação de palavra-passe, perfil e Meus Projetos no PIMO PRO.
+Entrar na conta, registo, visitantes, contas pendentes e Meus Projetos no PIMO PRO, com gravação online.
 
 # Conta e acesso
 
-No PIMO PRO pode criar conta, entrar, recuperar a palavra-passe e gerir o perfil. O painel, os projetos e outras áreas pessoais pedem que tenha sessão iniciada.
+No PIMO PRO pode criar conta, entrar, recuperar a palavra-passe e gerir o perfil. O painel, os projetos e outras áreas pessoais pedem que tenha sessão iniciada. Pode começar como visitante e registar-se depois.
 
 ## Fluxos
 
@@ -4718,9 +4726,17 @@ No PIMO PRO pode criar conta, entrar, recuperar a palavra-passe e gerir o perfil
 5. **Terminar sessão** → a app envia-o para o ecrã de login
 6. **Se a sessão expirar** → encaminhamento natural para o login, como numa navegação normal
 
+## Visitantes e contas pendentes
+
+Quem trabalha como **visitante** ou com conta ainda **pendente** passa a gravar os projetos **online**, não só no navegador. Assim o trabalho fica disponível quando voltar a entrar, em vez de depender só da cópia local do aparelho.
+
+O indicador de gravação (local / online / falha) e o botão **Tentar novamente** estão descritos em [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+
 ## Entrar na conta
 
 Use o ecrã de login com o email e a palavra-passe da conta. Depois de entrar, ou quando a sessão é renovada, o PIMO PRO tenta levá-lo de volta ao ecrã onde estava. A partir daí pode abrir o painel, **Meus Projetos** e o perfil.
+
+Se a conta atual **não tiver acesso** a um projeto que exista só como rascunho local noutro contexto, esse rascunho **não abre automaticamente**. A cópia local mantém-se; use **Meus Projetos** para abrir o que a conta pode ver.
 
 ## Se a sessão expirar
 
@@ -5777,17 +5793,27 @@ Nomes exactos no menu: [Referência de botões (exportação)](/pt-pt/referencia
 
 ## Gerir Projetos
 URL: https://pimo.info/pt-pt/guias-utilizador/gerir-projetos/
-Guardar, abrir e gerir projetos no PIMO PRO: Meus Projetos e abertura no editor 3D.
+Guardar e abrir projetos no PIMO PRO: estado da gravação, Meus Projetos, visitantes e rascunhos locais.
 
 # Guardar, carregar e gerir projetos
 
-No PIMO PRO pode guardar projetos na conta e também ter cópias locais no navegador. A lista **Meus Projetos** mostra os projetos da sua conta.
+No PIMO PRO pode guardar projetos online na conta e também ter cópias locais no navegador. A lista **Meus Projetos** mostra os projetos da sua conta. Visitantes e contas ainda pendentes também passam a gravar os seus projetos online, não só no aparelho.
+
+## Estado da gravação
+
+Enquanto trabalha, o PIMO PRO mostra um indicador claro do estado da gravação:
+
+- **Local**: a cópia no navegador está atualizada.
+- **Online**: a gravação na conta foi concluída.
+- **Falha**: a gravação online não concluiu; use **Tentar novamente** para repetir sem perder o trabalho local.
+
+O indicador ajuda a perceber se pode fechar o browser com segurança ou se ainda precisa de repetir a gravação.
 
 ## Meus Projetos (`/meus-projetos`)
 
 **Meus Projetos** lista os projetos da sua conta, com metadados e miniaturas. A partir daí pode abrir um projeto no workspace.
 
-Para entrar na conta, veja [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/).
+Para entrar na conta, veja [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/). A área [PIMO PROJETOS](/pt-pt/sistemas-pimo/pimo-projetos/) (`/PROJETOS`) também lista projetos da conta para consulta e abertura.
 
 ## Nome de um projeto novo
 
@@ -5797,33 +5823,44 @@ Cada projeto novo recebe automaticamente um nome diferente dos projetos já exis
 
 Em alguns ecrãs de detalhe do projeto há o botão **Abrir no editor 3D**. Leva-o para o editor na página inicial da aplicação, onde continua a trabalhar o projeto no configurador.
 
+## Rascunhos locais e acesso
+
+O navegador pode guardar um rascunho local do projeto em que está a trabalhar. Se a conta atual **não tiver acesso** a esse projeto, o rascunho local **deixa de abrir automaticamente**. A cópia local mantém-se no aparelho; não é apagada só por mudar de conta.
+
+Assim evita abrir por engano um projeto a que a conta atual não deve aceder. Pode continuar a usar **Meus Projetos** ou a importação JSON para abrir o que tem permissão.
+
 ## Projetos locais no navegador
 
-O armazenamento local no navegador permite auto-save e exportação/importação JSON. Serve de apoio e backup. A lista **Meus Projetos** mostra o que está na sua conta.
+O armazenamento local no navegador continua a servir de apoio (auto-save e exportação/importação JSON). A lista **Meus Projetos** mostra o que está na sua conta. Visitantes e contas pendentes passam a gravar também online, para o trabalho não ficar só no browser.
 
 ## Passo a passo
 
 1. **Guardar**  
-   Auto-save ativo e opção de guardar manualmente na barra superior.
+   Auto-save ativo e opção de guardar na barra superior. Confirme o indicador (local / online / falha).
 
-2. **Abrir Meus Projetos**  
+2. **Se a gravação falhar**  
+   Prima **Tentar novamente**. O rascunho local mantém-se enquanto a gravação online não concluir.
+
+3. **Abrir Meus Projetos**  
    Em `/meus-projetos`: projetos da sua conta, com metadados e miniaturas.
 
-3. **Carregar projeto**  
-   Selecione o projeto e abra no workspace.
+4. **Carregar projeto**  
+   Selecione o projeto e abra no workspace (só projetos a que a conta tem acesso).
 
-4. **Abrir no editor 3D**  
+5. **Abrir no editor 3D**  
    Use o botão **Abrir no editor 3D** se quiser editar no configurador da página inicial.
 
-5. **Duplicar ou renomear**  
+6. **Duplicar ou renomear**  
    Disponível por menu de contexto.
 
-6. **Exportar/Importar JSON**  
+7. **Exportar/Importar JSON**  
    Recomendado para backup externo e partilha.
 
 ## Atenção
 
-Se limpar os dados do browser, os projetos guardados localmente podem ser removidos. Os projetos da conta em **Meus Projetos** não dependem só do armazenamento local do navegador.
+- Se limpar os dados do browser, os projetos guardados localmente podem ser removidos. Os projetos da conta em **Meus Projetos** não dependem só do armazenamento local.
+- Um rascunho local de um projeto sem acesso na conta atual não abre sozinho ao iniciar a app.
+- Em falha de gravação online, use **Tentar novamente** antes de trocar de aparelho.
 
 Botões de conta e projetos: [cabeçalho](/pt-pt/referencia/botoes/#area-header).
 
@@ -6709,7 +6746,11 @@ Pode afetar a orientação dos furos nas máquinas CNC. Antes de maquinar, valid
 
 ## Onde ficam guardados os projetos?
 
-Pode ter projetos locais no navegador e projetos da conta. Em **Meus Projetos** (`/meus-projetos`) vê os projetos da sua conta. Se limpar os dados do browser, só os projetos locais podem desaparecer. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+Pode ter projetos locais no navegador e projetos online na conta. Visitantes e contas pendentes também gravam online. Em **Meus Projetos** (`/meus-projetos`) vê os projetos da sua conta. O indicador de gravação mostra local, online ou falha; em falha use **Tentar novamente**. Se limpar os dados do browser, só os projetos locais podem desaparecer. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+
+## Porque é que um rascunho local não abriu sozinho?
+
+Se a conta atual não tiver acesso a esse projeto, o rascunho local deixa de abrir automaticamente. A cópia local mantém-se no aparelho. Abra um projeto a que a conta tenha acesso em **Meus Projetos**. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
 
 ## Como abro um projeto no editor 3D?
 
@@ -6783,11 +6824,11 @@ Do registo ao projeto final no PIMO PRO: conta, caixas, materiais, nesting, expo
 ## 1) Conta e acesso
 
 1. Aceda a [https://pimo.pro](https://pimo.pro).
-2. Crie conta ou use **Entrar na conta** (pode começar em modo visitante e registar-se depois).
+2. Crie conta ou use **Entrar na conta** (pode começar em modo visitante e registar-se depois; visitantes e contas pendentes também gravam online).
 3. Depois de entrar, o painel fica em `/dashboard` com atalhos para projetos, perfil e definições.
-4. **Meus Projetos** está em `/meus-projetos`.
+4. **Meus Projetos** está em `/meus-projetos`. Confirme o indicador de gravação (local / online / falha).
 
-Detalhe: [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/).
+Detalhe: [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/). Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
 
 ## 2) Abrir o espaço de design 3D
 
@@ -7008,6 +7049,16 @@ URL: https://pimo.info/pt-pt/sistemas-pimo/pimo-projetos/
 Gestão e visualização de projetos PIMO guardados.
 
 # PIMO PROJETOS
+
+ 
+
+## Gravação e acesso no editor
+
+No espaço de trabalho 3D, o indicador de gravação mostra se o projeto está **local**, **online** ou em **falha**. Em falha, use **Tentar novamente**.
+
+Visitantes e contas pendentes também gravam online. Se a conta atual não tiver acesso a um projeto, o rascunho local desse projeto não abre automaticamente (a cópia local mantém-se).
+
+Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/). Conta: [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/).
 
 ---
 

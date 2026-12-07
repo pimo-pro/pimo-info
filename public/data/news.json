@@ -1,7 +1,239 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-11-11T18:34:54.800Z",
+  "fetchedAt": "2026-12-07T12:31:52.572Z",
   "entries": [
+    {
+      "version": "2026-12-07",
+      "title": "Gravação online e indicador de estado",
+      "description": "Visitantes e contas pendentes passam a gravar os projetos online. Há um indicador claro de gravação (local, online ou falha) com o botão Tentar novamente. Se a conta não tiver acesso a um projeto, o rascunho local deixa de abrir automaticamente (a cópia local mantém-se)",
+      "publishedAt": "2026-12-07T12:00:00.000Z",
+      "type": "update",
+      "author": "Equipa PIMO"
+    },
+    {
+      "version": "v6.1126.1809",
+      "title": "merge(feat): Caixas e Peças + REMATE distâncias/colisões",
+      "description": "merge(feat): Caixas e Peças + REMATE distâncias/colisões",
+      "publishedAt": "2026-11-26T18:26:56Z",
+      "type": "update",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1126.1707",
+      "title": "Correção: eliminar corridas HTTP 409 N vs N+1 na gravação de projectos",
+      "description": "Correção: eliminar corridas HTTP 409 N vs N+1 na gravação de projectos",
+      "publishedAt": "2026-11-26T17:12:49Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1126.1628",
+      "title": "Correção: separar painel Início do cartão da caixa e sincronizar selecção",
+      "description": "Correção: separar painel Início do cartão da caixa e sincronizar selecção",
+      "publishedAt": "2026-11-26T16:32:47Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1126.1527",
+      "title": "Correção: tipagem stripOwnerPrices detalhe array",
+      "description": "Correção: tipagem stripOwnerPrices detalhe array",
+      "publishedAt": "2026-11-26T15:16:12Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1126.1421",
+      "title": "Correção: tipagem WorkspaceBox.nome na arvore Master",
+      "description": "Correção: tipagem WorkspaceBox.nome na arvore Master",
+      "publishedAt": "2026-11-26T14:04:48Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1125.1647",
+      "title": "Correção: evitar setState sincrono no efeito de miniaturas",
+      "description": "Correção: evitar setState sincrono no efeito de miniaturas",
+      "publishedAt": "2026-11-25T16:36:58Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1125.1537",
+      "title": "Novidade: ícone no cabeçalho, cartões estilo Meus Projetos e associação no Início",
+      "description": "Novidade: ícone no cabeçalho, cartões estilo Meus Projetos e associação no Início Preserva /meus-projetos e rotas antigas. Sincroniza associação obra/design entre Início e Salvar e Gerar Design. Admin pode listar masters com scope=all",
+      "publishedAt": "2026-11-25T15:10:57Z",
+      "type": "feature",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1125.1148",
+      "title": "Correção: alinhar expectativas ao texto sem U+2014",
+      "description": "Correção: alinhar expectativas ao texto sem U+2014 Actualiza fallback de tipologia e snapshot IndustrialModels após limpeza tipográfica",
+      "publishedAt": "2026-11-25T11:37:17Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1125.0049",
+      "title": "merge: PROMPT 04 consolidação financeira e comercial Master",
+      "description": "merge: PROMPT 04 consolidação financeira e comercial Master Integra camada canónica Unificado, orçamento global e propostas multi-design sob /projecto",
+      "publishedAt": "2026-11-25T00:06:52Z",
+      "type": "update",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1124.2321",
+      "title": "Correção: corrigir react-refresh nos módulos MasterProject",
+      "description": "Correção: corrigir react-refresh nos módulos MasterProject Extrai applyMasterSaveAssociation e marca o context industrial para passar o Verify",
+      "publishedAt": "2026-11-24T23:14:07Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1120.0056",
+      "title": "Correção: remover reexport que bloqueava react-refresh no PainelMoveisUnificado",
+      "description": "Correção: remover reexport que bloqueava react-refresh no PainelMoveisUnificado",
+      "publishedAt": "2026-11-20T00:42:14Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1119.2054",
+      "title": "Correção: AuthContext opcional na página pública /moveis",
+      "description": "Correção: AuthContext opcional na página pública /moveis Evita falha de Verify quando PiproModelsPage é renderizada sem AuthProvider (SSR/testes)",
+      "publishedAt": "2026-11-19T20:30:50Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1119.1809",
+      "title": "Novidade: catálogo, taxonomia, tooltips e selecção única no editor",
+      "description": "Novidade: catálogo, taxonomia, tooltips e selecção única no editor Liberta a página /moveis com 143 entradas, filtros por categoria (Roupeiro separado de Cozinha), cartões alinhados e tooltips na LeftToolbar. A selecção usa PendingCatalogItemEffect com consumo único (F5/Back/Forward). Camada de apresentação sem alterar IDs nem motores industriais",
+      "publishedAt": "2026-11-19T18:02:15Z",
+      "type": "feature",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1119.0022",
+      "title": "Documentação: registar correção ciclo de vida ACL/slug/persistência",
+      "description": "Documentação: registar correção ciclo de vida ACL/slug/persistência",
+      "publishedAt": "2026-11-19T00:09:26Z",
+      "type": "docs",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1118.2324",
+      "title": "Correção: obrigar entrada Novidades no Publish and Deploy",
+      "description": "Correção: obrigar entrada Novidades no Publish and Deploy Com DEPLOY_VERSION definido, o append de news.json deixa de ignorar scopes técnicos para o gate MODE=release coincidir com a tag",
+      "publishedAt": "2026-11-18T23:15:54Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1118.0017",
+      "title": "Correção: retries no gate de assets e alinhar persist Snapshot",
+      "description": "Correção: retries no gate de assets e alinhar persist Snapshot Endurecer verifyProductionAssets contra fetch transitório e manter o gate de sessão só no caminho remoto real",
+      "publishedAt": "2026-11-18T22:24:45Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1118.0015",
+      "title": "Correção: regras 4x40/4x50 e agregação SSOT no Relatório Final",
+      "description": "Correção: regras 4x40/4x50 e agregação SSOT no Relatório Final Separa montagem estrutural 4x40 da fixação 4x50 por caixa sem pés; alinha quantidades do relatório ao SSOT PDF/industrial e confirma costas a 180 mm",
+      "publishedAt": "2026-11-18T20:50:04Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1118.0012",
+      "title": "Correção: normalizar email no registo e recuperação",
+      "description": "Correção: normalizar email no registo e recuperação Limpa ZWSP/NBSP/espaços antes da validação HTML5/JS; mensagens mais claras; preserva roles e fluxos de aprovação",
+      "publishedAt": "2026-11-18T01:32:17Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1118.0011",
+      "title": "Correção: SEP/DIV e interação 3D das gavetas",
+      "description": "Correção: SEP/DIV e interação 3D das gavetas Selecção SEP/DIV na caixa com clone independente. Gavetas: clique selecciona, duplo clique individual ou colectivo, menu Abrir/Fechar todas, raycast com oclusão. Validado localmente pelo proprietário",
+      "publishedAt": "2026-11-18T00:11:37Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1117.2037",
+      "title": "Novidade: correções UX pós-release - cartões, partilhas, orçamentos e navegação",
+      "description": "Novidade: correções UX pós-release - cartões, partilhas, orçamentos e navegação",
+      "publishedAt": "2026-11-17T20:37:53Z",
+      "type": "feature",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1116.2259",
+      "title": "Nova Gestão e Partilha de Projetos, Relatório Interativo e Orçamentos de Carpintaria",
+      "description": "Nova Gestão e Partilha de Projetos, Relatório Interativo e Orçamentos de Carpintaria. Guardar e duplicar projetos no servidor (a cópia recebe novos IDs industriais). Renomear e abrir por /P/NOME (editor) e /V/NOME (só consulta). Partilhar com contas PIMO (view/edit) e convites por código em /convite, com revogação e expiração. Relatório Final com Viewer 3D de consulta e aviso de divergência de versão. Pedidos de orçamento a várias carpintarias, snapshot imutável, propostas separadas, comparação e aprovação comercial (sem iniciar fabrico CNC automaticamente). Preços internos protegidos conforme a audiência. Guia completo: INFO / Ajuda → Partilha e Orçamentos",
+      "publishedAt": "2026-11-16T23:00:06Z",
+      "type": "feature",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1115.1446",
+      "title": "Documentação: INFO e Novidades do fix de abertura de Design Templates",
+      "description": "Documentação: INFO e Novidades do fix de abertura de Design Templates",
+      "publishedAt": "2026-11-15T14:48:43Z",
+      "type": "docs",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1115.1209",
+      "title": "Release v6.1115.1209",
+      "description": "Release v6.1115.1209",
+      "publishedAt": "2026-11-15T12:11:03Z",
+      "type": "update",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1114.2012",
+      "title": "Correção: narrowing TypeScript em SafeCutlistResult",
+      "description": "Correção: narrowing TypeScript em SafeCutlistResult",
+      "publishedAt": "2026-11-14T20:14:02Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1114.1907",
+      "title": "merge: release integrado C2 sync/UI/Relatório Final",
+      "description": "merge: release integrado C2 sync/UI/Relatório Final",
+      "publishedAt": "2026-11-14T19:10:21Z",
+      "type": "update",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1114.1804",
+      "title": "merge: correcção C2 revision/ZIP/Relatório Final para release corretiva",
+      "description": "merge: correcção C2 revision/ZIP/Relatório Final para release corretiva",
+      "publishedAt": "2026-11-14T18:07:17Z",
+      "type": "update",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1114.1518",
+      "title": "merge: correcção ALFANDIGA (sync 409 seguro + Relatório Final)",
+      "description": "merge: correcção ALFANDIGA (sync 409 seguro + Relatório Final)",
+      "publishedAt": "2026-11-14T15:23:47Z",
+      "type": "update",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1114.1356",
+      "title": "merge: C1+C2 integração final (PDF PIMO CASA, identidade industrial, persistência)",
+      "description": "merge: C1+C2 integração final (PDF PIMO CASA, identidade industrial, persistência)",
+      "publishedAt": "2026-11-14T14:01:28Z",
+      "type": "update",
+      "author": "pimo-pro"
+    },
     {
       "version": "2026-11-11",
       "title": "Relatório final com vista 3D e PDF profissional",
@@ -2096,262 +2328,6 @@
       "description": "Release v6.0722.2215",
       "publishedAt": "2026-07-22T21:15:35.393Z",
       "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0722.2202",
-      "title": "Correção: corrigir mojibake UTF-8 nos textos PT",
-      "description": "Correção: corrigir mojibake UTF-8 nos textos PT",
-      "publishedAt": "2026-07-22T21:02:06.221Z",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0722.2124",
-      "title": "ativar flag industrialOnlineAnalysis",
-      "description": "ativar flag industrialOnlineAnalysis",
-      "publishedAt": "2026-07-22T20:24:46.589Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0722.2055",
-      "title": "Novidade: Análise arquivo completo (Fases 1 - 6)",
-      "description": "Novidade: Análise arquivo completo (Fases 1 - 6)",
-      "publishedAt": "2026-07-22T19:55:19.358Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.2325",
-      "title": "Auto deploy",
-      "description": "Auto deploy",
-      "publishedAt": "2026-07-19T22:25:29.709Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.2317",
-      "title": "Release v6.0719.2317",
-      "description": "Release v6.0719.2317",
-      "publishedAt": "2026-07-19T22:17:30.057Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.2311",
-      "title": "Auto deploy",
-      "description": "Auto deploy",
-      "publishedAt": "2026-07-19T22:11:37.114Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.2257",
-      "title": "Auto deploy",
-      "description": "Auto deploy",
-      "publishedAt": "2026-07-19T21:57:52.374Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.2248",
-      "title": "Auto deploy",
-      "description": "Auto deploy",
-      "publishedAt": "2026-07-19T21:48:07.907Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.2229",
-      "title": "Auto deploy",
-      "description": "Auto deploy",
-      "publishedAt": "2026-07-19T21:29:36.447Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.2138",
-      "title": "Auto deploy",
-      "description": "Auto deploy",
-      "publishedAt": "2026-07-19T20:38:04.348Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.2109",
-      "title": "Auto deploy",
-      "description": "Auto deploy",
-      "publishedAt": "2026-07-19T20:09:01.583Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.2010",
-      "title": "Novidade: add Pi CTA accent tokens using Sienna 600",
-      "description": "Novidade: add Pi CTA accent tokens using Sienna 600",
-      "publishedAt": "2026-07-19T19:10:31.040Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.1852",
-      "title": "Novidade: remove hex remap; Pi palette is CI-native",
-      "description": "Novidade: remove hex remap; Pi palette is CI-native",
-      "publishedAt": "2026-07-19T17:52:31.321Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.0150",
-      "title": "Novidade: orla automatica, calcos, folgas, Coloprador e ajuste vertical - Orla tipada (costa=0, gav_frent_int so topo",
-      "description": "Novidade: orla automatica, calcos, folgas, Coloprador e ajuste vertical - Orla tipada (costa=0, gav_frent_int so topo, metros no PDF); calcos Ref 00/03 + I-Sensys 8645i; Coloprador; folgas porta 2mm; limiar stack vertical 40mm. Modulos",
-      "publishedAt": "2026-07-19T00:50:16.975Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0719.0146",
-      "title": "Novidade: orla automatica, calcos, folgas, Coloprador e ajuste vertical",
-      "description": "Novidade: orla automatica, calcos, folgas, Coloprador e ajuste vertical",
-      "publishedAt": "2026-07-19T00:46:46.365Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0718.2309",
-      "title": "Correção: dobradicas por canecos reais e design original do PDF - Contagem exclusiva holeType===dobradica (Dobradica/",
-      "description": "Correção: dobradicas por canecos reais e design original do PDF - Contagem exclusiva holeType===dobradica (Dobradica/8654i/35mm, total real ex. 13 ANTUNIS); remocao regras fixas/duplicacao industrial; design restaurado fontSize 9; Chapas: Material|Ref|Medida|Qtd|Preco|Data|Responsavel; Ferragens: Material|Ref|Medida|Qtd|Preco total|Responsavel; UTF-8; export dual ferragens_totais+industrial_armazem. Modulos",
-      "publishedAt": "2026-07-18T22:09:52.229Z",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0718.2226",
-      "title": "Novidade: restaurar ferragens_totais.pdf, pe_plastico e exportacao dual| pdfFerragensTotaisN",
-      "description": "Novidade: restaurar ferragens_totais.pdf, pe_plastico e exportacao dual",
-      "publishedAt": "2026-07-18T21:26:16.931Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.2328",
-      "title": "Novidade: normalizar ferragens_totais com tabela uúnica landscape",
-      "description": "Novidade: normalizar ferragens_totais com tabela uúnica landscape",
-      "publishedAt": "2026-07-17T22:28:46.618Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.2259",
-      "title": "Correção: discriminar itens do Projects Switcher via path",
-      "description": "Correção: discriminar itens do Projects Switcher via path",
-      "publishedAt": "2026-07-17T21:59:28.645Z",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.2256",
-      "title": "Correção: corrigir narrowing TypeScript no Projects Switcher",
-      "description": "Correção: corrigir narrowing TypeScript no Projects Switcher",
-      "publishedAt": "2026-07-17T21:56:13.740Z",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.2254",
-      "title": "Novidade: adicionar Projects Switcher no header",
-      "description": "Novidade: adicionar Projects Switcher no header",
-      "publishedAt": "2026-07-17T21:54:48.745Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.2225",
-      "title": "Novidade: adicionar matéria-prima AGL_Carvalho (19/16/10 mm)",
-      "description": "Novidade: adicionar matéria-prima AGL_Carvalho (19/16/10 mm)",
-      "publishedAt": "2026-07-17T21:25:15.730Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.2152",
-      "title": "incluir build completo antes do commit e push",
-      "description": "incluir build completo antes do commit e push",
-      "publishedAt": "2026-07-17T20:52:19.053Z",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.1215-branding",
-      "title": "Novidade: logótipo industrial dedicado e atribuição designer/responsável nos PDFs",
-      "description": "Novidade: logótipo industrial dedicado e atribuição designer/responsável nos PDFs",
-      "publishedAt": "2026-07-17T11:15:00.000Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.1145-ferragens",
-      "title": "Novidade: reestruturar ferragens_totais.pdf em landscape com totais agregados",
-      "description": "Novidade: reestruturar ferragens_totais.pdf em landscape com totais agregados",
-      "publishedAt": "2026-07-17T10:45:00.000Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.1026-armazem",
-      "title": "Novidade: unificar chapas_real e consumo_materiais no PDF armazém",
-      "description": "Novidade: unificar chapas_real e consumo_materiais no PDF armazém",
-      "publishedAt": "2026-07-17T10:05:00.000Z",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.1026",
-      "title": "Correção: impedir prateleiras acima do SEP no pipeline completo",
-      "description": "Correção: impedir prateleiras acima do SEP no pipeline completo",
-      "publishedAt": "2026-07-17T09:26:44.213Z",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.0931",
-      "title": "Correção: alinhar Y dos furos de prateleira LAT e DIV",
-      "description": "Correção: alinhar Y dos furos de prateleira LAT e DIV",
-      "publishedAt": "2026-07-17T08:31:47.317Z",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0717.0827",
-      "title": "Correção: N prateleiras so no compartimento LAT+DIV+SEP",
-      "description": "Correção: N prateleiras so no compartimento LAT+DIV+SEP",
-      "publishedAt": "2026-07-17T07:27:28.690Z",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0716.1719",
-      "title": "Correção: mostrar furos de prateleira no DIV via marcadores",
-      "description": "Correção: mostrar furos de prateleira no DIV via marcadores",
-      "publishedAt": "2026-07-16T16:19:07.150Z",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0716.1232",
-      "title": "Correção: remover parametro nao usado em resolveDivisorShelfPanelId",
-      "description": "Correção: remover parametro nao usado em resolveDivisorShelfPanelId",
-      "publishedAt": "2026-07-16T11:32:26.912Z",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0716.1046",
-      "title": "Correção: prateleiras apenas em compartimentos LAT+DIV abaixo do SEP",
-      "description": "Correção: prateleiras apenas em compartimentos LAT+DIV abaixo do SEP",
-      "publishedAt": "2026-07-16T09:46:20.135Z",
-      "type": "fix",
       "author": "pimo-pro"
     }
   ]

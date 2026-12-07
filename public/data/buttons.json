@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-11T18:34:54.482Z",
+  "generatedAt": "2026-12-07T12:31:52.184Z",
   "areas": [
     {
       "id": "header",
@@ -62,7 +62,7 @@
       "name": "Atalhos de teclado"
     }
   ],
-  "count": 302,
+  "count": 303,
   "items": [
     {
       "id": "kbd-history-h",
@@ -1657,6 +1657,21 @@
       "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
       "featureIds": [
         "conta-e-acesso"
+      ]
+    },
+    {
+      "id": "save-retry",
+      "label": "Tentar novamente",
+      "iconName": "refresh",
+      "icon": null,
+      "shortcut": null,
+      "area": "barra-superior",
+      "location": "Junto ao indicador de estado da gravação",
+      "action": "Repete a gravação online quando o estado mostra falha.",
+      "effects": "Tenta gravar de novo na conta. O rascunho local mantém-se.",
+      "featureIds": [
+        "conta-e-acesso",
+        "configurador-3d"
       ]
     },
     {

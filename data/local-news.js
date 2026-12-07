@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07",
+    title: "Gravação online e indicador de estado",
+    description:
+      "Visitantes e contas pendentes passam a gravar os projetos online. Há um indicador claro de gravação (local, online ou falha) com o botão Tentar novamente. Se a conta não tiver acesso a um projeto, o rascunho local deixa de abrir automaticamente (a cópia local mantém-se).",
+    publishedAt: "2026-12-07T12:00:00.000Z",
+    type: "update",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-11-11",
     title: "Relatório final com vista 3D e PDF profissional",
     description:
