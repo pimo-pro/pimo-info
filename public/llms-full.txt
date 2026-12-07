@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T17:19:12.920Z
+Generated: 2026-12-07T17:23:49.647Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -91,7 +91,7 @@ Locale: pt-PT
 ## Features
 - Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: notas do projeto guardadas e visíveis com caixa selecionada, caixas novas 600×720×560 mm com estrutura 19 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, incluindo Melamina Branco Mate 19 mm. No seletor rápido de espessura a opção 18 mm saiu. Presets no painel direito só quando o 3D está pronto.
-- Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. No painel Portas, largura e altura só atualizam ao confirmar (Enter ou sair do campo). No detalhe de cada porta escolhe 2 a 7 dobradiças ou Automático; a distribuição evita separadores com folga de 50 mm.
+- Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Porta dupla com Esquerda/direita ou Cima e baixo (alturas por folha). Largura e altura só atualizam ao confirmar. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.
 - Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. SEPARADOR com vão interno exacto; furos que acompanham a profundidade. Com porta, as dobradiças ficam pelo menos a 50 mm do SEPARADOR.
 - Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D. O cabeçalho usa designer e cliente do projeto quando existirem. O SEPARADOR fixo entra com a largura exacta do vão interno; a profundidade de DIV/SEP mantém os furos alinhados na produção.
 - Nesting Fast/PRO [implemented] https://pimo.info/pt-pt/funcionalidades/nesting-fast-pro/, Layout de corte em chapa: Fast (estimativa) e PRO (otimização).
@@ -116,12 +116,12 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (312)
+## UI buttons (313)
 - Cabeçalho: 14 controlos
 - Navegação lateral: 9 controlos
 - Barra superior: 38 controlos
 - Ferramentas 3D: 4 controlos
-- Painéis laterais: 52 controlos
+- Painéis laterais: 53 controlos
 - Menu de contexto: 91 controlos
 - Exportação e gravação: 21 controlos
 - Barra inferior: 22 controlos
@@ -2234,6 +2234,14 @@ area: paineis-laterais
 location: Na página principal, no painel Portas (camadas)
 action: Edita a largura e a altura da porta.
 effects: A medida só atualiza quando confirma com Enter ou ao sair do campo. Enquanto escreve (por exemplo 278), a porta já não salta para 40 mm a cada tecla.
+shortcut: -
+features: portas-e-gavetas
+
+## Button: Distribuição da porta dupla
+area: paineis-laterais
+location: Na página principal, Tipo de porta, cartão Portas
+action: Na Porta dupla, escolhe Esquerda/direita ou Cima e baixo.
+effects: Com Cima e baixo, cada folha tem a sua altura editável e as folgas ficam correctas. Projetos antigos sem esta opção continuam com Esquerda/direita.
 shortcut: -
 features: portas-e-gavetas
 
@@ -5363,6 +5371,7 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
     Regras automáticas  Portas e gavetas são mutuamente exclusivas no mesmo módulo.  
     Animação de abertura  Permite validar interferências com módulos vizinhos antes de exportar.  
     Ferragens derivadas  Dobradiças/corrediças entram no cálculo conforme configuração ativa.  
+    Porta dupla  Escolha Esquerda/direita ou Cima e baixo; em cima/baixo cada folha tem a sua altura.  
     Medidas ao confirmar  No painel Portas, largura e altura só atualizam com Enter ou ao sair do campo.  
     Número de dobradiças  No detalhe de cada porta escolhe de 2 a 7 dobradiças, ou Automático (Regras da Porta).  
     Dobradiça e SEPARADOR  A distribuição evita os separadores, com folga de 50 mm. Se coincidir, a dobradiça sobe ou desce sozinha.  
@@ -5371,6 +5380,15 @@ Controla tipo de porta e quantidade de gavetas por módulo, aplicando regras int
  
 
  
+
+## Porta dupla: Esquerda/direita ou Cima e baixo
+
+No **Tipo de porta**, no **cartão Portas**, com **Porta dupla** pode escolher:
+
+- **Esquerda/direita**: como antes, duas folhas lado a lado;
+- **Cima e baixo**: duas folhas empilhadas; cada folha tem a **sua própria altura**, que pode editar, e as **folgas ficam sempre correctas**.
+
+Projetos antigos sem esta opção **continuam com Esquerda/direita**.
 
 ## Largura e altura no painel Portas
 
@@ -6499,6 +6517,7 @@ No PIMO PRO, portas e gavetas definem a frente do módulo e disparam regras auto
 ## O que pode configurar
 
 - Tipo de porta: sem porta, simples ou dupla.
+- Em **Porta dupla**: distribuição **Esquerda/direita** ou **Cima e baixo** (com altura editável por folha).
 - Número de gavetas (tipicamente 1 a 4): o sistema distribui alturas segundo as regras internas.
 - **Largura e altura** da porta no painel Portas: só atualizam ao confirmar (Enter ou sair do campo).
 - **Número de dobradiças** por porta: de **2 a 7**, ou **Automático** (Regras da Porta).
@@ -6506,6 +6525,15 @@ No PIMO PRO, portas e gavetas definem a frente do módulo e disparam regras auto
 - Abertura da porta no viewport para ver o movimento.
 
 Ferragens (dobradiças, corrediças) seguem a configuração do módulo. Detalhe em [Ferragens](/pt-pt/funcionalidades/ferragens/).
+
+## Porta dupla: Esquerda/direita ou Cima e baixo
+
+No **Tipo de porta**, no **cartão Portas**, escolha **Porta dupla** e depois a distribuição:
+
+1. **Esquerda/direita** (como antes): folhas lado a lado.
+2. **Cima e baixo**: folhas uma sobre a outra; edite a **altura de cada folha**; as **folgas** mantêm-se correctas.
+
+Projetos antigos sem esta opção ficam em **Esquerda/direita**.
 
 ## Largura e altura no painel Portas
 
@@ -6521,10 +6549,11 @@ A distribuição das dobradiças **evita os separadores**, com **folga de 50 mm*
 
 1. Abra o painel **Móveis** e adicione ou selecione o módulo ([Criar caixa](/pt-pt/guias-utilizador/criar-caixa/)).
 2. Na janela de configuração ou no painel da caixa selecionada, escolha o tipo de porta ou o número de gavetas.
-3. No **painel Portas**, ajuste largura e altura e confirme com Enter ou ao sair do campo.
-4. No card **Portas**, no detalhe de cada porta, escolha o número de dobradiças (2 a 7) ou Automático.
-5. Confirme **Adicionar ao projeto** ou aplique a alteração ao módulo já existente.
-6. Clique na porta no viewport para testar a abertura, quando aplicável.
+3. Se for **Porta dupla**, escolha **Esquerda/direita** ou **Cima e baixo**; em cima/baixo ajuste a altura de cada folha.
+4. No **painel Portas**, ajuste largura e altura e confirme com Enter ou ao sair do campo.
+5. No card **Portas**, no detalhe de cada porta, escolha o número de dobradiças (2 a 7) ou Automático.
+6. Confirme **Adicionar ao projeto** ou aplique a alteração ao módulo já existente.
+7. Clique na porta no viewport para testar a abertura, quando aplicável.
 
 No Desenho Técnico, portas duplas e gavetas aparecem nas vistas geradas a partir do projeto. Exemplos: [Guia do Desenho Técnico](/pt-pt/guias-utilizador/desenho-tecnico/).
 
@@ -6533,11 +6562,12 @@ No Desenho Técnico, portas duplas e gavetas aparecem nas vistas geradas a parti
 1. Decida se o módulo é de **porta** ou de **gavetas** antes de detalhar o resto.
 2. Defina largura, altura e profundidade.
 3. Escolha o tipo de porta ou a quantidade de gavetas.
-4. No painel Portas, escreva largura e altura e confirme com Enter ou ao sair do campo.
-5. No detalhe da porta, escolha o número de dobradiças ou Automático.
-6. Aplique material das frentes.
-7. Gere o design 3D e confira ferragens e lista de corte.
-8. Exporte o Desenho Técnico se a obra precisar de vistas cotadas da frente.
+4. Em Porta dupla, escolha Esquerda/direita ou Cima e baixo e, se for cima/baixo, as alturas de cada folha.
+5. No painel Portas, escreva largura e altura e confirme com Enter ou ao sair do campo.
+6. No detalhe da porta, escolha o número de dobradiças ou Automático.
+7. Aplique material das frentes.
+8. Gere o design 3D e confira ferragens e lista de corte.
+9. Exporte o Desenho Técnico se a obra precisar de vistas cotadas da frente.
 
 ## O que acontece a seguir
 
@@ -7126,6 +7156,10 @@ Sim. No card **Portas**, no detalhe de cada porta, escolha de **2 a 7** ou **Aut
 ## A porta muda de tamanho enquanto escrevo a medida?
 
 Não. No **painel Portas**, a largura e a altura só atualizam quando confirma com **Enter** ou ao **sair do campo**. Pode escrever 278 sem a porta saltar para 40 mm a cada tecla. Guia: [Portas e gavetas](/pt-pt/guias-utilizador/portas-e-gavetas/).
+
+## A porta dupla pode ser cima e baixo?
+
+Sim. No **Tipo de porta**, no cartão **Portas**, com **Porta dupla** escolha **Esquerda/direita** ou **Cima e baixo**. Em cima/baixo, cada folha tem a sua altura e as folgas ficam correctas. Projetos antigos sem esta opção continuam com esquerda/direita. Guia: [Portas e gavetas](/pt-pt/guias-utilizador/portas-e-gavetas/).
 
 ## A dobradiça pode coincidir com um SEPARADOR?
 

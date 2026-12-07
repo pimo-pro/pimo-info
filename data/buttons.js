@@ -3617,6 +3617,20 @@ export const buttons = [
     ]
   },
   {
+    "id": "portas-dupla-distribuicao",
+    "label": "Distribuição da porta dupla",
+    "iconName": "furniture",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "Na página principal, Tipo de porta, cartão Portas",
+    "action": "Na Porta dupla, escolhe Esquerda/direita ou Cima e baixo.",
+    "effects": "Com Cima e baixo, cada folha tem a sua altura editável e as folgas ficam correctas. Projetos antigos sem esta opção continuam com Esquerda/direita.",
+    "featureIds": [
+      "portas-e-gavetas"
+    ]
+  },
+  {
     "id": "projects-guardar-nome",
     "label": "Guardar",
     "iconName": "projects",

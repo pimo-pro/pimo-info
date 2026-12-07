@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07s",
+    title: "Porta dupla também em cima e baixo",
+    description:
+      "Na Porta dupla pode escolher Esquerda/direita (como antes) ou Cima e baixo. No modo cima/baixo, cada folha tem a sua altura editável e as folgas ficam correctas. Projetos antigos sem esta opção continuam com esquerda/direita.",
+    publishedAt: "2026-12-08T06:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07r",
     title: "Documentação usa o termo caixa",
     description:

@@ -1,7 +1,15 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-12-07T17:19:13.210Z",
+  "fetchedAt": "2026-12-07T17:23:49.938Z",
   "entries": [
+    {
+      "version": "2026-12-07s",
+      "title": "Porta dupla também em cima e baixo",
+      "description": "Na Porta dupla pode escolher Esquerda/direita (como antes) ou Cima e baixo. No modo cima/baixo, cada folha tem a sua altura editável e as folgas ficam correctas. Projetos antigos sem esta opção continuam com esquerda/direita",
+      "publishedAt": "2026-12-08T06:00:00.000Z",
+      "type": "feature",
+      "author": "Equipa PIMO"
+    },
     {
       "version": "2026-12-07r",
       "title": "Documentação usa o termo caixa",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:19:12.917Z",
+  "generatedAt": "2026-12-07T17:23:49.643Z",
   "areas": [
     {
       "id": "header",
@@ -62,7 +62,7 @@
       "name": "Atalhos de teclado"
     }
   ],
-  "count": 312,
+  "count": 313,
   "items": [
     {
       "id": "kbd-history-h",
@@ -3592,6 +3592,20 @@
       "location": "Na página principal, no painel Portas (camadas)",
       "action": "Edita a largura e a altura da porta.",
       "effects": "A medida só atualiza quando confirma com Enter ou ao sair do campo. Enquanto escreve (por exemplo 278), a porta já não salta para 40 mm a cada tecla.",
+      "featureIds": [
+        "portas-e-gavetas"
+      ]
+    },
+    {
+      "id": "portas-dupla-distribuicao",
+      "label": "Distribuição da porta dupla",
+      "iconName": "furniture",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "Na página principal, Tipo de porta, cartão Portas",
+      "action": "Na Porta dupla, escolhe Esquerda/direita ou Cima e baixo.",
+      "effects": "Com Cima e baixo, cada folha tem a sua altura editável e as folgas ficam correctas. Projetos antigos sem esta opção continuam com Esquerda/direita.",
       "featureIds": [
         "portas-e-gavetas"
       ]
