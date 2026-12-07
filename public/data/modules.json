@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:44:14.245Z",
+  "generatedAt": "2026-12-07T15:45:29.681Z",
   "flowOrder": [
     "projeto",
     "modulos-caixas",
@@ -69,7 +69,8 @@
       ],
       "featureIds": [
         "lista-de-corte",
-        "configurador-3d"
+        "configurador-3d",
+        "divisorias-e-separadores"
       ]
     },
     {

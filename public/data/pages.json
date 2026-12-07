@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:44:14.245Z",
+  "generatedAt": "2026-12-07T15:45:29.682Z",
   "items": [
     {
       "path": "/",
@@ -937,7 +937,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1060,6 +1060,31 @@
       "noindex": false
     },
     {
+      "path": "/pt-pt/funcionalidades/divisorias-e-separadores/",
+      "file": "pages/pt-pt/funcionalidades/divisorias-e-separadores.mdx",
+      "title": "Divisórias e separadores",
+      "description": "DIVISÓRIO e SEPARADOR no PIMO PRO: vão interno exacto no separador fixo, lista de corte e vista 3D.",
+      "author": "",
+      "category": "funcionalidade",
+      "tags": [
+        "funcionalidade",
+        "separador",
+        "divisoria"
+      ],
+      "related": [
+        "/pt-pt/funcionalidades/configurador-3d/",
+        "/pt-pt/funcionalidades/lista-de-corte/",
+        "/pt-pt/guias-utilizador/lista-de-corte/",
+        "/pt-pt/guias-utilizador/criar-caixa/",
+        "/pt-pt/guias-utilizador/desenho-tecnico/",
+        "/pt-pt/glossario/"
+      ],
+      "lastUpdated": "2026-12-07",
+      "status": "implemented",
+      "draft": false,
+      "noindex": false
+    },
+    {
       "path": "/pt-pt/funcionalidades/estacoes-industriais/",
       "file": "pages/pt-pt/funcionalidades/estacoes-industriais.mdx",
       "title": "Estações industriais",
@@ -1160,7 +1185,7 @@
         "/pt-pt/funcionalidades/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-10-01",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1480,6 +1505,7 @@
       ],
       "related": [
         "/pt-pt/funcionalidades/configurador-3d/",
+        "/pt-pt/funcionalidades/divisorias-e-separadores/",
         "/pt-pt/guias-utilizador/mover-e-posicionar/",
         "/pt-pt/guias-utilizador/materiais/",
         "/pt-pt/referencia/botoes/",
@@ -1509,10 +1535,11 @@
         "/pt-pt/funcionalidades/pdf-tecnico/",
         "/pt-pt/funcionalidades/modo-foto/",
         "/pt-pt/funcionalidades/remates/",
+        "/pt-pt/funcionalidades/divisorias-e-separadores/",
         "/pt-pt/guias-utilizador/medicoes-e-cotas/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-11-10",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1580,11 +1607,12 @@
       ],
       "related": [
         "/pt-pt/funcionalidades/lista-de-corte/",
+        "/pt-pt/funcionalidades/divisorias-e-separadores/",
         "/pt-pt/funcionalidades/ferragens/",
         "/pt-pt/guias-utilizador/nesting-layout-corte/",
         "/pt-pt/referencia/botoes/"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "status": "implemented",
       "draft": false,
       "noindex": false

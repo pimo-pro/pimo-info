@@ -1,0 +1,54 @@
+---
+title: "Divisórias e separadores"
+description: "DIVISÓRIO e SEPARADOR no PIMO PRO: vão interno exacto no separador fixo, lista de corte e vista 3D."
+category: funcionalidade
+tags:
+  - funcionalidade
+  - separador
+  - divisoria
+related:
+  - /pt-pt/funcionalidades/configurador-3d/
+  - /pt-pt/funcionalidades/lista-de-corte/
+  - /pt-pt/guias-utilizador/lista-de-corte/
+  - /pt-pt/guias-utilizador/criar-caixa/
+  - /pt-pt/guias-utilizador/desenho-tecnico/
+  - /pt-pt/glossario/
+lastUpdated: 2026-12-07
+status: implemented
+---
+
+import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
+import { FeatureButtons } from "../../../components/ButtonsCatalog"
+
+# Divisórias e separadores
+
+No PIMO PRO pode adicionar um **DIVISÓRIO** ou um **SEPARADOR** à caixa pelos painéis laterais. As medidas aparecem na vista 3D e na [lista de corte](/pt-pt/funcionalidades/lista-de-corte/).
+
+## Largura do SEPARADOR fixo
+
+O **SEPARADOR** fixo usa a **largura exacta do vão interno** da caixa (entre as faces internas das laterais).
+
+Exemplo: numa caixa de **650 mm** com chapa de **19 mm**, o separador fica com **612 mm**. Antes aparecia 610 mm.
+
+## Folga nas prateleiras móveis
+
+A **folga de 1 mm por lado** continua a aplicar-se **apenas às prateleiras móveis**. O separador fixo já não desconta essa folga.
+
+## Onde vê a mudança
+
+- No editor principal, na vista 3D da caixa.
+- Na lista de corte, na linha do SEPARADOR.
+
+## Relacionado
+
+<FeatureButtons featureId="divisorias-e-separadores" />
+
+<RelatedLinks
+  items={[
+    { href: "/pt-pt/funcionalidades/lista-de-corte/", label: "Lista de Corte" },
+    { href: "/pt-pt/guias-utilizador/lista-de-corte/", label: "Guia: lista de corte" },
+    { href: "/pt-pt/funcionalidades/configurador-3d/", label: "Configurador 3D" },
+    { href: "/pt-pt/guias-utilizador/criar-caixa/", label: "Criar caixa" },
+    { href: "/pt-pt/guias-utilizador/desenho-tecnico/", label: "Desenho Técnico" },
+  ]}
+/>

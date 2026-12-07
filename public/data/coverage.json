@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T15:44:14.597Z",
+  "generatedAt": "2026-12-07T15:45:30.029Z",
   "totals": {
-    "items": 66,
+    "items": 67,
     "byStatus": {
-      "coberto": 64,
+      "coberto": 65,
       "em-desenvolvimento": 2
     }
   },
@@ -394,12 +394,23 @@
       "pageExists": true
     },
     {
+      "id": "domain-div-sep",
+      "kind": "domain",
+      "name": "Divisórias e separadores",
+      "purpose": "DIVISÓRIO e SEPARADOR; vão interno exacto no SEPARADOR fixo",
+      "page": "/pt-pt/funcionalidades/divisorias-e-separadores/",
+      "status": "coberto",
+      "notes": "Folga 1 mm por lado só em prateleiras móveis; cutlist e vista 3D (dez 2026)",
+      "pageExists": true
+    },
+    {
       "id": "domain-cutlist",
       "kind": "domain",
       "name": "Lista de corte",
       "purpose": "Cutlist e fabrico",
       "page": "/pt-pt/funcionalidades/lista-de-corte/",
       "status": "coberto",
+      "notes": "SEPARADOR fixo com largura do vão interno (dez 2026)",
       "pageExists": true
     },
     {

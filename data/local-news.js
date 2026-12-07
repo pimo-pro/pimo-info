@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-07i",
+    title: "SEPARADOR com a largura exacta do vão interno",
+    description:
+      "O SEPARADOR fixo passa a ter a largura exacta do vão interno. Exemplo: numa caixa de 650 mm com chapa de 19 mm, o separador fica com 612 mm (antes 610 mm). A folga de 1 mm por lado continua só nas prateleiras móveis. Vê-se na vista 3D e na lista de corte.",
+    publishedAt: "2026-12-07T21:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07h",
     title: "Sessão estável e orçamento para visitantes",
     description:

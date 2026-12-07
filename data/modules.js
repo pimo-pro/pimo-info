@@ -47,7 +47,7 @@ export const appModules = [
     outputs: ["Lista de peças com medidas mm", "Observações por peça"],
     dependsOn: ["modulos-caixas"],
 
-    featureIds: ["lista-de-corte", "configurador-3d"],
+    featureIds: ["lista-de-corte", "configurador-3d", "divisorias-e-separadores"],
   },
   {
     id: "materiais-orlas",

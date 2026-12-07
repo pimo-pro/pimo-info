@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T15:44:14.246Z
+Generated: 2026-12-07T15:45:29.683Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -66,7 +66,9 @@ Locale: pt-PT
 - Espessura: Espessura do painel em milímetros. Valores comuns industriais no fluxo incluem 16 mm e 19 mm; a cutlist e o nesting agrupam por espessura.
 - Orla: Rebordo/fita de orla aplicada a arestas de painéis. O projeto guarda presets e peças com orla; entra no cálculo industrial e documental.
 - Dimensões (L×A×P): Dimensões do módulo: largura, altura e profundidade. No painel da caixa, a altura mostra o corpo e, com pés, também pés e total; as profundidades externa e útil interna têm texto de ajuda. Na UI de cotas (tecla D) aparecem em centímetros; a lista de corte e o fabrico usam milímetros.
-- Lista de corte (cutlist): Lista de peças fabricáveis gerada após «Gerar Design 3D», com dimensões em mm, material, espessura e quantidades.
+- Lista de corte (cutlist): Lista de peças fabricáveis gerada após «Gerar Design 3D», com dimensões em mm, material, espessura e quantidades. Inclui DIVISÓRIO e SEPARADOR quando existem na caixa.
+- SEPARADOR: Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis, não ao SEPARADOR fixo.
+- DIVISÓRIO: Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede.
 - Nesting / Layout de Corte: Distribuição das peças nas chapas. Modo Fast: estimativa rápida. Modo PRO: otimização com rotação quando aplicável (pode afetar orientação de furação, validar TCN/Drill XML).
 - TCN: Formato de ficheiro industrial `.tcn` para centros CNC. No menu de exportação aparece como «Arquivos CNC»; o ficheiro gerado é TCN.
 - Drill XML: Representação XML do plano de furação por painel (posição, diâmetro, profundidade), gerada no fluxo de Arquivos CNC.
@@ -90,7 +92,8 @@ Locale: pt-PT
 - Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: alinhamento com distância em mm, menu de contexto com seleção múltipla, arranque mais leve, sombras leves e página «não encontrada» se o endereço faltar.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, com espessura e custo. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Portas e gavetas são mutuamente exclusivas na mesma caixa.
-- Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D.
+- Divisórias e separadores [implemented] https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/, DIVISÓRIO e SEPARADOR na caixa. O SEPARADOR fixo usa a largura exacta do vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis.
+- Lista de Corte [implemented] https://pimo.info/pt-pt/funcionalidades/lista-de-corte/, Cutlist em mm gerada a partir do design 3D. O SEPARADOR fixo entra com a largura exacta do vão interno.
 - Nesting Fast/PRO [implemented] https://pimo.info/pt-pt/funcionalidades/nesting-fast-pro/, Layout de corte em chapa: Fast (estimativa) e PRO (otimização).
 - Exportação TCN / Drill XML [implemented] https://pimo.info/pt-pt/funcionalidades/exportacao-tcn-drill-xml/, Ficheiros industriais `.tcn` e Drill XML via menu Arquivos CNC.
 - PDF Técnico [implemented] https://pimo.info/pt-pt/funcionalidades/pdf-tecnico/, Relatório industrial do projeto (lista, materiais, ferragens). Continua disponível à parte do Desenho Técnico (PDF).
@@ -186,6 +189,7 @@ Locale: pt-PT
 - Conta e acesso: https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/
 - Definições: https://pimo.info/pt-pt/funcionalidades/definicoes/
 - Desenho Técnico (PDF) com vistas e cotas: https://pimo.info/pt-pt/funcionalidades/desenho-tecnico-pdf/
+- Divisórias e separadores: https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/
 - Estações industriais: https://pimo.info/pt-pt/funcionalidades/estacoes-industriais/
 - Exportação TCN/Drill XML: https://pimo.info/pt-pt/funcionalidades/exportacao-tcn-drill-xml/
 - Ferragens: https://pimo.info/pt-pt/funcionalidades/ferragens/
@@ -2031,15 +2035,15 @@ location: Nos painéis laterais (caixa e camadas)
 action: Adiciona um divisório à caixa.
 effects: O ecrã e o projeto atualizam-se conforme a ação.
 shortcut: -
-features: configurador-3d
+features: configurador-3d, divisorias-e-separadores
 
 ## Button: Adicionar SEPARADOR
 area: paineis-laterais
 location: Nos painéis laterais (caixa e camadas)
-action: Adiciona um separador à caixa.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+action: Adiciona um separador à caixa com a largura exacta do vão interno.
+effects: Na vista 3D e na lista de corte o SEPARADOR fixo usa o vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis.
 shortcut: -
-features: configurador-3d
+features: configurador-3d, divisorias-e-separadores, lista-de-corte
 
 ## Button: Apagar caixa
 area: paineis-laterais
@@ -4588,6 +4592,7 @@ Serviços do PIMO PRO por área: design 3D, produção, conta, industrial e apre
      3D  Configurador 3D  Workspace e modelação   
      MAT  Materiais  Carcaça e frentes   
      PG  Portas e Gavetas  Regras automáticas   
+     DIV  Divisórias e separadores  Vão interno exacto   
      SALA  Sala e ambiente  Room 3D   
      REM  Remates  Acabamentos   
      FOTO  Modo foto  Capturas 3D   
@@ -4887,6 +4892,33 @@ Guia completo: [Guia do Desenho Técnico](/pt-pt/guias-utilizador/desenho-tecnic
 
 ---
 
+## Divisórias e separadores
+URL: https://pimo.info/pt-pt/funcionalidades/divisorias-e-separadores/
+DIVISÓRIO e SEPARADOR no PIMO PRO: vão interno exacto no separador fixo, lista de corte e vista 3D.
+
+# Divisórias e separadores
+
+No PIMO PRO pode adicionar um **DIVISÓRIO** ou um **SEPARADOR** à caixa pelos painéis laterais. As medidas aparecem na vista 3D e na [lista de corte](/pt-pt/funcionalidades/lista-de-corte/).
+
+## Largura do SEPARADOR fixo
+
+O **SEPARADOR** fixo usa a **largura exacta do vão interno** da caixa (entre as faces internas das laterais).
+
+Exemplo: numa caixa de **650 mm** com chapa de **19 mm**, o separador fica com **612 mm**. Antes aparecia 610 mm.
+
+## Folga nas prateleiras móveis
+
+A **folga de 1 mm por lado** continua a aplicar-se **apenas às prateleiras móveis**. O separador fixo já não desconta essa folga.
+
+## Onde vê a mudança
+
+- No editor principal, na vista 3D da caixa.
+- Na lista de corte, na linha do SEPARADOR.
+
+## Relacionado
+
+---
+
 ## Estações industriais
 URL: https://pimo.info/pt-pt/funcionalidades/estacoes-industriais/
 Estações PIMO TRAK, armazém, nesting, furação, orlar, montagem, embalagem, supervisor, operador e vistas auxiliares.
@@ -4993,7 +5025,12 @@ Após o cálculo 3D, o sistema apresenta todas as peças técnicas por módulo, 
  
     Dimensões em mm  Formato técnico direto para operação e fabrico.  
     Separação estrutural/frentes  Carcaça e frentes são discriminadas de forma clara.  
-    Integração com ferragens  Os itens associados ficam acessíveis no separador dedicado.
+    Integração com ferragens  Os itens associados ficam acessíveis no separador dedicado.  
+ 
+
+## SEPARADOR e vão interno
+
+O **SEPARADOR** fixo entra na lista com a **largura exacta do vão interno**. Exemplo: caixa de 650 mm com chapa de 19 mm, o separador fica com **612 mm** (antes 610 mm). A folga de 1 mm por lado continua só nas **prateleiras móveis**. Detalhe: [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
 
 ---
 
@@ -5612,6 +5649,10 @@ Com uma caixa selecionada, o painel mostra:
 - Com pés ativos: texto com a altura dos **pés** e o **total** (corpo + pés).
 - **Profundidade**: valores de profundidade externa e útil interna, cada um com uma frase de ajuda (exterior total da caixa; cavidade interna após costa e folgas).
 
+## Divisórias e separadores
+
+Nos painéis laterais da caixa pode **Adicionar DIVISÓRIO** ou **Adicionar SEPARADOR**. O SEPARADOR fixo usa a largura exacta do vão interno; a folga de 1 mm por lado fica só nas prateleiras móveis. Ver [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
+
 ## Notas importantes
 
 - Pode adicionar vários módulos seguidos sem sair do painel Móveis.
@@ -5711,6 +5752,8 @@ Exemplos reais gerados na aplicação, para reconhecer o que aparece no PDF:
    
    Divisória e separador com posição e orientação no desenho. 
  
+
+No editor e na lista de corte, o **SEPARADOR** fixo usa a largura exacta do vão interno (a folga de 1 mm por lado aplica-se só às prateleiras móveis). Ver [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
 
 ### Canto, caixa de forno e roupeiro
 
@@ -5997,17 +6040,20 @@ A cutlist é gerada após **Gerar Design 3D** e apresenta peças prontas para pr
 3. **Rever painéis estruturais**  
    Laterais, tampo, fundo, costa e prateleiras entram automaticamente no cálculo.
 
-4. **Rever frentes**  
+4. **Rever DIVISÓRIO e SEPARADOR**  
+   Se a caixa tiver divisória ou separador, confirme as medidas na lista e na vista 3D. O **SEPARADOR** fixo usa a largura exacta do vão interno (exemplo: caixa 650 mm, chapa 19 mm, separador **612 mm**). A folga de 1 mm por lado aplica-se só às prateleiras móveis.
+
+5. **Rever frentes**  
    Portas e frentes de gavetas surgem em linhas próprias.
 
-5. **Consultar Ferragens**  
+6. **Consultar Ferragens**  
    Use o separador dedicado para dobradiças, corrediças e restantes ferragens.
 
 ## Boa prática
 
 Faça o cálculo 3D só depois de fechar a configuração do projeto, para evitar inconsistências na lista.
 
-Funcionalidade: [Lista de Corte](/pt-pt/funcionalidades/lista-de-corte/). Botões: [barra inferior](/pt-pt/referencia/botoes/#area-barra-inferior).
+Funcionalidade: [Lista de Corte](/pt-pt/funcionalidades/lista-de-corte/). Botões: [barra inferior](/pt-pt/referencia/botoes/#area-barra-inferior). Mais sobre medidas do SEPARADOR: [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
 
 ---
 

@@ -3252,7 +3252,8 @@ export const buttons = [
     "action": "Adiciona um divisório à caixa.",
     "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
     "featureIds": [
-      "configurador-3d"
+      "configurador-3d",
+      "divisorias-e-separadores"
     ]
   },
   {
@@ -3263,10 +3264,12 @@ export const buttons = [
     "shortcut": null,
     "area": "paineis-laterais",
     "location": "Nos painéis laterais (caixa e camadas)",
-    "action": "Adiciona um separador à caixa.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "action": "Adiciona um separador à caixa com a largura exacta do vão interno.",
+    "effects": "Na vista 3D e na lista de corte o SEPARADOR fixo usa o vão interno; a folga de 1 mm por lado aplica-se só às prateleiras móveis.",
     "featureIds": [
-      "configurador-3d"
+      "configurador-3d",
+      "divisorias-e-separadores",
+      "lista-de-corte"
     ]
   },
   {

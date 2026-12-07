@@ -1,12 +1,12 @@
 # Matriz de cobertura PIMO PRO → pimo.info
 
-Gerado: 2026-12-07T15:44:14.597Z
+Gerado: 2026-12-07T15:45:30.029Z
 
-Total de itens: **66**
+Total de itens: **67**
 
 | Estado | Quantidade |
 |---|---|
-| coberto | 64 |
+| coberto | 65 |
 | em-desenvolvimento | 2 |
 
 | ID | Tipo | Nome | Página | Estado |
@@ -52,6 +52,7 @@ Total de itens: **66**
 | domain-materials | domain | Materiais | [/pt-pt/funcionalidades/materiais/](/pt-pt/funcionalidades/materiais/) | coberto |
 | domain-hardware | domain | Ferragens | [/pt-pt/funcionalidades/ferragens/](/pt-pt/funcionalidades/ferragens/) | coberto |
 | domain-doors-drawers | domain | Portas e gavetas | [/pt-pt/funcionalidades/portas-e-gavetas/](/pt-pt/funcionalidades/portas-e-gavetas/) | coberto |
+| domain-div-sep | domain | Divisórias e separadores | [/pt-pt/funcionalidades/divisorias-e-separadores/](/pt-pt/funcionalidades/divisorias-e-separadores/) | coberto |
 | domain-cutlist | domain | Lista de corte | [/pt-pt/funcionalidades/lista-de-corte/](/pt-pt/funcionalidades/lista-de-corte/) | coberto |
 | domain-nesting | domain | Nesting Fast/PRO | [/pt-pt/funcionalidades/nesting-fast-pro/](/pt-pt/funcionalidades/nesting-fast-pro/) | coberto |
 | domain-exports | domain | Exportações | [/pt-pt/guias-utilizador/exportacao/](/pt-pt/guias-utilizador/exportacao/) | coberto |

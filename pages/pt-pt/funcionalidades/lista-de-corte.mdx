@@ -8,13 +8,14 @@ related:
   - /pt-pt/guias-utilizador/lista-de-corte/
   - /pt-pt/funcionalidades/
   - /pt-pt/glossario/
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-07
 status: implemented
 ---
 
 import { ServiceHero, InfoAccordion } from "../../../components/PimoVisualSections"
 import { AnimatedHotspotImage } from "../../../components/PimoMediaComponents"
 import { FeatureButtons } from "../../../components/ButtonsCatalog"
+import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
 
 <ServiceHero
   title="Lista de Corte"
@@ -35,6 +36,10 @@ Após o cálculo 3D, o sistema apresenta todas as peças técnicas por módulo, 
   <li><strong>Integração com ferragens</strong><p>Os itens associados ficam acessíveis no separador dedicado.</p></li>
 </section>
 
+## SEPARADOR e vão interno
+
+O **SEPARADOR** fixo entra na lista com a **largura exacta do vão interno**. Exemplo: caixa de 650 mm com chapa de 19 mm, o separador fica com **612 mm** (antes 610 mm). A folga de 1 mm por lado continua só nas **prateleiras móveis**. Detalhe: [Divisórias e separadores](/pt-pt/funcionalidades/divisorias-e-separadores/).
+
 <AnimatedHotspotImage
   src="/visual/readme/ecra-documentacao.webp"
   alt="Destaques visuais da área técnica"
@@ -53,3 +58,11 @@ Após o cálculo 3D, o sistema apresenta todas as peças técnicas por módulo, 
 />
 
 <FeatureButtons featureId="lista-de-corte" />
+
+<RelatedLinks
+  items={[
+    { href: "/pt-pt/guias-utilizador/lista-de-corte/", label: "Guia: lista de corte" },
+    { href: "/pt-pt/funcionalidades/divisorias-e-separadores/", label: "Divisórias e separadores" },
+    { href: "/pt-pt/funcionalidades/nesting-fast-pro/", label: "Nesting Fast/PRO" },
+  ]}
+/>

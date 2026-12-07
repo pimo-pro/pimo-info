@@ -211,6 +211,28 @@ Entrar na conta, terminar sessão e perfil (não é um sistema de produto como T
 
 ---
 
+### `sistemas/div-sep`
+
+DIVISÓRIO e SEPARADOR no editor (lista de corte e vista 3D). Só o que o utilizador final vê.
+
+| O quê | Onde no pimo.info |
+|---|---|
+| Página canónica | `/pt-pt/funcionalidades/divisorias-e-separadores/` → `pages/pt-pt/funcionalidades/divisorias-e-separadores.mdx` |
+| Feature | `data/features.js` (`id: divisorias-e-separadores`) |
+| Lista de corte | `/pt-pt/funcionalidades/lista-de-corte/`, guia `/pt-pt/guias-utilizador/lista-de-corte/` |
+| Criar caixa / editor | `/pt-pt/guias-utilizador/criar-caixa/`, `/pt-pt/funcionalidades/configurador-3d/` |
+| Desenho Técnico | `/pt-pt/guias-utilizador/desenho-tecnico/` (secção Divisória / separador) |
+| Botões | `data/buttons.js` (`divsep-add-div`, `divsep-add-sep`) |
+| Glossário | `data/glossary.js` (SEPARADOR, DIVISÓRIO) |
+| Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
+| Cobertura | `domain-div-sep` em `scripts/generate-coverage.cjs` |
+
+**Adicionado / alterado:** actualizar largura do SEPARADOR fixo (vão interno exacto) e folga só em prateleiras móveis; regenerar artefactos.  
+**Removido:** marcar na página se DIV ou SEP deixar de existir; actualizar botões e cobertura.  
+**Ignorar:** detalhe interno de geometria DIV/SEP, caminhos de código, painéis de administração.
+
+---
+
 ### `sistemas/editor`
 
 Editor / workspace 3D (rota `/`, painel da caixa, viewer, navegação Início, idioma no cabeçalho). Só o que o utilizador final vê.

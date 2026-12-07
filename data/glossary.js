@@ -85,12 +85,39 @@ export const glossaryTerms = [
     term: "Lista de corte (cutlist)",
     aliases: ["cutlist", "lista de corte"],
     definition:
-      "Lista de peças fabricáveis gerada após «Gerar Design 3D», com dimensões em mm, material, espessura e quantidades.",
+      "Lista de peças fabricáveis gerada após «Gerar Design 3D», com dimensões em mm, material, espessura e quantidades. Inclui DIVISÓRIO e SEPARADOR quando existem na caixa.",
     unit: "mm",
     status: "implemented",
     relatedPaths: [
       "/pt-pt/funcionalidades/lista-de-corte/",
       "/pt-pt/guias-utilizador/lista-de-corte/",
+      "/pt-pt/funcionalidades/divisorias-e-separadores/",
+    ],
+  },
+  {
+    id: "separador",
+    term: "SEPARADOR",
+    aliases: ["separador", "SEP", "div-sep"],
+    definition:
+      "Painel horizontal fixo no interior da caixa. A largura é a do vão interno exacto (exemplo: caixa 650 mm com chapa 19 mm, separador 612 mm). A folga de 1 mm por lado aplica-se só às prateleiras móveis, não ao SEPARADOR fixo.",
+    unit: "mm",
+    status: "implemented",
+    relatedPaths: [
+      "/pt-pt/funcionalidades/divisorias-e-separadores/",
+      "/pt-pt/funcionalidades/lista-de-corte/",
+      "/pt-pt/guias-utilizador/criar-caixa/",
+    ],
+  },
+  {
+    id: "divisorio",
+    term: "DIVISÓRIO",
+    aliases: ["divisório", "divisoria", "DIV"],
+    definition:
+      "Painel vertical no interior da caixa que divide o vão. Adiciona-se pelos painéis laterais da caixa, em conjunto com o SEPARADOR quando o projeto o pede.",
+    status: "implemented",
+    relatedPaths: [
+      "/pt-pt/funcionalidades/divisorias-e-separadores/",
+      "/pt-pt/guias-utilizador/criar-caixa/",
     ],
   },
   {
