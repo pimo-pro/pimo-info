@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-07T21:49:47.194Z
+Generated: 2026-12-08T10:31:59.302Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -88,6 +88,7 @@ Locale: pt-PT
 - Remate Completo: Nome do remate do tipo completo na aplicação PIMO PRO. Completa a caixa para fabrico e apresentação, em conjunto com rodapés e outros acabamentos.
 - Pimo casa: Marca apresentada no cabeçalho, rodapé (© 2026 Pimo casa), página de apresentação, textos de ajuda e no cabeçalho/rodapé do PDF de nesting da aplicação PIMO PRO.
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
+- Sala / Salão: Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão. Serve para apresentar e validar o mobiliário no espaço. Tem presets Retangular, Aberta, Em L e Em U, botão Enquadrar sala, e com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico nem na lista de corte.
 
 ## Features
 - Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
@@ -107,7 +108,7 @@ Locale: pt-PT
 - Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado («Tradução em breve»); a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
-- Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Ambiente 3D de sala (paredes, luz) para contextualizar o mobiliário.
+- Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Sala 3D no Salão: presets Retangular, Aberta, Em L e Em U, Enquadrar sala, edição estável ao confirmar medidas, limites com bloqueio activo e aberturas limitadas à parede.
 - Modo foto [implemented] https://pimo.info/pt-pt/funcionalidades/modo-foto/, Capturas do projeto 3D e Exportar linhas (PNG) com contornos técnicos de painéis, portas e frentes.
 - Remates [implemented] https://pimo.info/pt-pt/funcionalidades/remates/, Acabamentos associados aos módulos, incluindo o tipo Remate Completo.
 
@@ -118,12 +119,12 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (316)
+## UI buttons (321)
 - Cabeçalho: 14 controlos
 - Navegação lateral: 10 controlos
 - Barra superior: 38 controlos
 - Ferramentas 3D: 4 controlos
-- Painéis laterais: 55 controlos
+- Painéis laterais: 60 controlos
 - Menu de contexto: 91 controlos
 - Exportação e gravação: 21 controlos
 - Barra inferior: 22 controlos
@@ -748,17 +749,17 @@ features: configurador-3d
 area: barra-superior
 location: No topo, ações de projeto
 action: Repõe a câmara na vista frontal centralizada.
-effects: Reset Camera, Vista frontal centralizada.
+effects: Repõe a vista frontal centralizada da câmara.
 shortcut: -
 features: configurador-3d
 
 ## Button: Salão, configurar sala
 area: barra-superior
 location: Na barra superior do espaço de trabalho 3D
-action: Abre/fecha o painel de configuração da sala.
-effects: O painel ou menu correspondente abre ou fecha.
+action: Abre/fecha o painel Salão de configuração da sala.
+effects: Abre o painel com dimensões, presets de forma, Enquadrar sala, paredes e aberturas.
 shortcut: -
-features: configurador-3d
+features: sala-e-ambiente, configurador-3d
 
 ## Button: Salvar e Gerar Design
 area: barra-superior
@@ -768,13 +769,13 @@ effects: Fica disponível o menu de exportação, incluindo Desenho Técnico (PD
 shortcut: -
 features: exportacao-tcn-drill-xml, pdf-tecnico, lista-de-corte, nesting-fast-pro, desenho-tecnico-pdf
 
-## Button: Selecionar vista da câmera
+## Button: Selecionar vista da câmara
 area: barra-superior
 location: Na barra superior do espaço de trabalho 3D
-action: Abre o menu de vistas da câmara (Top/Bottom/Front/Back/Left/Right/Isometric).
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+action: Abre o menu de vistas da câmara em português (superior, inferior, frontal, traseira, laterais, isométrica).
+effects: Com sala activa, as vistas preferem enquadrar a sala e as caixas.
 shortcut: -
-features: configurador-3d
+features: configurador-3d, sala-e-ambiente
 
 ## Button: Ver Peças / Ocultar peças individuais
 area: barra-superior
@@ -784,58 +785,58 @@ effects: O ecrã e o projeto atualizam-se conforme a ação.
 shortcut: -
 features: configurador-3d
 
-## Button: Vista Frontal (Front)
+## Button: Vista frontal
 area: barra-superior
 location: No menu de vistas da câmara (barra superior)
-action: Define a vista da câmara para «front».
+action: Define a vista da câmara para a frente.
 effects: Altera a orientação da câmara no viewer 3D.
 shortcut: -
 features: configurador-3d
 
-## Button: Vista Inferior (Bottom)
+## Button: Vista inferior
 area: barra-superior
 location: No menu de vistas da câmara (barra superior)
-action: Define a vista da câmara para «bottom».
+action: Define a vista da câmara de baixo para cima.
 effects: Altera a orientação da câmara no viewer 3D.
 shortcut: -
 features: configurador-3d
 
-## Button: Vista Isométrica (Isometric)
+## Button: Vista isométrica (3D)
 area: barra-superior
 location: No menu de vistas da câmara (barra superior)
-action: Define a vista da câmara para «isometric».
+action: Define a vista isométrica 3D da câmara.
+effects: Altera a orientação da câmara no viewer 3D. O botão Enquadrar sala usa esta vista.
+shortcut: -
+features: configurador-3d, sala-e-ambiente
+
+## Button: Vista lateral direita
+area: barra-superior
+location: No menu de vistas da câmara (barra superior)
+action: Define a vista da câmara pelo lado direito.
 effects: Altera a orientação da câmara no viewer 3D.
 shortcut: -
 features: configurador-3d
 
-## Button: Vista Lateral Direita (Right)
+## Button: Vista lateral esquerda
 area: barra-superior
 location: No menu de vistas da câmara (barra superior)
-action: Define a vista da câmara para «right».
+action: Define a vista da câmara pelo lado esquerdo.
 effects: Altera a orientação da câmara no viewer 3D.
 shortcut: -
 features: configurador-3d
 
-## Button: Vista Lateral Esquerda (Left)
+## Button: Vista superior (planta)
 area: barra-superior
 location: No menu de vistas da câmara (barra superior)
-action: Define a vista da câmara para «left».
+action: Define a vista da câmara em planta (de cima).
 effects: Altera a orientação da câmara no viewer 3D.
 shortcut: -
 features: configurador-3d
 
-## Button: Vista Superior (Top)
+## Button: Vista traseira
 area: barra-superior
 location: No menu de vistas da câmara (barra superior)
-action: Define a vista da câmara para «top».
-effects: Altera a orientação da câmara no viewer 3D.
-shortcut: -
-features: configurador-3d
-
-## Button: Vista Traseira (Back)
-area: barra-superior
-location: No menu de vistas da câmara (barra superior)
-action: Define a vista da câmara para «back».
+action: Define a vista da câmara pela traseira.
 effects: Altera a orientação da câmara no viewer 3D.
 shortcut: -
 features: configurador-3d
@@ -1872,27 +1873,27 @@ effects: Depende do alvo (caixa, porta, gaveta, remate, sala, multi-seleção).
 shortcut: -
 features: configurador-3d
 
-## Button: Room snapping
+## Button: Encaixe à sala
 area: menu-contexto
 location: No menu de contexto (clique direito no modelo 3D)
-action: Ação de menu de contexto (label canónica no ContextMenuEngine).
-effects: Depende do alvo (caixa, porta, gaveta, remate, sala, multi-seleção).
+action: Activa ou desactiva o encaixe das caixas às paredes e limites da sala.
+effects: Com encaixe activo, as caixas alinham-se melhor à divisão.
 shortcut: -
-features: configurador-3d
+features: sala-e-ambiente, configurador-3d
 
 ## Button: Sala
 area: menu-contexto
 location: No menu de contexto (clique direito no modelo 3D)
-action: Ação de menu de contexto (label canónica no ContextMenuEngine).
-effects: Depende do alvo (caixa, porta, gaveta, remate, sala, multi-seleção).
+action: Abre as acções de menu ligadas à sala.
+effects: Mostra opções como encaixe à sala quando aplicável.
 shortcut: -
-features: configurador-3d
+features: sala-e-ambiente, configurador-3d
 
-## Button: Snapping
+## Button: Encaixe magnético
 area: menu-contexto
 location: No menu de contexto (clique direito no modelo 3D)
-action: Ação de menu de contexto (label canónica no ContextMenuEngine).
-effects: Depende do alvo (caixa, porta, gaveta, remate, sala, multi-seleção).
+action: Activa ou desactiva o encaixe magnético geral no editor 3D.
+effects: Ajuda a alinhar peças e elementos com mais precisão.
 shortcut: -
 features: configurador-3d
 
@@ -2082,11 +2083,51 @@ features: configurador-3d
 
 ## Button: Aplicar dimensões
 area: paineis-laterais
-location: No painel Sala
-action: Aplica dimensões ao motor de sala.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+location: No painel Sala (Salão)
+action: Aplica as dimensões da sala. Os valores numéricos confirmam ao sair do campo ou com Enter.
+effects: Actualiza a divisão em milímetros. Com bloqueio activo, a acção fica desactivada até desbloquear.
 shortcut: -
-features: configurador-3d
+features: sala-e-ambiente, configurador-3d
+
+## Button: Enquadrar sala
+area: paineis-laterais
+location: No painel Sala (Salão), com a sala criada
+action: Enquadra a câmara para mostrar toda a sala.
+effects: Passa a vista isométrica e mostra a divisão completa no ecrã.
+shortcut: -
+features: sala-e-ambiente, configurador-3d
+
+## Button: Retangular
+area: paineis-laterais
+location: No painel Sala, Forma da sala
+action: Aplica a planta retangular da sala (quatro paredes).
+effects: Substitui a forma actual pelo preset Retangular. Indisponível com a sala bloqueada.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Aberta
+area: paineis-laterais
+location: No painel Sala, Forma da sala
+action: Aplica a planta aberta (sem parede norte).
+effects: Deixa a frente da sala aberta. Indisponível com a sala bloqueada.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Em L
+area: paineis-laterais
+location: No painel Sala, Forma da sala
+action: Aplica a planta em L com paredes e zona.
+effects: Cria uma divisão em L. Indisponível com a sala bloqueada.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Em U
+area: paineis-laterais
+location: No painel Sala, Forma da sala
+action: Aplica a planta em U com paredes e zona.
+effects: Cria uma divisão em U. Indisponível com a sala bloqueada.
+shortcut: -
+features: sala-e-ambiente
 
 ## Button: Aplicar preset
 area: paineis-laterais
@@ -2104,21 +2145,21 @@ effects: Aplica um preset de material. Fica indisponível até o visualizador 3D
 shortcut: -
 features: materiais
 
-## Button: Auto-Arrange
+## Button: Organizar automaticamente
 area: paineis-laterais
-location: No painel Sala
-action: Dispara auto-arrange do layout da sala.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+location: No painel Sala (Salão)
+action: Organiza automaticamente o layout das caixas na sala.
+effects: Reorganiza o mobiliário no espaço da divisão.
 shortcut: -
-features: configurador-3d
+features: sala-e-ambiente, configurador-3d
 
-## Button: Auto-Design
+## Button: Desenho automático
 area: paineis-laterais
-location: No painel Sala
-action: Dispara auto-design do layout da sala.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+location: No painel Sala (Salão)
+action: Sugere um desenho automático do layout na sala.
+effects: Actualiza o layout com a sugestão automática.
 shortcut: -
-features: configurador-3d
+features: sala-e-ambiente, configurador-3d
 
 ## Button: Carregar
 area: paineis-laterais
@@ -2194,11 +2235,11 @@ features: materiais
 
 ## Button: Criar sala
 area: paineis-laterais
-location: No painel Sala
-action: Cria/aplica dimensões da sala.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+location: No painel Sala (Salão)
+action: Cria a sala com as dimensões definidas no painel.
+effects: A divisão passa a aparecer no viewer 3D com paredes e ambiente.
 shortcut: -
-features: configurador-3d
+features: sala-e-ambiente, configurador-3d
 
 ## Button: Descarregar
 area: paineis-laterais
@@ -2298,11 +2339,11 @@ features: configurador-3d
 
 ## Button: Janela
 area: paineis-laterais
-location: No painel Sala
-action: Adiciona abertura tipo janela.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+location: No painel Sala, aberturas da parede activa
+action: Adiciona uma janela (ou janela de correr) na parede activa.
+effects: A abertura não pode ficar maior do que a parede. Com bloqueio activo, fica desactivada.
 shortcut: -
-features: configurador-3d
+features: sala-e-ambiente, configurador-3d
 
 ## Button: Japandi
 area: paineis-laterais
@@ -2360,13 +2401,13 @@ effects: Ajusta/refina o layout via designer conversacional.
 shortcut: -
 features: configurador-3d
 
-## Button: Modo Walkthrough
+## Button: Visita virtual (1.ª pessoa)
 area: paineis-laterais
-location: No painel Sala
-action: Entra em walkthrough (WASD + rato).
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+location: No painel Sala, Níveis e visita virtual
+action: Entra ou sai da visita virtual em 1.ª pessoa (WASD + rato).
+effects: Permite percorrer a sala como se estivesse lá dentro.
 shortcut: WASD
-features: configurador-3d
+features: sala-e-ambiente, configurador-3d
 
 ## Button: Nórdico
 area: paineis-laterais
@@ -2394,11 +2435,11 @@ features: configurador-3d
 
 ## Button: Porta
 area: paineis-laterais
-location: No painel Sala
-action: Adiciona abertura tipo porta.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+location: No painel Sala, aberturas da parede activa
+action: Adiciona uma porta (ou porta de correr) na parede activa.
+effects: A abertura não pode ficar maior do que a parede. Com bloqueio activo, fica desactivada.
 shortcut: -
-features: configurador-3d
+features: sala-e-ambiente, configurador-3d
 
 ## Button: Prateleiras
 area: paineis-laterais
@@ -2426,11 +2467,11 @@ features: portas-e-gavetas
 
 ## Button: Remover sala
 area: paineis-laterais
-location: No painel Sala
+location: No painel Sala (Salão)
 action: Remove a sala do projeto.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+effects: A divisão deixa de aparecer no viewer 3D; o mobiliário mantém-se.
 shortcut: -
-features: configurador-3d
+features: sala-e-ambiente, configurador-3d
 
 ## Button: Renomear
 area: paineis-laterais
@@ -4685,7 +4726,7 @@ Serviços do PIMO PRO por área: design 3D, produção, conta, industrial e apre
      PG  Portas e Gavetas  Regras automáticas   
      PRAT  Prateleiras  Altura e lado no DIV   
      DIV  Divisórias e separadores  Vão interno e furos   
-     SALA  Sala e ambiente  Room 3D   
+     SALA  Sala e ambiente  Presets e limites   
      REM  Remates  Acabamentos   
      FOTO  Modo foto  Capturas 3D   
  
@@ -4952,7 +4993,7 @@ Em **Definições** (`/definicoes`) ajusta preferências da sua conta e opções
 |---|---|---|
 | Conta / perfil | `/definicoes`, perfil | Preferências pessoais |
 | Projeto | contexto do projeto | Unidades, materiais por defeito |
-| Sala e ambiente | definições de sala na app | Ambiente 3D (paredes, luz) |
+| Sala e ambiente | definições de sala na app | Ambiente 3D, presets e limites (Salão) |
 | Cabeçalho | ícone de tema / idioma | Tema claro/escuro; idioma desativado («Tradução em breve») |
 
 O detalhe de cada opção aparece na própria interface do PIMO PRO.
@@ -5619,7 +5660,7 @@ Disponível no modelo de projeto. As regras por tipo continuam a ser documentada
 
 ## Sala e ambiente
 URL: https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/
-Configure a sala 3D no PIMO PRO: paredes, luz e ambiente para contextualizar o mobiliário antes do modo foto ou da apresentação.
+Configure a sala 3D no PIMO PRO: presets de forma, Enquadrar sala, limites com bloqueio activo, aberturas e rótulos em português.
 
 # Sala e ambiente
 
@@ -5627,20 +5668,38 @@ A **sala e o ambiente** no PIMO PRO colocam o mobiliário num espaço 3D com par
 
 ## O que faz
 
-Com a sala ativa, vê o módulo «dentro» de um ambiente, em vez de flutuar só no vazio do viewport. Pode criar ou ajustar a sala, definir dimensões úteis para a apresentação e controlar opções de ambiente (luz e aspeto da sala) nas definições e no painel dedicado.
+Com a sala activa, vê o módulo «dentro» de um ambiente, em vez de flutuar só no vazio do viewport. Pode criar ou ajustar a sala, escolher uma forma rápida, definir dimensões em milímetros e controlar opções de ambiente (luz e aspeto) nas definições e no painel **Salão**.
 
 Isto ajuda a:
 
 - mostrar ao cliente como o móvel ocupa a parede ou o canto;
-- alinhar módulos a paredes ou limites da sala quando o ajuste à sala está ativo;
+- alinhar módulos aos limites da sala quando o **bloqueio** está activo;
 - preparar uma vista mais realista antes de descarregar uma imagem.
+
+## Forma da sala e Enquadrar
+
+No painel Sala, em **Forma da sala**, há presets:
+
+- **Retangular** (quatro paredes);
+- **Aberta** (sem parede norte, frente aberta);
+- **Em L**;
+- **Em U**.
+
+Com a sala criada, o botão **Enquadrar sala** ajusta a câmara para mostrar toda a divisão (vista isométrica). Os valores numéricos (largura, profundidade, altura, espessura e comprimento de parede) só confirmam ao sair do campo ou com Enter, para a edição ficar estável enquanto escreve.
+
+## Limites, bloqueio e aberturas
+
+Com o **bloqueio da sala** activo, as caixas respeitam os limites da divisão: não atravessam paredes nem ficam fora ao redimensionar a sala. Enquanto a sala está bloqueada, não altera dimensões, presets nem aberturas até desbloquear.
+
+Portas e janelas (incluindo de correr) **não podem ficar maiores do que a parede** onde estão. Ao editar largura ou altura da abertura, o PIMO PRO limita o tamanho à parede hospedeira.
 
 ## Onde está no ecrã
 
-- Na **barra superior** do espaço de trabalho 3D, o controlo de **sala** abre ou fecha o painel de configuração da sala.
-- No **painel Sala** pode criar a sala e aplicar dimensões.
+- Na **barra superior** do espaço de trabalho 3D, o controlo **Salão** abre ou fecha o painel da sala.
+- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma, enquadra a vista, gere paredes e aberturas, e usa a **visita virtual** (navegação em 1.ª pessoa).
 - Opções de ambiente também aparecem nas **definições** da aplicação, quando disponíveis.
-- No **menu de contexto**, pode haver ações ligadas ao ajuste à sala (por exemplo ativar ou desativar o encaixe à sala).
+- No **menu de contexto**, pode haver ações ligadas ao encaixe à sala.
+- No menu de **vistas da câmara**, os rótulos estão em português (vista superior, frontal, isométrica, etc.).
 
 A sala não substitui o layout de produção: paredes e ambiente **não entram** no Desenho Técnico (PDF).
 
@@ -5651,9 +5710,10 @@ Use a sala quando o objetivo é **apresentar** ou **validar espacialmente**. Use
 Fluxo típico:
 
 1. Desenhe e posicione os módulos.
-2. Abra o painel da sala e crie ou ajuste o ambiente.
-3. Verifique se o conjunto cabe visualmente no espaço.
-4. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
+2. Abra o Salão, escolha um preset de forma ou ajuste as dimensões.
+3. Confirme os valores ao sair dos campos; use **Enquadrar sala** se precisar de ver o conjunto.
+4. Active o bloqueio se quiser manter as caixas dentro dos limites.
+5. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
 
 ## O que acontece a seguir
 
@@ -5666,14 +5726,17 @@ Depois de configurar a sala, pode:
 ## Dicas
 
 - Trate a sala como cenário de apresentação, não como peça de fabrico.
-- Se a vista parece «apertada», ajuste dimensões da sala antes de culpar o módulo.
+- Se a vista parece «apertada», use **Enquadrar sala** ou ajuste as dimensões antes de culpar o módulo.
+- Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas ou aberturas.
 - Para medidas de montagem, use cotas no viewport ou o Desenho Técnico, não a escala visual da sala.
 
 ## Erros comuns
 
 - Esperar cotas de paredes no Desenho Técnico: o ambiente arquitectónico é excluído de propósito.
+- Tentar pôr uma porta ou janela maior do que a parede: o tamanho fica limitado à parede.
 - Ligar o modo foto sem ter a sala ou a iluminação mínimas: a captura fica pobre.
 - Confundir painel Sala com painel Materiais ou Móveis.
+- Confundir o bloqueio da sala (limites do espaço) com Bloquear / Desbloquear da toolbar 3D (peças).
 
 ## Relacionado
 
@@ -6512,6 +6575,10 @@ Em **Dimensões da caixa**, com a caixa selecionada, os campos **X**, **Y** e **
 ## Desbloquear / Bloquear na toolbar 3D
 
 Na toolbar 3D, o estado **Desbloquear / Bloquear** fica **guardado no projeto**. Depois de recarregar a página, o PIMO PRO mantém a escolha que tinha feito.
+
+## Limites da sala (bloqueio no Salão)
+
+Se tiver uma [sala](/pt-pt/funcionalidades/sala-e-ambiente/) e o **bloqueio da sala** estiver activo, as caixas **respeitam os limites** da divisão: não atravessam paredes nem ficam fora ao alterar dimensões da sala. Isto é distinto do Bloquear / Desbloquear da toolbar 3D (peças). Para mudar a forma ou as medidas da sala, desbloqueie primeiro no painel Salão.
 
 ## Onde está no ecrã
 

@@ -973,7 +973,7 @@ export const buttons = [
     "area": "barra-superior",
     "location": "No topo, ações de projeto",
     "action": "Repõe a câmara na vista frontal centralizada.",
-    "effects": "Reset Camera, Vista frontal centralizada.",
+    "effects": "Repõe a vista frontal centralizada da câmara.",
     "featureIds": [
       "configurador-3d"
     ]
@@ -986,9 +986,10 @@ export const buttons = [
     "shortcut": null,
     "area": "barra-superior",
     "location": "Na barra superior do espaço de trabalho 3D",
-    "action": "Abre/fecha o painel de configuração da sala.",
-    "effects": "O painel ou menu correspondente abre ou fecha.",
+    "action": "Abre/fecha o painel Salão de configuração da sala.",
+    "effects": "Abre o painel com dimensões, presets de forma, Enquadrar sala, paredes e aberturas.",
     "featureIds": [
+      "sala-e-ambiente",
       "configurador-3d"
     ]
   },
@@ -1012,16 +1013,17 @@ export const buttons = [
   },
   {
     "id": "utt-camera-views",
-    "label": "Selecionar vista da câmera",
+    "label": "Selecionar vista da câmara",
     "iconName": "camera",
     "icon": null,
     "shortcut": null,
     "area": "barra-superior",
     "location": "Na barra superior do espaço de trabalho 3D",
-    "action": "Abre o menu de vistas da câmara (Top/Bottom/Front/Back/Left/Right/Isometric).",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "action": "Abre o menu de vistas da câmara em português (superior, inferior, frontal, traseira, laterais, isométrica).",
+    "effects": "Com sala activa, as vistas preferem enquadrar a sala e as caixas.",
     "featureIds": [
-      "configurador-3d"
+      "configurador-3d",
+      "sala-e-ambiente"
     ]
   },
   {
@@ -1040,13 +1042,13 @@ export const buttons = [
   },
   {
     "id": "camera-view-front",
-    "label": "Vista Frontal (Front)",
+    "label": "Vista frontal",
     "iconName": "camera",
     "icon": null,
     "shortcut": null,
     "area": "barra-superior",
     "location": "No menu de vistas da câmara (barra superior)",
-    "action": "Define a vista da câmara para «front».",
+    "action": "Define a vista da câmara para a frente.",
     "effects": "Altera a orientação da câmara no viewer 3D.",
     "featureIds": [
       "configurador-3d"
@@ -1054,13 +1056,13 @@ export const buttons = [
   },
   {
     "id": "camera-view-bottom",
-    "label": "Vista Inferior (Bottom)",
+    "label": "Vista inferior",
     "iconName": "camera",
     "icon": null,
     "shortcut": null,
     "area": "barra-superior",
     "location": "No menu de vistas da câmara (barra superior)",
-    "action": "Define a vista da câmara para «bottom».",
+    "action": "Define a vista da câmara de baixo para cima.",
     "effects": "Altera a orientação da câmara no viewer 3D.",
     "featureIds": [
       "configurador-3d"
@@ -1068,27 +1070,28 @@ export const buttons = [
   },
   {
     "id": "camera-view-isometric",
-    "label": "Vista Isométrica (Isometric)",
+    "label": "Vista isométrica (3D)",
     "iconName": "camera",
     "icon": null,
     "shortcut": null,
     "area": "barra-superior",
     "location": "No menu de vistas da câmara (barra superior)",
-    "action": "Define a vista da câmara para «isometric».",
-    "effects": "Altera a orientação da câmara no viewer 3D.",
+    "action": "Define a vista isométrica 3D da câmara.",
+    "effects": "Altera a orientação da câmara no viewer 3D. O botão Enquadrar sala usa esta vista.",
     "featureIds": [
-      "configurador-3d"
+      "configurador-3d",
+      "sala-e-ambiente"
     ]
   },
   {
     "id": "camera-view-right",
-    "label": "Vista Lateral Direita (Right)",
+    "label": "Vista lateral direita",
     "iconName": "camera",
     "icon": null,
     "shortcut": null,
     "area": "barra-superior",
     "location": "No menu de vistas da câmara (barra superior)",
-    "action": "Define a vista da câmara para «right».",
+    "action": "Define a vista da câmara pelo lado direito.",
     "effects": "Altera a orientação da câmara no viewer 3D.",
     "featureIds": [
       "configurador-3d"
@@ -1096,13 +1099,13 @@ export const buttons = [
   },
   {
     "id": "camera-view-left",
-    "label": "Vista Lateral Esquerda (Left)",
+    "label": "Vista lateral esquerda",
     "iconName": "camera",
     "icon": null,
     "shortcut": null,
     "area": "barra-superior",
     "location": "No menu de vistas da câmara (barra superior)",
-    "action": "Define a vista da câmara para «left».",
+    "action": "Define a vista da câmara pelo lado esquerdo.",
     "effects": "Altera a orientação da câmara no viewer 3D.",
     "featureIds": [
       "configurador-3d"
@@ -1110,13 +1113,13 @@ export const buttons = [
   },
   {
     "id": "camera-view-top",
-    "label": "Vista Superior (Top)",
+    "label": "Vista superior (planta)",
     "iconName": "camera",
     "icon": null,
     "shortcut": null,
     "area": "barra-superior",
     "location": "No menu de vistas da câmara (barra superior)",
-    "action": "Define a vista da câmara para «top».",
+    "action": "Define a vista da câmara em planta (de cima).",
     "effects": "Altera a orientação da câmara no viewer 3D.",
     "featureIds": [
       "configurador-3d"
@@ -1124,13 +1127,13 @@ export const buttons = [
   },
   {
     "id": "camera-view-back",
-    "label": "Vista Traseira (Back)",
+    "label": "Vista traseira",
     "iconName": "camera",
     "icon": null,
     "shortcut": null,
     "area": "barra-superior",
     "location": "No menu de vistas da câmara (barra superior)",
-    "action": "Define a vista da câmara para «back».",
+    "action": "Define a vista da câmara pela traseira.",
     "effects": "Altera a orientação da câmara no viewer 3D.",
     "featureIds": [
       "configurador-3d"
@@ -2961,15 +2964,16 @@ export const buttons = [
   },
   {
     "id": "ctx-sala-roomSnappingToggle",
-    "label": "Room snapping",
+    "label": "Encaixe à sala",
     "iconName": "mouse",
     "icon": null,
     "shortcut": null,
     "area": "menu-contexto",
     "location": "No menu de contexto (clique direito no modelo 3D)",
-    "action": "Ação de menu de contexto (label canónica no ContextMenuEngine).",
-    "effects": "Depende do alvo (caixa, porta, gaveta, remate, sala, multi-seleção).",
+    "action": "Activa ou desactiva o encaixe das caixas às paredes e limites da sala.",
+    "effects": "Com encaixe activo, as caixas alinham-se melhor à divisão.",
     "featureIds": [
+      "sala-e-ambiente",
       "configurador-3d"
     ]
   },
@@ -2981,22 +2985,23 @@ export const buttons = [
     "shortcut": null,
     "area": "menu-contexto",
     "location": "No menu de contexto (clique direito no modelo 3D)",
-    "action": "Ação de menu de contexto (label canónica no ContextMenuEngine).",
-    "effects": "Depende do alvo (caixa, porta, gaveta, remate, sala, multi-seleção).",
+    "action": "Abre as acções de menu ligadas à sala.",
+    "effects": "Mostra opções como encaixe à sala quando aplicável.",
     "featureIds": [
+      "sala-e-ambiente",
       "configurador-3d"
     ]
   },
   {
     "id": "ctx-ferramentas-snappingToggle",
-    "label": "Snapping",
+    "label": "Encaixe magnético",
     "iconName": "mouse",
     "icon": null,
     "shortcut": null,
     "area": "menu-contexto",
     "location": "No menu de contexto (clique direito no modelo 3D)",
-    "action": "Ação de menu de contexto (label canónica no ContextMenuEngine).",
-    "effects": "Depende do alvo (caixa, porta, gaveta, remate, sala, multi-seleção).",
+    "action": "Activa ou desactiva o encaixe magnético geral no editor 3D.",
+    "effects": "Ajuda a alinhar peças e elementos com mais precisão.",
     "featureIds": [
       "configurador-3d"
     ]
@@ -3337,11 +3342,83 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala",
-    "action": "Aplica dimensões ao motor de sala.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "location": "No painel Sala (Salão)",
+    "action": "Aplica as dimensões da sala. Os valores numéricos confirmam ao sair do campo ou com Enter.",
+    "effects": "Actualiza a divisão em milímetros. Com bloqueio activo, a acção fica desactivada até desbloquear.",
     "featureIds": [
+      "sala-e-ambiente",
       "configurador-3d"
+    ]
+  },
+  {
+    "id": "sala-enquadrar",
+    "label": "Enquadrar sala",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala (Salão), com a sala criada",
+    "action": "Enquadra a câmara para mostrar toda a sala.",
+    "effects": "Passa a vista isométrica e mostra a divisão completa no ecrã.",
+    "featureIds": [
+      "sala-e-ambiente",
+      "configurador-3d"
+    ]
+  },
+  {
+    "id": "sala-preset-retangular",
+    "label": "Retangular",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala, Forma da sala",
+    "action": "Aplica a planta retangular da sala (quatro paredes).",
+    "effects": "Substitui a forma actual pelo preset Retangular. Indisponível com a sala bloqueada.",
+    "featureIds": [
+      "sala-e-ambiente"
+    ]
+  },
+  {
+    "id": "sala-preset-aberta",
+    "label": "Aberta",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala, Forma da sala",
+    "action": "Aplica a planta aberta (sem parede norte).",
+    "effects": "Deixa a frente da sala aberta. Indisponível com a sala bloqueada.",
+    "featureIds": [
+      "sala-e-ambiente"
+    ]
+  },
+  {
+    "id": "sala-preset-l",
+    "label": "Em L",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala, Forma da sala",
+    "action": "Aplica a planta em L com paredes e zona.",
+    "effects": "Cria uma divisão em L. Indisponível com a sala bloqueada.",
+    "featureIds": [
+      "sala-e-ambiente"
+    ]
+  },
+  {
+    "id": "sala-preset-u",
+    "label": "Em U",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala, Forma da sala",
+    "action": "Aplica a planta em U com paredes e zona.",
+    "effects": "Cria uma divisão em U. Indisponível com a sala bloqueada.",
+    "featureIds": [
+      "sala-e-ambiente"
     ]
   },
   {
@@ -3374,29 +3451,31 @@ export const buttons = [
   },
   {
     "id": "sala-auto-arrange",
-    "label": "Auto-Arrange",
+    "label": "Organizar automaticamente",
     "iconName": "room",
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala",
-    "action": "Dispara auto-arrange do layout da sala.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "location": "No painel Sala (Salão)",
+    "action": "Organiza automaticamente o layout das caixas na sala.",
+    "effects": "Reorganiza o mobiliário no espaço da divisão.",
     "featureIds": [
+      "sala-e-ambiente",
       "configurador-3d"
     ]
   },
   {
     "id": "sala-auto-design",
-    "label": "Auto-Design",
+    "label": "Desenho automático",
     "iconName": "room",
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala",
-    "action": "Dispara auto-design do layout da sala.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "location": "No painel Sala (Salão)",
+    "action": "Sugere um desenho automático do layout na sala.",
+    "effects": "Actualiza o layout com a sugestão automática.",
     "featureIds": [
+      "sala-e-ambiente",
       "configurador-3d"
     ]
   },
@@ -3536,10 +3615,11 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala",
-    "action": "Cria/aplica dimensões da sala.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "location": "No painel Sala (Salão)",
+    "action": "Cria a sala com as dimensões definidas no painel.",
+    "effects": "A divisão passa a aparecer no viewer 3D com paredes e ambiente.",
     "featureIds": [
+      "sala-e-ambiente",
       "configurador-3d"
     ]
   },
@@ -3723,10 +3803,11 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala",
-    "action": "Adiciona abertura tipo janela.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "location": "No painel Sala, aberturas da parede activa",
+    "action": "Adiciona uma janela (ou janela de correr) na parede activa.",
+    "effects": "A abertura não pode ficar maior do que a parede. Com bloqueio activo, fica desactivada.",
     "featureIds": [
+      "sala-e-ambiente",
       "configurador-3d"
     ]
   },
@@ -3830,15 +3911,16 @@ export const buttons = [
   },
   {
     "id": "sala-walkthrough",
-    "label": "Modo Walkthrough",
+    "label": "Visita virtual (1.ª pessoa)",
     "iconName": "room",
     "icon": null,
     "shortcut": "WASD",
     "area": "paineis-laterais",
-    "location": "No painel Sala",
-    "action": "Entra em walkthrough (WASD + rato).",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "location": "No painel Sala, Níveis e visita virtual",
+    "action": "Entra ou sai da visita virtual em 1.ª pessoa (WASD + rato).",
+    "effects": "Permite percorrer a sala como se estivesse lá dentro.",
     "featureIds": [
+      "sala-e-ambiente",
       "configurador-3d"
     ]
   },
@@ -3891,10 +3973,11 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala",
-    "action": "Adiciona abertura tipo porta.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "location": "No painel Sala, aberturas da parede activa",
+    "action": "Adiciona uma porta (ou porta de correr) na parede activa.",
+    "effects": "A abertura não pode ficar maior do que a parede. Com bloqueio activo, fica desactivada.",
     "featureIds": [
+      "sala-e-ambiente",
       "configurador-3d"
     ]
   },
@@ -3950,10 +4033,11 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala",
+    "location": "No painel Sala (Salão)",
     "action": "Remove a sala do projeto.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "effects": "A divisão deixa de aparecer no viewer 3D; o mobiliário mantém-se.",
     "featureIds": [
+      "sala-e-ambiente",
       "configurador-3d"
     ]
   },

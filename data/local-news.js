@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-08a",
+    title: "Salão: presets de forma, Enquadrar sala e limites",
+    description:
+      "No Salão a edição fica mais estável: as medidas confirmam ao sair do campo. Há presets Retangular, Aberta, Em L e Em U, botão Enquadrar sala, e com o bloqueio activo as caixas respeitam os limites da sala. Portas e janelas já não podem ser maiores do que a parede. Textos da câmara e vários rótulos ficaram em português.",
+    publishedAt: "2026-12-08T13:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-07y",
     title: "Separador Botões no painel Info",
     description:

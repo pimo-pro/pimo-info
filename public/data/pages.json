@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:49:47.193Z",
+  "generatedAt": "2026-12-08T10:31:59.300Z",
   "items": [
     {
       "path": "/",
@@ -1434,7 +1434,7 @@
       "path": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "file": "pages/pt-pt/funcionalidades/sala-e-ambiente.mdx",
       "title": "Sala e ambiente",
-      "description": "Configure a sala 3D no PIMO PRO: paredes, luz e ambiente para contextualizar o mobiliário antes do modo foto ou da apresentação.",
+      "description": "Configure a sala 3D no PIMO PRO: presets de forma, Enquadrar sala, limites com bloqueio activo, aberturas e rótulos em português.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -1447,7 +1447,7 @@
         "/pt-pt/funcionalidades/definicoes/",
         "/pt-pt/funcionalidades/configurador-3d/"
       ],
-      "lastUpdated": "2026-11-10",
+      "lastUpdated": "2026-12-08",
       "status": "",
       "draft": false,
       "noindex": false
@@ -1706,7 +1706,7 @@
         "/pt-pt/guias-utilizador/medicoes-e-cotas/",
         "/pt-pt/funcionalidades/configurador-3d/"
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-08",
       "status": "implemented",
       "draft": false,
       "noindex": false

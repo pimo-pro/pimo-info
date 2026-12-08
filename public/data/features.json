@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:49:47.191Z",
+  "generatedAt": "2026-12-08T10:31:59.297Z",
   "items": [
     {
       "id": "configurador-3d",
@@ -211,7 +211,7 @@
     {
       "id": "sala-e-ambiente",
       "name": "Sala e ambiente",
-      "summary": "Ambiente 3D de sala (paredes, luz) para contextualizar o mobiliário.",
+      "summary": "Sala 3D no Salão: presets Retangular, Aberta, Em L e Em U, Enquadrar sala, edição estável ao confirmar medidas, limites com bloqueio activo e aberturas limitadas à parede.",
       "status": "implemented",
       "canonicalPath": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "tags": [

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:49:47.658Z",
+  "generatedAt": "2026-12-08T10:31:59.770Z",
   "totals": {
     "items": 68,
     "byStatus": {
@@ -494,9 +494,10 @@
       "id": "domain-room",
       "kind": "domain",
       "name": "Sala e ambiente",
-      "purpose": "Ambiente 3D e room settings",
+      "purpose": "Salão 3D: presets, Enquadrar sala, bloqueio e aberturas",
       "page": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "status": "coberto",
+      "notes": "Presets Retangular/Aberta/Em L/Em U; limites com bloqueio; aberturas ≤ parede",
       "pageExists": true
     },
     {

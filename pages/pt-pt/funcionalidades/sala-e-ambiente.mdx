@@ -1,6 +1,6 @@
 ---
 title: Sala e ambiente
-description: "Configure a sala 3D no PIMO PRO: paredes, luz e ambiente para contextualizar o mobiliário antes do modo foto ou da apresentação."
+description: "Configure a sala 3D no PIMO PRO: presets de forma, Enquadrar sala, limites com bloqueio activo, aberturas e rótulos em português."
 category: funcionalidade
 tags:
   - sala
@@ -10,7 +10,7 @@ related:
   - /pt-pt/funcionalidades/modo-foto/
   - /pt-pt/funcionalidades/definicoes/
   - /pt-pt/funcionalidades/configurador-3d/
-lastUpdated: 2026-11-10
+lastUpdated: 2026-12-08
 ---
 
 import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
@@ -21,20 +21,38 @@ A **sala e o ambiente** no PIMO PRO colocam o mobiliário num espaço 3D com par
 
 ## O que faz
 
-Com a sala ativa, vê o módulo «dentro» de um ambiente, em vez de flutuar só no vazio do viewport. Pode criar ou ajustar a sala, definir dimensões úteis para a apresentação e controlar opções de ambiente (luz e aspeto da sala) nas definições e no painel dedicado.
+Com a sala activa, vê o módulo «dentro» de um ambiente, em vez de flutuar só no vazio do viewport. Pode criar ou ajustar a sala, escolher uma forma rápida, definir dimensões em milímetros e controlar opções de ambiente (luz e aspeto) nas definições e no painel **Salão**.
 
 Isto ajuda a:
 
 - mostrar ao cliente como o móvel ocupa a parede ou o canto;
-- alinhar módulos a paredes ou limites da sala quando o ajuste à sala está ativo;
+- alinhar módulos aos limites da sala quando o **bloqueio** está activo;
 - preparar uma vista mais realista antes de descarregar uma imagem.
+
+## Forma da sala e Enquadrar
+
+No painel Sala, em **Forma da sala**, há presets:
+
+- **Retangular** (quatro paredes);
+- **Aberta** (sem parede norte, frente aberta);
+- **Em L**;
+- **Em U**.
+
+Com a sala criada, o botão **Enquadrar sala** ajusta a câmara para mostrar toda a divisão (vista isométrica). Os valores numéricos (largura, profundidade, altura, espessura e comprimento de parede) só confirmam ao sair do campo ou com Enter, para a edição ficar estável enquanto escreve.
+
+## Limites, bloqueio e aberturas
+
+Com o **bloqueio da sala** activo, as caixas respeitam os limites da divisão: não atravessam paredes nem ficam fora ao redimensionar a sala. Enquanto a sala está bloqueada, não altera dimensões, presets nem aberturas até desbloquear.
+
+Portas e janelas (incluindo de correr) **não podem ficar maiores do que a parede** onde estão. Ao editar largura ou altura da abertura, o PIMO PRO limita o tamanho à parede hospedeira.
 
 ## Onde está no ecrã
 
-- Na **barra superior** do espaço de trabalho 3D, o controlo de **sala** abre ou fecha o painel de configuração da sala.
-- No **painel Sala** pode criar a sala e aplicar dimensões.
+- Na **barra superior** do espaço de trabalho 3D, o controlo **Salão** abre ou fecha o painel da sala.
+- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma, enquadra a vista, gere paredes e aberturas, e usa a **visita virtual** (navegação em 1.ª pessoa).
 - Opções de ambiente também aparecem nas **definições** da aplicação, quando disponíveis.
-- No **menu de contexto**, pode haver ações ligadas ao ajuste à sala (por exemplo ativar ou desativar o encaixe à sala).
+- No **menu de contexto**, pode haver ações ligadas ao encaixe à sala.
+- No menu de **vistas da câmara**, os rótulos estão em português (vista superior, frontal, isométrica, etc.).
 
 A sala não substitui o layout de produção: paredes e ambiente **não entram** no Desenho Técnico (PDF).
 
@@ -45,9 +63,10 @@ Use a sala quando o objetivo é **apresentar** ou **validar espacialmente**. Use
 Fluxo típico:
 
 1. Desenhe e posicione os módulos.
-2. Abra o painel da sala e crie ou ajuste o ambiente.
-3. Verifique se o conjunto cabe visualmente no espaço.
-4. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
+2. Abra o Salão, escolha um preset de forma ou ajuste as dimensões.
+3. Confirme os valores ao sair dos campos; use **Enquadrar sala** se precisar de ver o conjunto.
+4. Active o bloqueio se quiser manter as caixas dentro dos limites.
+5. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
 
 ## O que acontece a seguir
 
@@ -60,14 +79,17 @@ Depois de configurar a sala, pode:
 ## Dicas
 
 - Trate a sala como cenário de apresentação, não como peça de fabrico.
-- Se a vista parece «apertada», ajuste dimensões da sala antes de culpar o módulo.
+- Se a vista parece «apertada», use **Enquadrar sala** ou ajuste as dimensões antes de culpar o módulo.
+- Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas ou aberturas.
 - Para medidas de montagem, use cotas no viewport ou o Desenho Técnico, não a escala visual da sala.
 
 ## Erros comuns
 
 - Esperar cotas de paredes no Desenho Técnico: o ambiente arquitectónico é excluído de propósito.
+- Tentar pôr uma porta ou janela maior do que a parede: o tamanho fica limitado à parede.
 - Ligar o modo foto sem ter a sala ou a iluminação mínimas: a captura fica pobre.
 - Confundir painel Sala com painel Materiais ou Móveis.
+- Confundir o bloqueio da sala (limites do espaço) com Bloquear / Desbloquear da toolbar 3D (peças).
 
 ## Relacionado
 

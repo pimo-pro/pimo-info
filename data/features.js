@@ -186,7 +186,8 @@ export const features = [
   {
     id: "sala-e-ambiente",
     name: "Sala e ambiente",
-    summary: "Ambiente 3D de sala (paredes, luz) para contextualizar o mobiliário.",
+    summary:
+      "Sala 3D no Salão: presets Retangular, Aberta, Em L e Em U, Enquadrar sala, edição estável ao confirmar medidas, limites com bloqueio activo e aberturas limitadas à parede.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/sala-e-ambiente/",
     tags: ["sala", "ambiente"],

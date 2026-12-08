@@ -214,6 +214,28 @@ Entrar na conta, terminar sessão e perfil (não é um sistema de produto como T
 
 ---
 
+### `sistemas/sala`
+
+Sala / Salão no editor 3D (rota `/`, painel Sala). Só o que o utilizador final vê.
+
+| O quê | Onde no pimo.info |
+|---|---|
+| Página canónica | `/pt-pt/funcionalidades/sala-e-ambiente/` → `pages/pt-pt/funcionalidades/sala-e-ambiente.mdx` |
+| Feature | `data/features.js` (`id: sala-e-ambiente`) |
+| Índice funcionalidades | `pages/pt-pt/funcionalidades/index.mdx`, `_meta.js` |
+| Modo foto / definições | `/pt-pt/funcionalidades/modo-foto/`, `/pt-pt/funcionalidades/definicoes/` |
+| Mover / posicionar | `/pt-pt/guias-utilizador/mover-e-posicionar/` (limites com bloqueio) |
+| Botões | `data/buttons.js` (`utt-room`, `sala-*`, vistas da câmara, Enquadrar sala, presets) |
+| Glossário | `data/glossary.js` (Sala / Salão) |
+| Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
+| Cobertura | `domain-room` em `scripts/generate-coverage.cjs` |
+
+**Adicionado / alterado:** actualizar presets de forma (Retangular, Aberta, Em L, Em U), botão **Enquadrar sala**, confirmação de medidas ao sair do campo, limites das caixas com bloqueio activo, aberturas limitadas à parede, rótulos da câmara e da visita virtual em português; regenerar artefactos.  
+**Removido:** marcar na página se o painel ou um preset deixar de existir; actualizar botões e cobertura.  
+**Ignorar:** detalhe interno do motor de sala, footprints AABB, caminhos de código, painéis de administração.
+
+---
+
 ### `sistemas/div-sep`
 
 DIVISÓRIO e SEPARADOR no editor (lista de corte e vista 3D). Só o que o utilizador final vê.
