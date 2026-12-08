@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:38:52.611Z",
+  "generatedAt": "2026-12-08T12:16:30.568Z",
   "items": [
     {
       "id": "configurador-3d",
@@ -211,7 +211,7 @@
     {
       "id": "sala-e-ambiente",
       "name": "Sala e ambiente",
-      "summary": "Sala 3D no Salão: presets, Enquadrar sala, folgas para remate, auto-ocultar paredes à frente da câmara, portas com lado/direcção/arco, colunas e vigas, e marcadores de instalações. Continua só contextual (fora da lista de corte, CNC e PDF).",
+      "summary": "Sala 3D no Salão: presets, acabamentos cosméticos (tinta, papel, tecto e piso), Enquadrar sala, folgas para remate, Tecto visível, auto-ocultar paredes, portas com lado/direcção/arco, colunas e vigas com cor e orientação, e marcadores de instalações. Continua só contextual (fora da lista de corte, CNC e PDF).",
       "status": "implemented",
       "canonicalPath": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "tags": [

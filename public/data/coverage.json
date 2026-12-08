@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:38:53.044Z",
+  "generatedAt": "2026-12-08T12:16:31.084Z",
   "totals": {
     "items": 68,
     "byStatus": {
@@ -494,10 +494,10 @@
       "id": "domain-room",
       "kind": "domain",
       "name": "Sala e ambiente",
-      "purpose": "Salão 3D: presets, folgas para remate, portas, colunas/vigas e instalações",
+      "purpose": "Salão 3D: presets, acabamentos cosméticos, folgas para remate, portas, colunas/vigas e instalações",
       "page": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "status": "coberto",
-      "notes": "Folgas para remate; auto-ocultar paredes; portas lado/direcção/arco; colunas/vigas; tomadas/água/esgoto; só contextual",
+      "notes": "Acabamentos (tinta/papel/tecto/piso); Tecto visível; folgas para remate; auto-ocultar paredes; portas lado/direcção/arco; colunas/vigas com cor e eixo; tomadas/água/esgoto; só contextual",
       "pageExists": true
     },
     {

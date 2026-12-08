@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-08T11:38:52.613Z
+Generated: 2026-12-08T12:16:30.571Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -88,7 +88,7 @@ Locale: pt-PT
 - Remate Completo: Nome do remate do tipo completo na aplicação PIMO PRO. Completa a caixa para fabrico e apresentação, em conjunto com rodapés e outros acabamentos.
 - Pimo casa: Marca apresentada no cabeçalho, rodapé (© 2026 Pimo casa), página de apresentação, textos de ajuda e no cabeçalho/rodapé do PDF de nesting da aplicação PIMO PRO.
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
-- Sala / Salão: Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão. Serve para apresentar e validar o mobiliário no espaço. Tem presets de forma, Enquadrar sala, folgas para remate, portas com lado/direcção/arco, colunas, vigas e marcadores de instalações. Com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.
+- Sala / Salão: Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão. Serve para apresentar e validar o mobiliário no espaço. Tem presets de forma, acabamentos cosméticos (tinta, papel, tecto e piso), Enquadrar sala, Tecto visível, folgas para remate, portas com lado/direcção/arco, colunas e vigas com cor e orientação, e marcadores de instalações. Com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.
 
 ## Features
 - Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
@@ -108,7 +108,7 @@ Locale: pt-PT
 - Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado («Tradução em breve»); a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
-- Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Sala 3D no Salão: presets, Enquadrar sala, folgas para remate, auto-ocultar paredes à frente da câmara, portas com lado/direcção/arco, colunas e vigas, e marcadores de instalações. Continua só contextual (fora da lista de corte, CNC e PDF).
+- Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Sala 3D no Salão: presets, acabamentos cosméticos (tinta, papel, tecto e piso), Enquadrar sala, folgas para remate, Tecto visível, auto-ocultar paredes, portas com lado/direcção/arco, colunas e vigas com cor e orientação, e marcadores de instalações. Continua só contextual (fora da lista de corte, CNC e PDF).
 - Modo foto [implemented] https://pimo.info/pt-pt/funcionalidades/modo-foto/, Capturas do projeto 3D e Exportar linhas (PNG) com contornos técnicos de painéis, portas e frentes.
 - Remates [implemented] https://pimo.info/pt-pt/funcionalidades/remates/, Acabamentos associados aos módulos, incluindo o tipo Remate Completo. No Salão pode ver a folga até à parede e aplicá-la nos remates existentes.
 
@@ -119,12 +119,12 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (330)
+## UI buttons (338)
 - Cabeçalho: 14 controlos
 - Navegação lateral: 10 controlos
 - Barra superior: 38 controlos
 - Ferramentas 3D: 4 controlos
-- Painéis laterais: 69 controlos
+- Painéis laterais: 77 controlos
 - Menu de contexto: 91 controlos
 - Exportação e gravação: 21 controlos
 - Barra inferior: 22 controlos
@@ -757,7 +757,7 @@ features: configurador-3d
 area: barra-superior
 location: Na barra superior do espaço de trabalho 3D
 action: Abre/fecha o painel Salão de configuração da sala.
-effects: Abre o painel com dimensões, presets, Enquadrar sala, folgas para remate, portas, colunas, vigas e marcadores de instalações.
+effects: Abre o painel com dimensões, presets, acabamentos, Enquadrar sala, folgas para remate, portas, colunas, vigas e marcadores de instalações.
 shortcut: -
 features: sala-e-ambiente, configurador-3d
 
@@ -2468,16 +2468,40 @@ features: sala-e-ambiente, configurador-3d
 ## Button: Coluna
 area: paineis-laterais
 location: No painel Sala (Salão)
-action: Adiciona uma coluna na divisão.
-effects: Marca uma coluna no ambiente 3D para contexto de layout. Não entra na lista de corte nem no PDF técnico.
+action: Adiciona uma coluna na divisão e permite definir a cor.
+effects: Marca uma coluna no ambiente 3D para contexto de layout. A cor é só cosmética. Não entra na lista de corte nem no PDF técnico.
 shortcut: -
 features: sala-e-ambiente
 
 ## Button: Viga
 area: paineis-laterais
 location: No painel Sala (Salão)
-action: Adiciona uma viga na divisão.
-effects: Marca uma viga no ambiente 3D para contexto de layout. Não entra na lista de corte nem no PDF técnico.
+action: Adiciona uma viga na divisão, com orientação e cor.
+effects: Marca uma viga no ambiente 3D para contexto de layout. Pode ir ao longo da largura ou da profundidade. Não entra na lista de corte nem no PDF técnico.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Viga ao longo da largura
+area: paineis-laterais
+location: No painel Sala, obstáculos
+action: Adiciona uma viga ao longo da largura da sala.
+effects: Coloca a viga no sentido da largura. Só cosmética; não afecta fabrico.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Viga ao longo da profundidade
+area: paineis-laterais
+location: No painel Sala, obstáculos
+action: Adiciona uma viga ao longo da profundidade da sala.
+effects: Coloca a viga no sentido da profundidade. Só cosmética; não afecta fabrico.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Cor da coluna/viga
+area: paineis-laterais
+location: No painel Sala, obstáculos
+action: Define a cor da coluna ou viga seleccionada.
+effects: Actualiza a cor no ambiente 3D. Cosmético; não altera lista de corte nem CNC.
 shortcut: -
 features: sala-e-ambiente
 
@@ -2510,6 +2534,46 @@ area: paineis-laterais
 location: No painel Sala, marcadores de instalações
 action: Coloca um marcador de esgoto na divisão.
 effects: Mostra a posição do esgoto no ambiente. Só contextual; não altera fabrico nem exportação.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Tecto visível
+area: paineis-laterais
+location: No painel Sala (Salão)
+action: Mostra ou oculta o tecto da sala.
+effects: O tecto aparece ou desaparece no viewer. Na vista superior o tecto esconde-se automaticamente.
+shortcut: -
+features: sala-e-ambiente, configurador-3d
+
+## Button: Cor da parede
+area: paineis-laterais
+location: No painel Sala, Acabamentos
+action: Escolhe a cor da parede (picker ou presets de tinta e papel).
+effects: Actualiza a cor ou o papel de parede no ambiente 3D. Cosmético; não afecta lista de corte nem CNC.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Cor do tecto
+area: paineis-laterais
+location: No painel Sala, Acabamentos
+action: Escolhe a cor e o acabamento do tecto.
+effects: Actualiza o aspeto do tecto no ambiente 3D. Cosmético; não afecta fabrico.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Cor do piso
+area: paineis-laterais
+location: No painel Sala, Acabamentos
+action: Escolhe a cor e o acabamento do piso (madeira, azulejo, betão, vinil).
+effects: Actualiza o aspeto do piso no ambiente 3D. Cosmético; não afecta fabrico.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Aplicar a todas as paredes
+area: paineis-laterais
+location: No painel Sala, Acabamentos
+action: Aplica o acabamento da parede activa a todas as paredes.
+effects: Replica tinta ou papel de parede a toda a divisão. Cosmético; não afecta fabrico.
 shortcut: -
 features: sala-e-ambiente
 
@@ -4798,7 +4862,7 @@ Serviços do PIMO PRO por área: design 3D, produção, conta, industrial e apre
      PG  Portas e Gavetas  Regras automáticas   
      PRAT  Prateleiras  Altura e lado no DIV   
      DIV  Divisórias e separadores  Vão interno e furos   
-     SALA  Sala e ambiente  Folgas, portas e instalações   
+     SALA  Sala e ambiente  Acabamentos, folgas e tecto   
      REM  Remates  Acabamentos   
      FOTO  Modo foto  Capturas 3D   
  
@@ -5065,7 +5129,7 @@ Em **Definições** (`/definicoes`) ajusta preferências da sua conta e opções
 |---|---|---|
 | Conta / perfil | `/definicoes`, perfil | Preferências pessoais |
 | Projeto | contexto do projeto | Unidades, materiais por defeito |
-| Sala e ambiente | definições de sala na app | Ambiente 3D, presets, folgas e instalações (Salão) |
+| Sala e ambiente | definições de sala na app | Ambiente 3D, presets, acabamentos, folgas e instalações (Salão) |
 | Cabeçalho | ícone de tema / idioma | Tema claro/escuro; idioma desativado («Tradução em breve») |
 
 O detalhe de cada opção aparece na própria interface do PIMO PRO.
@@ -5737,7 +5801,7 @@ Disponível no modelo de projeto. As regras por tipo continuam a ser documentada
 
 ## Sala e ambiente
 URL: https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/
-Configure a sala 3D no PIMO PRO: presets, Enquadrar sala, folgas para remate, portas com lado e arco, colunas, vigas e marcadores de instalações.
+Configure a sala 3D no PIMO PRO: presets, acabamentos cosméticos, tecto, piso, folgas para remate, portas, colunas, vigas e instalações.
 
 # Sala e ambiente
 
@@ -5745,14 +5809,14 @@ A **sala e o ambiente** no PIMO PRO colocam o mobiliário num espaço 3D com par
 
 ## O que faz
 
-Com a sala activa, vê o módulo «dentro» de um ambiente, em vez de flutuar só no vazio do viewport. Pode criar ou ajustar a sala, escolher uma forma rápida, definir dimensões em milímetros e controlar opções de ambiente (luz e aspeto) nas definições e no painel **Salão**.
+Com a sala activa, vê o módulo «dentro» de um ambiente, em vez de flutuar só no vazio do viewport. Pode criar ou ajustar a sala, escolher uma forma rápida, definir dimensões em milímetros, pintar paredes, escolher piso e tecto, e controlar opções de ambiente (luz e aspeto) nas definições e no painel **Salão**.
 
 Isto ajuda a:
 
 - mostrar ao cliente como o móvel ocupa a parede ou o canto;
 - alinhar módulos aos limites da sala quando o **bloqueio** está activo;
 - ver a folga até à parede e aplicá-la nos remates existentes;
-- preparar uma vista mais realista antes de descarregar uma imagem.
+- dar um aspeto mais realista à divisão antes de descarregar uma imagem.
 
 ## Forma da sala e Enquadrar
 
@@ -5765,6 +5829,17 @@ No painel Sala, em **Forma da sala**, há presets:
 
 Com a sala criada, o botão **Enquadrar sala** ajusta a câmara para mostrar toda a divisão (vista isométrica). Os valores numéricos (largura, profundidade, altura, espessura e comprimento de parede) só confirmam ao sair do campo ou com Enter, para a edição ficar estável enquanto escreve.
 
+## Acabamentos (paredes, tecto e piso)
+
+No Salão, o painel **Acabamentos** deixa personalizar o aspeto da divisão, só para apresentação:
+
+- **paredes**: cor livre ou presets de tinta, e papéis de parede leves;
+- **tecto**: acabamentos como branco, cinza ou madeira, com cor ajustável;
+- **piso**: madeira, azulejo, betão ou vinil, com cor ajustável;
+- **Aplicar a todas as paredes** replica o acabamento da parede activa às restantes.
+
+Estes acabamentos são cosméticos: **não afectam** a lista de corte, os ficheiros CNC nem o PDF técnico.
+
 ## Folgas para remate
 
 O Salão mostra a **folga para remate** entre o móvel e a parede (por exemplo, «faltam 23 mm»). Pode **aplicar essa medida** nos remates que já existem no projeto, para o acabamento acompanhar o vão real da divisão.
@@ -5773,7 +5848,7 @@ A sala continua só contextual: esta ajuda de medida **não altera** a lista de 
 
 ## Limites, bloqueio e aberturas
 
-Com o **bloqueio da sala** activo, as caixas respeitam os limites da divisão: não atravessam paredes nem ficam fora ao redimensionar a sala. Enquanto a sala está bloqueada, não altera dimensões, presets nem aberturas até desbloquear.
+Com o **bloqueio da sala** activo, as caixas respeitam os limites da divisão: não atravessam paredes nem ficam fora ao redimensionar a sala. Enquanto a sala está bloqueada, não altera dimensões, presets, acabamentos nem aberturas até desbloquear.
 
 Portas e janelas (incluindo de correr) **não podem ficar maiores do que a parede** onde estão. Ao editar largura ou altura da abertura, o PIMO PRO limita o tamanho à parede hospedeira.
 
@@ -5783,23 +5858,24 @@ Nas portas da sala tem controlo completo de **lado**, **direcção** e **arco** 
 
 No Salão pode marcar elementos da divisão que influenciam o layout:
 
-- **colunas** e **vigas**;
+- **colunas** e **vigas**, com **cor** ajustável;
+- vigas ao longo da **largura** ou da **profundidade** da sala;
 - marcadores de instalações: **tomada**, **interruptor**, **água** e **esgoto**.
 
 Estes elementos servem para apresentar e posicionar o mobiliário com contexto. Continuam fora da lista de corte, dos ficheiros CNC e do PDF técnico.
 
-## Câmara e paredes
+## Câmara, paredes e tecto
 
-A sala pode **ocultar automaticamente as paredes à frente da câmara**, para não tapar o mobiliário enquanto orbitar ou entrar na visita virtual. No menu de **vistas da câmara**, os rótulos estão em português (vista superior, frontal, isométrica, etc.).
+A sala pode **ocultar automaticamente as paredes à frente da câmara**, para não tapar o mobiliário enquanto orbitar ou entrar na visita virtual. Na **vista superior**, o tecto esconde-se para a planta ficar legível. O interruptor **Tecto visível** mostra ou oculta o tecto de verdade nas outras vistas. No menu de **vistas da câmara**, os rótulos estão em português (vista superior, frontal, isométrica, etc.).
 
 ## Onde está no ecrã
 
 - Na **barra superior** do espaço de trabalho 3D, o controlo **Salão** abre ou fecha o painel da sala.
-- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma, enquadra a vista, gere paredes e aberturas, colunas, vigas e marcadores, e usa a **visita virtual** (navegação em 1.ª pessoa).
+- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma, enquadra a vista, gere paredes e aberturas, acabamentos, colunas, vigas e marcadores, e usa a **visita virtual** (navegação em 1.ª pessoa).
 - Opções de ambiente também aparecem nas **definições** da aplicação, quando disponíveis.
 - No **menu de contexto**, pode haver ações ligadas ao encaixe à sala.
 
-A sala não substitui o layout de produção: paredes, ambiente e marcadores **não entram** no Desenho Técnico (PDF) nem mudam a lista de corte ou a exportação CNC.
+A sala não substitui o layout de produção: paredes, ambiente, acabamentos e marcadores **não entram** no Desenho Técnico (PDF) nem mudam a lista de corte ou a exportação CNC.
 
 ## Para que serve
 
@@ -5810,10 +5886,11 @@ Fluxo típico:
 1. Desenhe e posicione os módulos.
 2. Abra o Salão, escolha um preset de forma ou ajuste as dimensões.
 3. Confirme os valores ao sair dos campos; use **Enquadrar sala** se precisar de ver o conjunto.
-4. Veja a folga para remate e, se fizer sentido, aplique-a nos remates existentes.
-5. Ajuste portas (lado, direcção, arco), colunas, vigas ou marcadores de instalações se a divisão o pedir.
-6. Active o bloqueio se quiser manter as caixas dentro dos limites.
-7. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
+4. Ajuste acabamentos de paredes, tecto e piso se quiser um aspeto mais próximo da divisão real.
+5. Veja a folga para remate e, se fizer sentido, aplique-a nos remates existentes.
+6. Ajuste portas (lado, direcção, arco), colunas, vigas ou marcadores de instalações se a divisão o pedir.
+7. Active o bloqueio se quiser manter as caixas dentro dos limites.
+8. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
 
 ## O que acontece a seguir
 
@@ -5827,13 +5904,15 @@ Depois de configurar a sala, pode:
 
 - Trate a sala como cenário de apresentação, não como peça de fabrico.
 - Se a vista parece «apertada», use **Enquadrar sala** ou ajuste as dimensões antes de culpar o módulo.
-- Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas ou aberturas.
+- Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas, acabamentos ou aberturas.
+- Na vista superior, o tecto some sozinho; use **Tecto visível** nas outras vistas se precisar de o esconder ou mostrar.
 - Use a folga mostrada no Salão para alinhar remates ao vão; confirme depois no fluxo de remates se a peça de fabrico está correcta.
 - Para medidas de montagem oficiais, use cotas no viewport ou o Desenho Técnico, não só a escala visual da sala.
 
 ## Erros comuns
 
 - Esperar cotas de paredes, colunas ou tomadas no Desenho Técnico: o ambiente arquitectónico é excluído de propósito.
+- Pensar que pintar paredes ou escolher piso já altera a lista de corte ou o CNC: os acabamentos da sala são só cosméticos.
 - Pensar que aplicar a folga no Salão já altera a lista de corte ou o CNC: a sala é só contexto; a produção segue o fluxo normal.
 - Tentar pôr uma porta ou janela maior do que a parede: o tamanho fica limitado à parede.
 - Ligar o modo foto sem ter a sala ou a iluminação mínimas: a captura fica pobre.

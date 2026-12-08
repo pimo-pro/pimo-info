@@ -1,7 +1,15 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-12-08T11:38:53.010Z",
+  "fetchedAt": "2026-12-08T12:16:31.047Z",
   "entries": [
+    {
+      "version": "2026-12-08c",
+      "title": "Salão: acabamentos cosméticos e Tecto visível",
+      "description": "No Salão pode pintar paredes (cor e presets), aplicar papéis de parede leves e escolher acabamento do tecto e do piso (madeira, azulejo, betão, vinil). Vigas e colunas têm cor e as vigas podem ir ao longo da largura ou da profundidade. O tecto esconde-se na vista superior e o interruptor «Tecto visível» passa a funcionar de verdade. Tudo cosmético, sem afectar a lista de corte nem o CNC",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "type": "feature",
+      "author": "Equipa PIMO"
+    },
     {
       "version": "2026-12-08b",
       "title": "Salão: folgas para remate, portas e instalações",

@@ -187,7 +187,7 @@ export const features = [
     id: "sala-e-ambiente",
     name: "Sala e ambiente",
     summary:
-      "Sala 3D no Salão: presets, Enquadrar sala, folgas para remate, auto-ocultar paredes à frente da câmara, portas com lado/direcção/arco, colunas e vigas, e marcadores de instalações. Continua só contextual (fora da lista de corte, CNC e PDF).",
+      "Sala 3D no Salão: presets, acabamentos cosméticos (tinta, papel, tecto e piso), Enquadrar sala, folgas para remate, Tecto visível, auto-ocultar paredes, portas com lado/direcção/arco, colunas e vigas com cor e orientação, e marcadores de instalações. Continua só contextual (fora da lista de corte, CNC e PDF).",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/sala-e-ambiente/",
     tags: ["sala", "ambiente"],

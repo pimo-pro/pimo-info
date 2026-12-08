@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:38:52.611Z",
+  "generatedAt": "2026-12-08T12:16:30.568Z",
   "areas": [
     {
       "id": "header",
@@ -62,7 +62,7 @@
       "name": "Atalhos de teclado"
     }
   ],
-  "count": 330,
+  "count": 338,
   "items": [
     {
       "id": "kbd-history-h",
@@ -967,7 +967,7 @@
       "area": "barra-superior",
       "location": "Na barra superior do espaço de trabalho 3D",
       "action": "Abre/fecha o painel Salão de configuração da sala.",
-      "effects": "Abre o painel com dimensões, presets, Enquadrar sala, folgas para remate, portas, colunas, vigas e marcadores de instalações.",
+      "effects": "Abre o painel com dimensões, presets, acabamentos, Enquadrar sala, folgas para remate, portas, colunas, vigas e marcadores de instalações.",
       "featureIds": [
         "sala-e-ambiente",
         "configurador-3d"
@@ -4014,8 +4014,8 @@
       "shortcut": null,
       "area": "paineis-laterais",
       "location": "No painel Sala (Salão)",
-      "action": "Adiciona uma coluna na divisão.",
-      "effects": "Marca uma coluna no ambiente 3D para contexto de layout. Não entra na lista de corte nem no PDF técnico.",
+      "action": "Adiciona uma coluna na divisão e permite definir a cor.",
+      "effects": "Marca uma coluna no ambiente 3D para contexto de layout. A cor é só cosmética. Não entra na lista de corte nem no PDF técnico.",
       "featureIds": [
         "sala-e-ambiente"
       ]
@@ -4028,8 +4028,50 @@
       "shortcut": null,
       "area": "paineis-laterais",
       "location": "No painel Sala (Salão)",
-      "action": "Adiciona uma viga na divisão.",
-      "effects": "Marca uma viga no ambiente 3D para contexto de layout. Não entra na lista de corte nem no PDF técnico.",
+      "action": "Adiciona uma viga na divisão, com orientação e cor.",
+      "effects": "Marca uma viga no ambiente 3D para contexto de layout. Pode ir ao longo da largura ou da profundidade. Não entra na lista de corte nem no PDF técnico.",
+      "featureIds": [
+        "sala-e-ambiente"
+      ]
+    },
+    {
+      "id": "sala-viga-x",
+      "label": "Viga ao longo da largura",
+      "iconName": "room",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "No painel Sala, obstáculos",
+      "action": "Adiciona uma viga ao longo da largura da sala.",
+      "effects": "Coloca a viga no sentido da largura. Só cosmética; não afecta fabrico.",
+      "featureIds": [
+        "sala-e-ambiente"
+      ]
+    },
+    {
+      "id": "sala-viga-z",
+      "label": "Viga ao longo da profundidade",
+      "iconName": "room",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "No painel Sala, obstáculos",
+      "action": "Adiciona uma viga ao longo da profundidade da sala.",
+      "effects": "Coloca a viga no sentido da profundidade. Só cosmética; não afecta fabrico.",
+      "featureIds": [
+        "sala-e-ambiente"
+      ]
+    },
+    {
+      "id": "sala-obstaculo-cor",
+      "label": "Cor da coluna/viga",
+      "iconName": "room",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "No painel Sala, obstáculos",
+      "action": "Define a cor da coluna ou viga seleccionada.",
+      "effects": "Actualiza a cor no ambiente 3D. Cosmético; não altera lista de corte nem CNC.",
       "featureIds": [
         "sala-e-ambiente"
       ]
@@ -4086,6 +4128,77 @@
       "location": "No painel Sala, marcadores de instalações",
       "action": "Coloca um marcador de esgoto na divisão.",
       "effects": "Mostra a posição do esgoto no ambiente. Só contextual; não altera fabrico nem exportação.",
+      "featureIds": [
+        "sala-e-ambiente"
+      ]
+    },
+    {
+      "id": "sala-tecto-visivel",
+      "label": "Tecto visível",
+      "iconName": "room",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "No painel Sala (Salão)",
+      "action": "Mostra ou oculta o tecto da sala.",
+      "effects": "O tecto aparece ou desaparece no viewer. Na vista superior o tecto esconde-se automaticamente.",
+      "featureIds": [
+        "sala-e-ambiente",
+        "configurador-3d"
+      ]
+    },
+    {
+      "id": "sala-finish-wall-color",
+      "label": "Cor da parede",
+      "iconName": "room",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "No painel Sala, Acabamentos",
+      "action": "Escolhe a cor da parede (picker ou presets de tinta e papel).",
+      "effects": "Actualiza a cor ou o papel de parede no ambiente 3D. Cosmético; não afecta lista de corte nem CNC.",
+      "featureIds": [
+        "sala-e-ambiente"
+      ]
+    },
+    {
+      "id": "sala-finish-ceiling-color",
+      "label": "Cor do tecto",
+      "iconName": "room",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "No painel Sala, Acabamentos",
+      "action": "Escolhe a cor e o acabamento do tecto.",
+      "effects": "Actualiza o aspeto do tecto no ambiente 3D. Cosmético; não afecta fabrico.",
+      "featureIds": [
+        "sala-e-ambiente"
+      ]
+    },
+    {
+      "id": "sala-finish-floor-color",
+      "label": "Cor do piso",
+      "iconName": "room",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "No painel Sala, Acabamentos",
+      "action": "Escolhe a cor e o acabamento do piso (madeira, azulejo, betão, vinil).",
+      "effects": "Actualiza o aspeto do piso no ambiente 3D. Cosmético; não afecta fabrico.",
+      "featureIds": [
+        "sala-e-ambiente"
+      ]
+    },
+    {
+      "id": "sala-finish-walls-all",
+      "label": "Aplicar a todas as paredes",
+      "iconName": "room",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "No painel Sala, Acabamentos",
+      "action": "Aplica o acabamento da parede activa a todas as paredes.",
+      "effects": "Replica tinta ou papel de parede a toda a divisão. Cosmético; não afecta fabrico.",
       "featureIds": [
         "sala-e-ambiente"
       ]

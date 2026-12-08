@@ -1,6 +1,6 @@
 ---
 title: Sala e ambiente
-description: "Configure a sala 3D no PIMO PRO: presets, Enquadrar sala, folgas para remate, portas com lado e arco, colunas, vigas e marcadores de instalações."
+description: "Configure a sala 3D no PIMO PRO: presets, acabamentos cosméticos, tecto, piso, folgas para remate, portas, colunas, vigas e instalações."
 category: funcionalidade
 tags:
   - sala
@@ -22,14 +22,14 @@ A **sala e o ambiente** no PIMO PRO colocam o mobiliário num espaço 3D com par
 
 ## O que faz
 
-Com a sala activa, vê o módulo «dentro» de um ambiente, em vez de flutuar só no vazio do viewport. Pode criar ou ajustar a sala, escolher uma forma rápida, definir dimensões em milímetros e controlar opções de ambiente (luz e aspeto) nas definições e no painel **Salão**.
+Com a sala activa, vê o módulo «dentro» de um ambiente, em vez de flutuar só no vazio do viewport. Pode criar ou ajustar a sala, escolher uma forma rápida, definir dimensões em milímetros, pintar paredes, escolher piso e tecto, e controlar opções de ambiente (luz e aspeto) nas definições e no painel **Salão**.
 
 Isto ajuda a:
 
 - mostrar ao cliente como o móvel ocupa a parede ou o canto;
 - alinhar módulos aos limites da sala quando o **bloqueio** está activo;
 - ver a folga até à parede e aplicá-la nos remates existentes;
-- preparar uma vista mais realista antes de descarregar uma imagem.
+- dar um aspeto mais realista à divisão antes de descarregar uma imagem.
 
 ## Forma da sala e Enquadrar
 
@@ -42,6 +42,17 @@ No painel Sala, em **Forma da sala**, há presets:
 
 Com a sala criada, o botão **Enquadrar sala** ajusta a câmara para mostrar toda a divisão (vista isométrica). Os valores numéricos (largura, profundidade, altura, espessura e comprimento de parede) só confirmam ao sair do campo ou com Enter, para a edição ficar estável enquanto escreve.
 
+## Acabamentos (paredes, tecto e piso)
+
+No Salão, o painel **Acabamentos** deixa personalizar o aspeto da divisão, só para apresentação:
+
+- **paredes**: cor livre ou presets de tinta, e papéis de parede leves;
+- **tecto**: acabamentos como branco, cinza ou madeira, com cor ajustável;
+- **piso**: madeira, azulejo, betão ou vinil, com cor ajustável;
+- **Aplicar a todas as paredes** replica o acabamento da parede activa às restantes.
+
+Estes acabamentos são cosméticos: **não afectam** a lista de corte, os ficheiros CNC nem o PDF técnico.
+
 ## Folgas para remate
 
 O Salão mostra a **folga para remate** entre o móvel e a parede (por exemplo, «faltam 23 mm»). Pode **aplicar essa medida** nos remates que já existem no projeto, para o acabamento acompanhar o vão real da divisão.
@@ -50,7 +61,7 @@ A sala continua só contextual: esta ajuda de medida **não altera** a lista de 
 
 ## Limites, bloqueio e aberturas
 
-Com o **bloqueio da sala** activo, as caixas respeitam os limites da divisão: não atravessam paredes nem ficam fora ao redimensionar a sala. Enquanto a sala está bloqueada, não altera dimensões, presets nem aberturas até desbloquear.
+Com o **bloqueio da sala** activo, as caixas respeitam os limites da divisão: não atravessam paredes nem ficam fora ao redimensionar a sala. Enquanto a sala está bloqueada, não altera dimensões, presets, acabamentos nem aberturas até desbloquear.
 
 Portas e janelas (incluindo de correr) **não podem ficar maiores do que a parede** onde estão. Ao editar largura ou altura da abertura, o PIMO PRO limita o tamanho à parede hospedeira.
 
@@ -60,23 +71,24 @@ Nas portas da sala tem controlo completo de **lado**, **direcção** e **arco** 
 
 No Salão pode marcar elementos da divisão que influenciam o layout:
 
-- **colunas** e **vigas**;
+- **colunas** e **vigas**, com **cor** ajustável;
+- vigas ao longo da **largura** ou da **profundidade** da sala;
 - marcadores de instalações: **tomada**, **interruptor**, **água** e **esgoto**.
 
 Estes elementos servem para apresentar e posicionar o mobiliário com contexto. Continuam fora da lista de corte, dos ficheiros CNC e do PDF técnico.
 
-## Câmara e paredes
+## Câmara, paredes e tecto
 
-A sala pode **ocultar automaticamente as paredes à frente da câmara**, para não tapar o mobiliário enquanto orbitar ou entrar na visita virtual. No menu de **vistas da câmara**, os rótulos estão em português (vista superior, frontal, isométrica, etc.).
+A sala pode **ocultar automaticamente as paredes à frente da câmara**, para não tapar o mobiliário enquanto orbitar ou entrar na visita virtual. Na **vista superior**, o tecto esconde-se para a planta ficar legível. O interruptor **Tecto visível** mostra ou oculta o tecto de verdade nas outras vistas. No menu de **vistas da câmara**, os rótulos estão em português (vista superior, frontal, isométrica, etc.).
 
 ## Onde está no ecrã
 
 - Na **barra superior** do espaço de trabalho 3D, o controlo **Salão** abre ou fecha o painel da sala.
-- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma, enquadra a vista, gere paredes e aberturas, colunas, vigas e marcadores, e usa a **visita virtual** (navegação em 1.ª pessoa).
+- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma, enquadra a vista, gere paredes e aberturas, acabamentos, colunas, vigas e marcadores, e usa a **visita virtual** (navegação em 1.ª pessoa).
 - Opções de ambiente também aparecem nas **definições** da aplicação, quando disponíveis.
 - No **menu de contexto**, pode haver ações ligadas ao encaixe à sala.
 
-A sala não substitui o layout de produção: paredes, ambiente e marcadores **não entram** no Desenho Técnico (PDF) nem mudam a lista de corte ou a exportação CNC.
+A sala não substitui o layout de produção: paredes, ambiente, acabamentos e marcadores **não entram** no Desenho Técnico (PDF) nem mudam a lista de corte ou a exportação CNC.
 
 ## Para que serve
 
@@ -87,10 +99,11 @@ Fluxo típico:
 1. Desenhe e posicione os módulos.
 2. Abra o Salão, escolha um preset de forma ou ajuste as dimensões.
 3. Confirme os valores ao sair dos campos; use **Enquadrar sala** se precisar de ver o conjunto.
-4. Veja a folga para remate e, se fizer sentido, aplique-a nos remates existentes.
-5. Ajuste portas (lado, direcção, arco), colunas, vigas ou marcadores de instalações se a divisão o pedir.
-6. Active o bloqueio se quiser manter as caixas dentro dos limites.
-7. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
+4. Ajuste acabamentos de paredes, tecto e piso se quiser um aspeto mais próximo da divisão real.
+5. Veja a folga para remate e, se fizer sentido, aplique-a nos remates existentes.
+6. Ajuste portas (lado, direcção, arco), colunas, vigas ou marcadores de instalações se a divisão o pedir.
+7. Active o bloqueio se quiser manter as caixas dentro dos limites.
+8. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
 
 ## O que acontece a seguir
 
@@ -104,13 +117,15 @@ Depois de configurar a sala, pode:
 
 - Trate a sala como cenário de apresentação, não como peça de fabrico.
 - Se a vista parece «apertada», use **Enquadrar sala** ou ajuste as dimensões antes de culpar o módulo.
-- Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas ou aberturas.
+- Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas, acabamentos ou aberturas.
+- Na vista superior, o tecto some sozinho; use **Tecto visível** nas outras vistas se precisar de o esconder ou mostrar.
 - Use a folga mostrada no Salão para alinhar remates ao vão; confirme depois no fluxo de remates se a peça de fabrico está correcta.
 - Para medidas de montagem oficiais, use cotas no viewport ou o Desenho Técnico, não só a escala visual da sala.
 
 ## Erros comuns
 
 - Esperar cotas de paredes, colunas ou tomadas no Desenho Técnico: o ambiente arquitectónico é excluído de propósito.
+- Pensar que pintar paredes ou escolher piso já altera a lista de corte ou o CNC: os acabamentos da sala são só cosméticos.
 - Pensar que aplicar a folga no Salão já altera a lista de corte ou o CNC: a sala é só contexto; a produção segue o fluxo normal.
 - Tentar pôr uma porta ou janela maior do que a parede: o tamanho fica limitado à parede.
 - Ligar o modo foto sem ter a sala ou a iluminação mínimas: a captura fica pobre.
