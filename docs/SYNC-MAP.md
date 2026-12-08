@@ -230,9 +230,9 @@ Sala / Salão no editor 3D (rota `/`, painel Sala). Só o que o utilizador final
 | Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
 | Cobertura | `domain-room` em `scripts/generate-coverage.cjs` |
 
-**Adicionado / alterado:** actualizar presets de forma (Retangular, Aberta, Em L, Em U), botão **Enquadrar sala**, confirmação de medidas ao sair do campo, limites das caixas com bloqueio activo, aberturas limitadas à parede, **acabamentos cosméticos** (tinta/papel nas paredes, tecto e piso: madeira, azulejo, betão, vinil), interruptor **Tecto visível** (e tecto oculto na vista superior), **folgas para remate** (mostrar e aplicar medida), auto-ocultar paredes à frente da câmara, controlo completo de portas (lado, direcção, arco), colunas/vigas com cor e orientação (largura/profundidade), marcadores de instalações (tomada, interruptor, água, esgoto), e a nota de que a sala é só contextual (fora de lista de corte, CNC e PDF); regenerar artefactos.  
+**Adicionado / alterado:** actualizar formas em **cartões com diagrama** (Retangular, Aberta, Em L, Em U), **cutaway opaco** (paredes e tecto entre câmara e interior, qualquer ângulo; já não translúcidas), lista de paredes e aberturas com **cotas** e selecção clara, botão **Enquadrar sala**, confirmação de medidas ao sair do campo, limites das caixas com bloqueio activo, aberturas limitadas à parede, **acabamentos cosméticos**, interruptor **Tecto visível**, **folgas para remate**, portas (lado, direcção, arco), colunas/vigas, marcadores de instalações, e a nota de que a sala é só contextual; regenerar artefactos.  
 **Removido:** marcar na página se o painel ou um preset deixar de existir; actualizar botões e cobertura.  
-**Ignorar:** detalhe interno do motor de sala, footprints AABB, caminhos de código, painéis de administração.
+**Ignorar:** detalhe interno do motor de sala, footprints AABB, inventário interno de botões (£N / btnids), caminhos de código, painéis de administração.
 
 ---
 

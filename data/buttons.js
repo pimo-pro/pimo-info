@@ -987,7 +987,7 @@ export const buttons = [
     "area": "barra-superior",
     "location": "Na barra superior do espaço de trabalho 3D",
     "action": "Abre/fecha o painel Salão de configuração da sala.",
-    "effects": "Abre o painel com dimensões, presets, acabamentos, Enquadrar sala, folgas para remate, portas, colunas, vigas e marcadores de instalações.",
+    "effects": "Abre o painel com formas em cartões com diagrama, cutaway opaco, cotas nas paredes e aberturas, acabamentos, Enquadrar sala, folgas, portas, colunas, vigas e marcadores.",
     "featureIds": [
       "sala-e-ambiente",
       "configurador-3d"
@@ -3372,9 +3372,9 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala, Forma da sala",
+    "location": "No painel Sala, Forma da sala (cartão com diagrama)",
     "action": "Aplica a planta retangular da sala (quatro paredes).",
-    "effects": "Substitui a forma actual pelo preset Retangular. Indisponível com a sala bloqueada.",
+    "effects": "Substitui a forma actual pelo cartão Retangular. Indisponível com a sala bloqueada.",
     "featureIds": [
       "sala-e-ambiente"
     ]
@@ -3386,7 +3386,7 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala, Forma da sala",
+    "location": "No painel Sala, Forma da sala (cartão com diagrama)",
     "action": "Aplica a planta aberta (sem parede norte).",
     "effects": "Deixa a frente da sala aberta. Indisponível com a sala bloqueada.",
     "featureIds": [
@@ -3400,7 +3400,7 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala, Forma da sala",
+    "location": "No painel Sala, Forma da sala (cartão com diagrama)",
     "action": "Aplica a planta em L com paredes e zona.",
     "effects": "Cria uma divisão em L. Indisponível com a sala bloqueada.",
     "featureIds": [
@@ -3414,9 +3414,23 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala, Forma da sala",
+    "location": "No painel Sala, Forma da sala (cartão com diagrama)",
     "action": "Aplica a planta em U com paredes e zona.",
     "effects": "Cria uma divisão em U. Indisponível com a sala bloqueada.",
+    "featureIds": [
+      "sala-e-ambiente"
+    ]
+  },
+  {
+    "id": "sala-lista-paredes-aberturas",
+    "label": "Lista de paredes e aberturas",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala (Salão)",
+    "action": "Mostra paredes e aberturas com cotas e selecção clara.",
+    "effects": "Facilita identificar cada parede ou abertura e ver as medidas no Salão.",
     "featureIds": [
       "sala-e-ambiente"
     ]
@@ -4013,14 +4027,14 @@ export const buttons = [
   },
   {
     "id": "sala-auto-ocultar-paredes",
-    "label": "Ocultar paredes à frente",
+    "label": "Cutaway da sala",
     "iconName": "room",
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
     "location": "No painel Sala (Salão) e vistas da câmara",
-    "action": "Oculta automaticamente as paredes que ficam à frente da câmara.",
-    "effects": "As paredes da frente deixam de tapar o mobiliário enquanto orbitar ou na visita virtual.",
+    "action": "Esconde por completo paredes e tecto entre a câmara e o interior.",
+    "effects": "Já não ficam translúcidas: ocultam-se de todo, em qualquer ângulo, para o mobiliário não ficar tapado.",
     "featureIds": [
       "sala-e-ambiente",
       "configurador-3d"

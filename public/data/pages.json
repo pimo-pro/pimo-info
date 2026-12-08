@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:16:30.570Z",
+  "generatedAt": "2026-12-08T14:04:57.726Z",
   "items": [
     {
       "path": "/",
@@ -1435,7 +1435,7 @@
       "path": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "file": "pages/pt-pt/funcionalidades/sala-e-ambiente.mdx",
       "title": "Sala e ambiente",
-      "description": "Configure a sala 3D no PIMO PRO: presets, acabamentos cosméticos, tecto, piso, folgas para remate, portas, colunas, vigas e instalações.",
+      "description": "Configure a sala 3D no PIMO PRO: cutaway opaco, formas com diagrama, cotas nas paredes, acabamentos, folgas, portas e instalações.",
       "author": "",
       "category": "funcionalidade",
       "tags": [

@@ -335,7 +335,7 @@ export const glossaryTerms = [
     term: "Sala / Salão",
     aliases: ["sala", "salão", "ambiente 3D", "painel Sala"],
     definition:
-      "Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão. Serve para apresentar e validar o mobiliário no espaço. Tem presets de forma, acabamentos cosméticos (tinta, papel, tecto e piso), Enquadrar sala, Tecto visível, folgas para remate, portas com lado/direcção/arco, colunas e vigas com cor e orientação, e marcadores de instalações. Com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.",
+      "Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão. Serve para apresentar e validar o mobiliário no espaço. Tem formas em cartões com diagrama (Retangular, Aberta, Em L, Em U), cutaway que esconde por completo paredes e tecto entre a câmara e o interior, lista de paredes e aberturas com cotas, acabamentos cosméticos, Enquadrar sala, Tecto visível, folgas para remate, portas, colunas, vigas e marcadores. Com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.",
     status: "implemented",
     relatedPaths: [
       "/pt-pt/funcionalidades/sala-e-ambiente/",

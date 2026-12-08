@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-08d",
+    title: "Salão: cutaway opaco, formas com diagrama e cotas",
+    description:
+      "O cutaway da sala esconde por completo (já não translúcidas) as paredes e o tecto entre a câmara e o interior, em qualquer ângulo. As formas Retangular, Aberta, Em L e Em U passam a cartões visuais com diagrama. A lista de paredes e aberturas mostra cotas e selecção mais clara.",
+    publishedAt: "2026-12-08T16:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-08c",
     title: "Salão: acabamentos cosméticos e Tecto visível",
     description:

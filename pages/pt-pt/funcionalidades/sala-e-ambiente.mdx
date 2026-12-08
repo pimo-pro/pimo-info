@@ -1,6 +1,6 @@
 ---
 title: Sala e ambiente
-description: "Configure a sala 3D no PIMO PRO: presets, acabamentos cosméticos, tecto, piso, folgas para remate, portas, colunas, vigas e instalações."
+description: "Configure a sala 3D no PIMO PRO: cutaway opaco, formas com diagrama, cotas nas paredes, acabamentos, folgas, portas e instalações."
 category: funcionalidade
 tags:
   - sala
@@ -33,14 +33,20 @@ Isto ajuda a:
 
 ## Forma da sala e Enquadrar
 
-No painel Sala, em **Forma da sala**, há presets:
+No painel Sala, em **Forma da sala**, as opções passam a **cartões visuais com diagrama**:
 
 - **Retangular** (quatro paredes);
 - **Aberta** (sem parede norte, frente aberta);
 - **Em L**;
 - **Em U**.
 
+Assim escolhe a planta com um esquema claro, em vez de só um rótulo.
+
 Com a sala criada, o botão **Enquadrar sala** ajusta a câmara para mostrar toda a divisão (vista isométrica). Os valores numéricos (largura, profundidade, altura, espessura e comprimento de parede) só confirmam ao sair do campo ou com Enter, para a edição ficar estável enquanto escreve.
+
+## Paredes, aberturas e cotas
+
+A lista de **paredes e aberturas** no Salão mostra **cotas** e uma **selecção mais clara**, para identificar cada parede ou abertura e ver as medidas sem confusão.
 
 ## Acabamentos (paredes, tecto e piso)
 
@@ -77,14 +83,16 @@ No Salão pode marcar elementos da divisão que influenciam o layout:
 
 Estes elementos servem para apresentar e posicionar o mobiliário com contexto. Continuam fora da lista de corte, dos ficheiros CNC e do PDF técnico.
 
-## Câmara, paredes e tecto
+## Câmara, paredes e tecto (cutaway)
 
-A sala pode **ocultar automaticamente as paredes à frente da câmara**, para não tapar o mobiliário enquanto orbitar ou entrar na visita virtual. Na **vista superior**, o tecto esconde-se para a planta ficar legível. O interruptor **Tecto visível** mostra ou oculta o tecto de verdade nas outras vistas. No menu de **vistas da câmara**, os rótulos estão em português (vista superior, frontal, isométrica, etc.).
+O **cutaway** da sala **esconde por completo** (já não translúcidas) as **paredes e o tecto** que ficam entre a câmara e o interior, em **qualquer ângulo**. Assim o mobiliário deixa de ficar tapado enquanto orbitar ou na visita virtual.
+
+Na **vista superior**, o tecto esconde-se para a planta ficar legível. O interruptor **Tecto visível** mostra ou oculta o tecto de verdade nas outras vistas. No menu de **vistas da câmara**, os rótulos estão em português (vista superior, frontal, isométrica, etc.).
 
 ## Onde está no ecrã
 
 - Na **barra superior** do espaço de trabalho 3D, o controlo **Salão** abre ou fecha o painel da sala.
-- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma, enquadra a vista, gere paredes e aberturas, acabamentos, colunas, vigas e marcadores, e usa a **visita virtual** (navegação em 1.ª pessoa).
+- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma nos cartões com diagrama, enquadra a vista, gere paredes e aberturas (com cotas e selecção clara), acabamentos, colunas, vigas e marcadores, e usa a **visita virtual** (navegação em 1.ª pessoa).
 - Opções de ambiente também aparecem nas **definições** da aplicação, quando disponíveis.
 - No **menu de contexto**, pode haver ações ligadas ao encaixe à sala.
 
@@ -97,8 +105,8 @@ Use a sala quando o objetivo é **apresentar** ou **validar espacialmente**. Use
 Fluxo típico:
 
 1. Desenhe e posicione os módulos.
-2. Abra o Salão, escolha um preset de forma ou ajuste as dimensões.
-3. Confirme os valores ao sair dos campos; use **Enquadrar sala** se precisar de ver o conjunto.
+2. Abra o Salão, escolha a forma nos cartões com diagrama ou ajuste as dimensões.
+3. Confirme os valores ao sair dos campos; use a lista de paredes e aberturas (com cotas) e **Enquadrar sala** se precisar de ver o conjunto.
 4. Ajuste acabamentos de paredes, tecto e piso se quiser um aspeto mais próximo da divisão real.
 5. Veja a folga para remate e, se fizer sentido, aplique-a nos remates existentes.
 6. Ajuste portas (lado, direcção, arco), colunas, vigas ou marcadores de instalações se a divisão o pedir.
@@ -119,6 +127,7 @@ Depois de configurar a sala, pode:
 - Se a vista parece «apertada», use **Enquadrar sala** ou ajuste as dimensões antes de culpar o módulo.
 - Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas, acabamentos ou aberturas.
 - Na vista superior, o tecto some sozinho; use **Tecto visível** nas outras vistas se precisar de o esconder ou mostrar.
+- Com cutaway activo, paredes e tecto entre a câmara e o interior ficam totalmente ocultos (não translúcidos), em qualquer ângulo.
 - Use a folga mostrada no Salão para alinhar remates ao vão; confirme depois no fluxo de remates se a peça de fabrico está correcta.
 - Para medidas de montagem oficiais, use cotas no viewport ou o Desenho Técnico, não só a escala visual da sala.
 
