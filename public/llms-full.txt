@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-08T14:04:57.729Z
+Generated: 2026-12-08T18:16:54.698Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -88,7 +88,7 @@ Locale: pt-PT
 - Remate Completo: Nome do remate do tipo completo na aplicação PIMO PRO. Completa a caixa para fabrico e apresentação, em conjunto com rodapés e outros acabamentos.
 - Pimo casa: Marca apresentada no cabeçalho, rodapé (© 2026 Pimo casa), página de apresentação, textos de ajuda e no cabeçalho/rodapé do PDF de nesting da aplicação PIMO PRO.
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
-- Sala / Salão: Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão. Serve para apresentar e validar o mobiliário no espaço. Tem formas em cartões com diagrama (Retangular, Aberta, Em L, Em U), cutaway que esconde por completo paredes e tecto entre a câmara e o interior, lista de paredes e aberturas com cotas, acabamentos cosméticos, Enquadrar sala, Tecto visível, folgas para remate, portas, colunas, vigas e marcadores. Com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.
+- Sala / Salão: Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão na barra de ícones à esquerda. Serve para apresentar e validar o mobiliário no espaço. As formas (Retangular, Aberta, Em L, Em U) são um contorno fechado com cantos em mitre; piso e tecto seguem o mesmo contorno. As medidas aparecem no PIMO Info HUD (canto inferior esquerdo), só com o cartão aberto; o rótulo 3D da zona já não existe. Tem cutaway opaco, cotas nas paredes, acabamentos cosméticos, Enquadrar sala, Tecto visível, folgas, portas, colunas, vigas e marcadores. Com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.
 
 ## Features
 - Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
@@ -108,7 +108,7 @@ Locale: pt-PT
 - Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado («Tradução em breve»); a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
-- Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Sala 3D no Salão: cutaway opaco de paredes e tecto, formas em cartões com diagrama, lista de paredes e aberturas com cotas, acabamentos cosméticos, Enquadrar sala, folgas para remate, Tecto visível, portas, colunas, vigas e instalações. Continua só contextual (fora da lista de corte, CNC e PDF).
+- Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Sala 3D no Salão: contorno fechado com cantos em mitre, PIMO Info HUD com medidas (sem rótulo 3D da zona), atalho na barra de ícones à esquerda, cutaway opaco, formas em cartões compactos, cotas nas paredes, acabamentos cosméticos, Enquadrar sala, folgas, portas, colunas, vigas e instalações. Continua só contextual (fora da lista de corte, CNC e PDF).
 - Modo foto [implemented] https://pimo.info/pt-pt/funcionalidades/modo-foto/, Capturas do projeto 3D e Exportar linhas (PNG) com contornos técnicos de painéis, portas e frentes.
 - Remates [implemented] https://pimo.info/pt-pt/funcionalidades/remates/, Acabamentos associados aos módulos, incluindo o tipo Remate Completo. No Salão pode ver a folga até à parede e aplicá-la nos remates existentes.
 
@@ -119,12 +119,12 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (339)
+## UI buttons (341)
 - Cabeçalho: 14 controlos
-- Navegação lateral: 10 controlos
-- Barra superior: 38 controlos
+- Navegação lateral: 11 controlos
+- Barra superior: 37 controlos
 - Ferramentas 3D: 4 controlos
-- Painéis laterais: 78 controlos
+- Painéis laterais: 80 controlos
 - Menu de contexto: 91 controlos
 - Exportação e gravação: 21 controlos
 - Barra inferior: 22 controlos
@@ -754,10 +754,10 @@ shortcut: -
 features: configurador-3d
 
 ## Button: Salão, configurar sala
-area: barra-superior
-location: Na barra superior do espaço de trabalho 3D
-action: Abre/fecha o painel Salão de configuração da sala.
-effects: Abre o painel com formas em cartões com diagrama, cutaway opaco, cotas nas paredes e aberturas, acabamentos, Enquadrar sala, folgas, portas, colunas, vigas e marcadores.
+area: navegacao-lateral
+location: Na barra de ícones à esquerda do espaço de trabalho 3D
+action: Abre/fecha o cartão Salão de configuração da sala.
+effects: Abre o cartão limpo (ajuda com ?, fechar com ×) com formas em cartões compactos, contorno fechado com cantos em mitre, PIMO Info HUD com medidas, cutaway opaco, cotas, acabamentos, Enquadrar sala, folgas, portas, colunas, vigas e marcadores.
 shortcut: -
 features: sala-e-ambiente, configurador-3d
 
@@ -2083,15 +2083,15 @@ features: configurador-3d
 
 ## Button: Aplicar dimensões
 area: paineis-laterais
-location: No painel Sala (Salão)
-action: Aplica as dimensões da sala. Os valores numéricos confirmam ao sair do campo ou com Enter.
-effects: Actualiza a divisão em milímetros. Com bloqueio activo, a acção fica desactivada até desbloquear.
+location: No cartão Salão
+action: Aplica as dimensões da sala. Os valores numéricos confirmam ao sair do campo ou com Enter. As medidas também aparecem no PIMO Info HUD.
+effects: Actualiza a divisão em milímetros (contorno fechado). Com bloqueio activo, a acção fica desactivada até desbloquear.
 shortcut: -
 features: sala-e-ambiente, configurador-3d
 
 ## Button: Enquadrar sala
 area: paineis-laterais
-location: No painel Sala (Salão), com a sala criada
+location: No cartão Salão, com a sala criada
 action: Enquadra a câmara para mostrar toda a sala.
 effects: Passa a vista isométrica e mostra a divisão completa no ecrã.
 shortcut: -
@@ -2099,33 +2099,49 @@ features: sala-e-ambiente, configurador-3d
 
 ## Button: Retangular
 area: paineis-laterais
-location: No painel Sala, Forma da sala (cartão com diagrama)
+location: No cartão Salão, Forma da sala (cartão compacto com diagrama)
 action: Aplica a planta retangular da sala (quatro paredes).
-effects: Substitui a forma actual pelo cartão Retangular. Indisponível com a sala bloqueada.
+effects: Substitui a forma actual por um contorno fechado Retangular com cantos em mitre; piso e tecto seguem o mesmo contorno. Indisponível com a sala bloqueada.
 shortcut: -
 features: sala-e-ambiente
 
 ## Button: Aberta
 area: paineis-laterais
-location: No painel Sala, Forma da sala (cartão com diagrama)
+location: No cartão Salão, Forma da sala (cartão compacto com diagrama)
 action: Aplica a planta aberta (sem parede norte).
-effects: Deixa a frente da sala aberta. Indisponível com a sala bloqueada.
+effects: Deixa a frente da sala aberta; as pontas livres ficam cortadas a esquadro. Indisponível com a sala bloqueada.
 shortcut: -
 features: sala-e-ambiente
 
 ## Button: Em L
 area: paineis-laterais
-location: No painel Sala, Forma da sala (cartão com diagrama)
-action: Aplica a planta em L com paredes e zona.
-effects: Cria uma divisão em L. Indisponível com a sala bloqueada.
+location: No cartão Salão, Forma da sala (cartão compacto com diagrama)
+action: Aplica a planta em L como único contorno fechado.
+effects: Cria uma divisão em L com cantos em mitre limpo, sem paredes a mais no interior; piso e tecto seguem o contorno. Indisponível com a sala bloqueada.
 shortcut: -
 features: sala-e-ambiente
 
 ## Button: Em U
 area: paineis-laterais
-location: No painel Sala, Forma da sala (cartão com diagrama)
-action: Aplica a planta em U com paredes e zona.
-effects: Cria uma divisão em U. Indisponível com a sala bloqueada.
+location: No cartão Salão, Forma da sala (cartão compacto com diagrama)
+action: Aplica a planta em U como único contorno fechado.
+effects: Cria uma divisão em U com cantos em mitre limpo, sem paredes a mais no interior; piso e tecto seguem o contorno. Indisponível com a sala bloqueada.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Ajuda do Salão
+area: paineis-laterais
+location: No cabeçalho do cartão Salão (?)
+action: Abre a ajuda rápida do cartão Salão.
+effects: Mostra ajuda contextual sobre a sala, sem alterar o projecto.
+shortcut: -
+features: sala-e-ambiente
+
+## Button: Fechar Salão
+area: paineis-laterais
+location: No cabeçalho do cartão Salão (×), na mesma linha do ícone da sala
+action: Fecha o cartão Salão.
+effects: Fecha o cartão; o PIMO Info HUD com as medidas da sala deixa de aparecer.
 shortcut: -
 features: sala-e-ambiente
 
@@ -4870,7 +4886,7 @@ Serviços do PIMO PRO por área: design 3D, produção, conta, industrial e apre
      PG  Portas e Gavetas  Regras automáticas   
      PRAT  Prateleiras  Altura e lado no DIV   
      DIV  Divisórias e separadores  Vão interno e furos   
-     SALA  Sala e ambiente  Acabamentos, folgas e tecto   
+     SALA  Sala e ambiente  HUD, contorno e mitre   
      REM  Remates  Acabamentos   
      FOTO  Modo foto  Capturas 3D   
  
@@ -5809,7 +5825,7 @@ Disponível no modelo de projeto. As regras por tipo continuam a ser documentada
 
 ## Sala e ambiente
 URL: https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/
-Configure a sala 3D no PIMO PRO: cutaway opaco, formas com diagrama, cotas nas paredes, acabamentos, folgas, portas e instalações.
+Configure a sala 3D no PIMO PRO: contorno fechado com cantos em mitre, HUD PIMO Info, cutaway opaco, formas com diagrama e cotas.
 
 # Sala e ambiente
 
@@ -5826,18 +5842,30 @@ Isto ajuda a:
 - ver a folga até à parede e aplicá-la nos remates existentes;
 - dar um aspeto mais realista à divisão antes de descarregar uma imagem.
 
-## Forma da sala e Enquadrar
+## Forma da sala e contorno fechado
 
-No painel Sala, em **Forma da sala**, as opções passam a **cartões visuais com diagrama**:
+No cartão Salão, em **Forma da sala**, as opções são **cartões visuais com diagrama** (mais compactos):
 
 - **Retangular** (quatro paredes);
 - **Aberta** (sem parede norte, frente aberta);
 - **Em L**;
 - **Em U**.
 
-Assim escolhe a planta com um esquema claro, em vez de só um rótulo.
+Cada forma é um **único contorno fechado** com cantos completos: já não aparece um rectângulo com paredes a mais no interior. O **piso** e o **tecto** seguem o mesmo contorno. Os cantos exteriores das paredes fecham em **mitre limpo** (sem falhas nem sobreposições), inclusive em plantas Em L e Em U; na forma **Aberta**, as pontas livres ficam cortadas a esquadro.
+
+Projectos antigos abrem com o mesmo aspeto: a sala actualiza-se sozinha ao abrir o projecto.
 
 Com a sala criada, o botão **Enquadrar sala** ajusta a câmara para mostrar toda a divisão (vista isométrica). Os valores numéricos (largura, profundidade, altura, espessura e comprimento de parede) só confirmam ao sair do campo ou com Enter, para a edição ficar estável enquanto escreve.
+
+## PIMO Info HUD e cartão Salão
+
+O **rótulo 3D da zona** deixou de existir. As **medidas da sala** passam para o painel **PIMO Info HUD**, no **canto inferior esquerdo** do viewer, e só aparecem com o cartão Salão aberto.
+
+O cartão Salão ficou mais limpo:
+
+- ajuda rápida com **?**;
+- fechar com **×** na mesma linha do ícone da sala;
+- cartões de forma mais pequenos.
 
 ## Paredes, aberturas e cotas
 
@@ -5886,8 +5914,9 @@ Na **vista superior**, o tecto esconde-se para a planta ficar legível. O interr
 
 ## Onde está no ecrã
 
-- Na **barra superior** do espaço de trabalho 3D, o controlo **Salão** abre ou fecha o painel da sala.
-- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma nos cartões com diagrama, enquadra a vista, gere paredes e aberturas (com cotas e selecção clara), acabamentos, colunas, vigas e marcadores, e usa a **visita virtual** (navegação em 1.ª pessoa).
+- Na **barra de ícones à esquerda** do espaço de trabalho 3D, o atalho **Salão** abre ou fecha o cartão da sala.
+- No **cartão Salão** cria a sala, aplica dimensões, escolhe a forma nos cartões com diagrama, enquadra a vista, gere paredes e aberturas (com cotas e selecção clara), acabamentos, colunas, vigas e marcadores, e usa a **visita virtual** (navegação em 1.ª pessoa). Use **?** para ajuda e **×** para fechar (na mesma linha do ícone da sala).
+- Com o cartão Salão aberto, o **PIMO Info HUD** no canto inferior esquerdo do viewer mostra as medidas da sala (o rótulo 3D da zona já não existe).
 - Opções de ambiente também aparecem nas **definições** da aplicação, quando disponíveis.
 - No **menu de contexto**, pode haver ações ligadas ao encaixe à sala.
 
@@ -5900,13 +5929,14 @@ Use a sala quando o objetivo é **apresentar** ou **validar espacialmente**. Use
 Fluxo típico:
 
 1. Desenhe e posicione os módulos.
-2. Abra o Salão, escolha a forma nos cartões com diagrama ou ajuste as dimensões.
+2. Abra o Salão na barra de ícones à esquerda, escolha a forma nos cartões com diagrama ou ajuste as dimensões.
 3. Confirme os valores ao sair dos campos; use a lista de paredes e aberturas (com cotas) e **Enquadrar sala** se precisar de ver o conjunto.
-4. Ajuste acabamentos de paredes, tecto e piso se quiser um aspeto mais próximo da divisão real.
-5. Veja a folga para remate e, se fizer sentido, aplique-a nos remates existentes.
-6. Ajuste portas (lado, direcção, arco), colunas, vigas ou marcadores de instalações se a divisão o pedir.
-7. Active o bloqueio se quiser manter as caixas dentro dos limites.
-8. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
+4. Veja as medidas da sala no **PIMO Info HUD** (canto inferior esquerdo), com o cartão aberto.
+5. Ajuste acabamentos de paredes, tecto e piso se quiser um aspeto mais próximo da divisão real.
+6. Veja a folga para remate e, se fizer sentido, aplique-a nos remates existentes.
+7. Ajuste portas (lado, direcção, arco), colunas, vigas ou marcadores de instalações se a divisão o pedir.
+8. Active o bloqueio se quiser manter as caixas dentro dos limites.
+9. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
 
 ## O que acontece a seguir
 
@@ -5925,6 +5955,7 @@ Depois de configurar a sala, pode:
 - Com cutaway activo, paredes e tecto entre a câmara e o interior ficam totalmente ocultos (não translúcidos), em qualquer ângulo.
 - Use a folga mostrada no Salão para alinhar remates ao vão; confirme depois no fluxo de remates se a peça de fabrico está correcta.
 - Para medidas de montagem oficiais, use cotas no viewport ou o Desenho Técnico, não só a escala visual da sala.
+- Se procurar o rótulo 3D da zona no espaço, já não existe: as medidas estão no **PIMO Info HUD**.
 
 ## Erros comuns
 
@@ -5933,8 +5964,9 @@ Depois de configurar a sala, pode:
 - Pensar que aplicar a folga no Salão já altera a lista de corte ou o CNC: a sala é só contexto; a produção segue o fluxo normal.
 - Tentar pôr uma porta ou janela maior do que a parede: o tamanho fica limitado à parede.
 - Ligar o modo foto sem ter a sala ou a iluminação mínimas: a captura fica pobre.
-- Confundir painel Sala com painel Materiais ou Móveis.
+- Confundir cartão Salão com painel Materiais ou Móveis.
 - Confundir o bloqueio da sala (limites do espaço) com Bloquear / Desbloquear da toolbar 3D (peças).
+- Procurar o atalho Salão na barra superior: está na **barra de ícones à esquerda**.
 
 ## Relacionado
 
@@ -7644,6 +7676,10 @@ Sim. Em cada **SEPARADOR** use **«Inserir caixa nesta secção»**. A caixa fic
 ## O cutaway da sala ainda deixa paredes translúcidas?
 
 Não. O cutaway **esconde por completo** paredes e tecto entre a câmara e o interior, em qualquer ângulo. As formas da sala são cartões com diagrama, e a lista de paredes e aberturas mostra cotas com selecção mais clara. Guia: [Sala e ambiente](/pt-pt/funcionalidades/sala-e-ambiente/).
+
+## Onde vejo as medidas da sala e o atalho Salão?
+
+O atalho **Salão** está na **barra de ícones à esquerda**. Com o cartão aberto, as medidas aparecem no painel **PIMO Info HUD** (canto inferior esquerdo do viewer). O rótulo 3D da zona já não existe. Guia: [Sala e ambiente](/pt-pt/funcionalidades/sala-e-ambiente/).
 
 ## Posso colocar a caixa com valores exactos em mm?
 

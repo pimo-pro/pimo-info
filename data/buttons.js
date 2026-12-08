@@ -984,10 +984,10 @@ export const buttons = [
     "iconName": "room",
     "icon": null,
     "shortcut": null,
-    "area": "barra-superior",
-    "location": "Na barra superior do espaço de trabalho 3D",
-    "action": "Abre/fecha o painel Salão de configuração da sala.",
-    "effects": "Abre o painel com formas em cartões com diagrama, cutaway opaco, cotas nas paredes e aberturas, acabamentos, Enquadrar sala, folgas, portas, colunas, vigas e marcadores.",
+    "area": "navegacao-lateral",
+    "location": "Na barra de ícones à esquerda do espaço de trabalho 3D",
+    "action": "Abre/fecha o cartão Salão de configuração da sala.",
+    "effects": "Abre o cartão limpo (ajuda com ?, fechar com ×) com formas em cartões compactos, contorno fechado com cantos em mitre, PIMO Info HUD com medidas, cutaway opaco, cotas, acabamentos, Enquadrar sala, folgas, portas, colunas, vigas e marcadores.",
     "featureIds": [
       "sala-e-ambiente",
       "configurador-3d"
@@ -3342,9 +3342,9 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala (Salão)",
-    "action": "Aplica as dimensões da sala. Os valores numéricos confirmam ao sair do campo ou com Enter.",
-    "effects": "Actualiza a divisão em milímetros. Com bloqueio activo, a acção fica desactivada até desbloquear.",
+    "location": "No cartão Salão",
+    "action": "Aplica as dimensões da sala. Os valores numéricos confirmam ao sair do campo ou com Enter. As medidas também aparecem no PIMO Info HUD.",
+    "effects": "Actualiza a divisão em milímetros (contorno fechado). Com bloqueio activo, a acção fica desactivada até desbloquear.",
     "featureIds": [
       "sala-e-ambiente",
       "configurador-3d"
@@ -3357,7 +3357,7 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala (Salão), com a sala criada",
+    "location": "No cartão Salão, com a sala criada",
     "action": "Enquadra a câmara para mostrar toda a sala.",
     "effects": "Passa a vista isométrica e mostra a divisão completa no ecrã.",
     "featureIds": [
@@ -3372,9 +3372,9 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala, Forma da sala (cartão com diagrama)",
+    "location": "No cartão Salão, Forma da sala (cartão compacto com diagrama)",
     "action": "Aplica a planta retangular da sala (quatro paredes).",
-    "effects": "Substitui a forma actual pelo cartão Retangular. Indisponível com a sala bloqueada.",
+    "effects": "Substitui a forma actual por um contorno fechado Retangular com cantos em mitre; piso e tecto seguem o mesmo contorno. Indisponível com a sala bloqueada.",
     "featureIds": [
       "sala-e-ambiente"
     ]
@@ -3386,9 +3386,9 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala, Forma da sala (cartão com diagrama)",
+    "location": "No cartão Salão, Forma da sala (cartão compacto com diagrama)",
     "action": "Aplica a planta aberta (sem parede norte).",
-    "effects": "Deixa a frente da sala aberta. Indisponível com a sala bloqueada.",
+    "effects": "Deixa a frente da sala aberta; as pontas livres ficam cortadas a esquadro. Indisponível com a sala bloqueada.",
     "featureIds": [
       "sala-e-ambiente"
     ]
@@ -3400,9 +3400,9 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala, Forma da sala (cartão com diagrama)",
-    "action": "Aplica a planta em L com paredes e zona.",
-    "effects": "Cria uma divisão em L. Indisponível com a sala bloqueada.",
+    "location": "No cartão Salão, Forma da sala (cartão compacto com diagrama)",
+    "action": "Aplica a planta em L como único contorno fechado.",
+    "effects": "Cria uma divisão em L com cantos em mitre limpo, sem paredes a mais no interior; piso e tecto seguem o contorno. Indisponível com a sala bloqueada.",
     "featureIds": [
       "sala-e-ambiente"
     ]
@@ -3414,9 +3414,37 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "paineis-laterais",
-    "location": "No painel Sala, Forma da sala (cartão com diagrama)",
-    "action": "Aplica a planta em U com paredes e zona.",
-    "effects": "Cria uma divisão em U. Indisponível com a sala bloqueada.",
+    "location": "No cartão Salão, Forma da sala (cartão compacto com diagrama)",
+    "action": "Aplica a planta em U como único contorno fechado.",
+    "effects": "Cria uma divisão em U com cantos em mitre limpo, sem paredes a mais no interior; piso e tecto seguem o contorno. Indisponível com a sala bloqueada.",
+    "featureIds": [
+      "sala-e-ambiente"
+    ]
+  },
+  {
+    "id": "sala-ajuda",
+    "label": "Ajuda do Salão",
+    "iconName": "info",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No cabeçalho do cartão Salão (?)",
+    "action": "Abre a ajuda rápida do cartão Salão.",
+    "effects": "Mostra ajuda contextual sobre a sala, sem alterar o projecto.",
+    "featureIds": [
+      "sala-e-ambiente"
+    ]
+  },
+  {
+    "id": "sala-fechar",
+    "label": "Fechar Salão",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No cabeçalho do cartão Salão (×), na mesma linha do ícone da sala",
+    "action": "Fecha o cartão Salão.",
+    "effects": "Fecha o cartão; o PIMO Info HUD com as medidas da sala deixa de aparecer.",
     "featureIds": [
       "sala-e-ambiente"
     ]

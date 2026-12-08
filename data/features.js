@@ -187,7 +187,7 @@ export const features = [
     id: "sala-e-ambiente",
     name: "Sala e ambiente",
     summary:
-      "Sala 3D no Salão: cutaway opaco de paredes e tecto, formas em cartões com diagrama, lista de paredes e aberturas com cotas, acabamentos cosméticos, Enquadrar sala, folgas para remate, Tecto visível, portas, colunas, vigas e instalações. Continua só contextual (fora da lista de corte, CNC e PDF).",
+      "Sala 3D no Salão: contorno fechado com cantos em mitre, PIMO Info HUD com medidas (sem rótulo 3D da zona), atalho na barra de ícones à esquerda, cutaway opaco, formas em cartões compactos, cotas nas paredes, acabamentos cosméticos, Enquadrar sala, folgas, portas, colunas, vigas e instalações. Continua só contextual (fora da lista de corte, CNC e PDF).",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/sala-e-ambiente/",
     tags: ["sala", "ambiente"],

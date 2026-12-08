@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:04:57.726Z",
+  "generatedAt": "2026-12-08T18:16:54.696Z",
   "items": [
     {
       "path": "/",
@@ -1435,7 +1435,7 @@
       "path": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "file": "pages/pt-pt/funcionalidades/sala-e-ambiente.mdx",
       "title": "Sala e ambiente",
-      "description": "Configure a sala 3D no PIMO PRO: cutaway opaco, formas com diagrama, cotas nas paredes, acabamentos, folgas, portas e instalações.",
+      "description": "Configure a sala 3D no PIMO PRO: contorno fechado com cantos em mitre, HUD PIMO Info, cutaway opaco, formas com diagrama e cotas.",
       "author": "",
       "category": "funcionalidade",
       "tags": [

@@ -230,8 +230,8 @@ Sala / Salão no editor 3D (rota `/`, painel Sala). Só o que o utilizador final
 | Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
 | Cobertura | `domain-room` em `scripts/generate-coverage.cjs` |
 
-**Adicionado / alterado:** actualizar formas em **cartões com diagrama** (Retangular, Aberta, Em L, Em U), **cutaway opaco** (paredes e tecto entre câmara e interior, qualquer ângulo; já não translúcidas), lista de paredes e aberturas com **cotas** e selecção clara, botão **Enquadrar sala**, confirmação de medidas ao sair do campo, limites das caixas com bloqueio activo, aberturas limitadas à parede, **acabamentos cosméticos**, interruptor **Tecto visível**, **folgas para remate**, portas (lado, direcção, arco), colunas/vigas, marcadores de instalações, e a nota de que a sala é só contextual; regenerar artefactos.  
-**Removido:** marcar na página se o painel ou um preset deixar de existir; actualizar botões e cobertura.  
+**Adicionado / alterado:** actualizar **PIMO Info HUD** (medidas no canto inferior esquerdo, só com o cartão Salão aberto), atalho Salão na **barra de ícones à esquerda**, cartão limpo (**?** e **×** na mesma linha do ícone; cartões de forma mais pequenos), formas em **contorno fechado** com **cantos em mitre** (Retangular, Aberta com pontas a esquadro, Em L, Em U; piso e tecto no mesmo contorno; projectos antigos com o mesmo aspeto), **cutaway opaco**, lista de paredes e aberturas com **cotas**, botão **Enquadrar sala**, confirmação de medidas ao sair do campo, limites com bloqueio, aberturas limitadas à parede, **acabamentos cosméticos**, **Tecto visível**, **folgas para remate**, portas, colunas/vigas, marcadores, e a nota de que a sala é só contextual; regenerar artefactos.  
+**Removido:** marcar o **rótulo 3D da zona** (deixou de existir); marcar se o painel ou um preset deixar de existir; actualizar botões e cobertura.  
 **Ignorar:** detalhe interno do motor de sala, footprints AABB, inventário interno de botões (£N / btnids), caminhos de código, painéis de administração.
 
 ---

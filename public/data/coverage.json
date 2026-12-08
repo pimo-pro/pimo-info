@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:04:58.081Z",
+  "generatedAt": "2026-12-08T18:16:55.172Z",
   "totals": {
     "items": 68,
     "byStatus": {
@@ -494,10 +494,10 @@
       "id": "domain-room",
       "kind": "domain",
       "name": "Sala e ambiente",
-      "purpose": "Salão 3D: presets, acabamentos cosméticos, folgas para remate, portas, colunas/vigas e instalações",
+      "purpose": "Salão 3D: contorno fechado com mitre, HUD PIMO Info, presets, acabamentos, folgas, portas, colunas/vigas e instalações",
       "page": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "status": "coberto",
-      "notes": "Acabamentos (tinta/papel/tecto/piso); Tecto visível; folgas para remate; auto-ocultar paredes; portas lado/direcção/arco; colunas/vigas com cor e eixo; tomadas/água/esgoto; só contextual",
+      "notes": "HUD medidas (sem rótulo 3D zona); atalho na barra esquerda; cartão limpo (?/×); contorno fechado mitre; cutaway opaco; cotas; acabamentos; Tecto visível; folgas; portas; colunas/vigas; instalações; só contextual",
       "pageExists": true
     },
     {

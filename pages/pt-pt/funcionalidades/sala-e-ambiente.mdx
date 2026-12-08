@@ -1,6 +1,6 @@
 ---
 title: Sala e ambiente
-description: "Configure a sala 3D no PIMO PRO: cutaway opaco, formas com diagrama, cotas nas paredes, acabamentos, folgas, portas e instalações."
+description: "Configure a sala 3D no PIMO PRO: contorno fechado com cantos em mitre, HUD PIMO Info, cutaway opaco, formas com diagrama e cotas."
 category: funcionalidade
 tags:
   - sala
@@ -31,18 +31,30 @@ Isto ajuda a:
 - ver a folga até à parede e aplicá-la nos remates existentes;
 - dar um aspeto mais realista à divisão antes de descarregar uma imagem.
 
-## Forma da sala e Enquadrar
+## Forma da sala e contorno fechado
 
-No painel Sala, em **Forma da sala**, as opções passam a **cartões visuais com diagrama**:
+No cartão Salão, em **Forma da sala**, as opções são **cartões visuais com diagrama** (mais compactos):
 
 - **Retangular** (quatro paredes);
 - **Aberta** (sem parede norte, frente aberta);
 - **Em L**;
 - **Em U**.
 
-Assim escolhe a planta com um esquema claro, em vez de só um rótulo.
+Cada forma é um **único contorno fechado** com cantos completos: já não aparece um rectângulo com paredes a mais no interior. O **piso** e o **tecto** seguem o mesmo contorno. Os cantos exteriores das paredes fecham em **mitre limpo** (sem falhas nem sobreposições), inclusive em plantas Em L e Em U; na forma **Aberta**, as pontas livres ficam cortadas a esquadro.
+
+Projectos antigos abrem com o mesmo aspeto: a sala actualiza-se sozinha ao abrir o projecto.
 
 Com a sala criada, o botão **Enquadrar sala** ajusta a câmara para mostrar toda a divisão (vista isométrica). Os valores numéricos (largura, profundidade, altura, espessura e comprimento de parede) só confirmam ao sair do campo ou com Enter, para a edição ficar estável enquanto escreve.
+
+## PIMO Info HUD e cartão Salão
+
+O **rótulo 3D da zona** deixou de existir. As **medidas da sala** passam para o painel **PIMO Info HUD**, no **canto inferior esquerdo** do viewer, e só aparecem com o cartão Salão aberto.
+
+O cartão Salão ficou mais limpo:
+
+- ajuda rápida com **?**;
+- fechar com **×** na mesma linha do ícone da sala;
+- cartões de forma mais pequenos.
 
 ## Paredes, aberturas e cotas
 
@@ -91,8 +103,9 @@ Na **vista superior**, o tecto esconde-se para a planta ficar legível. O interr
 
 ## Onde está no ecrã
 
-- Na **barra superior** do espaço de trabalho 3D, o controlo **Salão** abre ou fecha o painel da sala.
-- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma nos cartões com diagrama, enquadra a vista, gere paredes e aberturas (com cotas e selecção clara), acabamentos, colunas, vigas e marcadores, e usa a **visita virtual** (navegação em 1.ª pessoa).
+- Na **barra de ícones à esquerda** do espaço de trabalho 3D, o atalho **Salão** abre ou fecha o cartão da sala.
+- No **cartão Salão** cria a sala, aplica dimensões, escolhe a forma nos cartões com diagrama, enquadra a vista, gere paredes e aberturas (com cotas e selecção clara), acabamentos, colunas, vigas e marcadores, e usa a **visita virtual** (navegação em 1.ª pessoa). Use **?** para ajuda e **×** para fechar (na mesma linha do ícone da sala).
+- Com o cartão Salão aberto, o **PIMO Info HUD** no canto inferior esquerdo do viewer mostra as medidas da sala (o rótulo 3D da zona já não existe).
 - Opções de ambiente também aparecem nas **definições** da aplicação, quando disponíveis.
 - No **menu de contexto**, pode haver ações ligadas ao encaixe à sala.
 
@@ -105,13 +118,14 @@ Use a sala quando o objetivo é **apresentar** ou **validar espacialmente**. Use
 Fluxo típico:
 
 1. Desenhe e posicione os módulos.
-2. Abra o Salão, escolha a forma nos cartões com diagrama ou ajuste as dimensões.
+2. Abra o Salão na barra de ícones à esquerda, escolha a forma nos cartões com diagrama ou ajuste as dimensões.
 3. Confirme os valores ao sair dos campos; use a lista de paredes e aberturas (com cotas) e **Enquadrar sala** se precisar de ver o conjunto.
-4. Ajuste acabamentos de paredes, tecto e piso se quiser um aspeto mais próximo da divisão real.
-5. Veja a folga para remate e, se fizer sentido, aplique-a nos remates existentes.
-6. Ajuste portas (lado, direcção, arco), colunas, vigas ou marcadores de instalações se a divisão o pedir.
-7. Active o bloqueio se quiser manter as caixas dentro dos limites.
-8. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
+4. Veja as medidas da sala no **PIMO Info HUD** (canto inferior esquerdo), com o cartão aberto.
+5. Ajuste acabamentos de paredes, tecto e piso se quiser um aspeto mais próximo da divisão real.
+6. Veja a folga para remate e, se fizer sentido, aplique-a nos remates existentes.
+7. Ajuste portas (lado, direcção, arco), colunas, vigas ou marcadores de instalações se a divisão o pedir.
+8. Active o bloqueio se quiser manter as caixas dentro dos limites.
+9. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
 
 ## O que acontece a seguir
 
@@ -130,6 +144,7 @@ Depois de configurar a sala, pode:
 - Com cutaway activo, paredes e tecto entre a câmara e o interior ficam totalmente ocultos (não translúcidos), em qualquer ângulo.
 - Use a folga mostrada no Salão para alinhar remates ao vão; confirme depois no fluxo de remates se a peça de fabrico está correcta.
 - Para medidas de montagem oficiais, use cotas no viewport ou o Desenho Técnico, não só a escala visual da sala.
+- Se procurar o rótulo 3D da zona no espaço, já não existe: as medidas estão no **PIMO Info HUD**.
 
 ## Erros comuns
 
@@ -138,8 +153,9 @@ Depois de configurar a sala, pode:
 - Pensar que aplicar a folga no Salão já altera a lista de corte ou o CNC: a sala é só contexto; a produção segue o fluxo normal.
 - Tentar pôr uma porta ou janela maior do que a parede: o tamanho fica limitado à parede.
 - Ligar o modo foto sem ter a sala ou a iluminação mínimas: a captura fica pobre.
-- Confundir painel Sala com painel Materiais ou Móveis.
+- Confundir cartão Salão com painel Materiais ou Móveis.
 - Confundir o bloqueio da sala (limites do espaço) com Bloquear / Desbloquear da toolbar 3D (peças).
+- Procurar o atalho Salão na barra superior: está na **barra de ícones à esquerda**.
 
 ## Relacionado
 

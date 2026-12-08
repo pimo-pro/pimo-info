@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:04:57.724Z",
+  "generatedAt": "2026-12-08T18:16:54.695Z",
   "items": [
     {
       "id": "modulo-caixa",
@@ -426,7 +426,7 @@
         "ambiente 3D",
         "painel Sala"
       ],
-      "definition": "Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão. Serve para apresentar e validar o mobiliário no espaço. Tem formas em cartões com diagrama (Retangular, Aberta, Em L, Em U), cutaway que esconde por completo paredes e tecto entre a câmara e o interior, lista de paredes e aberturas com cotas, acabamentos cosméticos, Enquadrar sala, Tecto visível, folgas para remate, portas, colunas, vigas e marcadores. Com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.",
+      "definition": "Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão na barra de ícones à esquerda. Serve para apresentar e validar o mobiliário no espaço. As formas (Retangular, Aberta, Em L, Em U) são um contorno fechado com cantos em mitre; piso e tecto seguem o mesmo contorno. As medidas aparecem no PIMO Info HUD (canto inferior esquerdo), só com o cartão aberto; o rótulo 3D da zona já não existe. Tem cutaway opaco, cotas nas paredes, acabamentos cosméticos, Enquadrar sala, Tecto visível, folgas, portas, colunas, vigas e marcadores. Com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.",
       "status": "implemented",
       "relatedPaths": [
         "/pt-pt/funcionalidades/sala-e-ambiente/",
