@@ -187,10 +187,19 @@ export const features = [
     id: "sala-e-ambiente",
     name: "Sala e ambiente",
     summary:
-      "Sala 3D no Salão: contorno fechado com cantos em mitre, PIMO Info HUD com medidas (sem rótulo 3D da zona), atalho na barra de ícones à esquerda, cutaway opaco, formas em cartões compactos, cotas nas paredes, acabamentos cosméticos, Enquadrar sala, folgas, portas, colunas, vigas e instalações. Continua só contextual (fora da lista de corte, CNC e PDF).",
+      "Sala 3D no Salão: contorno fechado com cantos em mitre, PIMO Info HUD, cutaway opaco, aberturas estáveis, piso visível em perspectiva, limites ao encolher (X/Y/Z), Bloquear sala desactiva paredes e zonas, acabamentos cosméticos, Enquadrar sala, folgas, portas, colunas, vigas e instalações. Só contextual (fora da lista de corte, CNC e PDF).",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/sala-e-ambiente/",
     tags: ["sala", "ambiente"],
+  },
+  {
+    id: "pimo-arte",
+    name: "PIMO Arte",
+    summary:
+      "Módulo para criar texto árabe, pré-visualizar e exportar artefactos de produção laser. Abre em /arte pelo menu Projetos PIMO, sem exigir login, e fica isolado do editor de mobiliário.",
+    status: "implemented",
+    canonicalPath: "/pt-pt/funcionalidades/pimo-arte/",
+    tags: ["arte", "laser", "texto"],
   },
   {
     id: "modo-foto",

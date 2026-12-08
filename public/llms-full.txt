@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-08T18:16:54.698Z
+Generated: 2026-12-08T18:57:56.897Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -88,7 +88,8 @@ Locale: pt-PT
 - Remate Completo: Nome do remate do tipo completo na aplicação PIMO PRO. Completa a caixa para fabrico e apresentação, em conjunto com rodapés e outros acabamentos.
 - Pimo casa: Marca apresentada no cabeçalho, rodapé (© 2026 Pimo casa), página de apresentação, textos de ajuda e no cabeçalho/rodapé do PDF de nesting da aplicação PIMO PRO.
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
-- Sala / Salão: Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão na barra de ícones à esquerda. Serve para apresentar e validar o mobiliário no espaço. As formas (Retangular, Aberta, Em L, Em U) são um contorno fechado com cantos em mitre; piso e tecto seguem o mesmo contorno. As medidas aparecem no PIMO Info HUD (canto inferior esquerdo), só com o cartão aberto; o rótulo 3D da zona já não existe. Tem cutaway opaco, cotas nas paredes, acabamentos cosméticos, Enquadrar sala, Tecto visível, folgas, portas, colunas, vigas e marcadores. Com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.
+- Sala / Salão: Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão na barra de ícones à esquerda. Serve para apresentar e validar o mobiliário no espaço. As formas (Retangular, Aberta, Em L, Em U) são um contorno fechado com cantos em mitre; piso e tecto seguem o mesmo contorno. As medidas aparecem no PIMO Info HUD (canto inferior esquerdo), só com o cartão aberto; o rótulo 3D da zona já não existe. Tem cutaway opaco, cotas nas paredes, aberturas estáveis, acabamentos cosméticos (piso visível em perspectiva), Enquadrar sala, Tecto visível, folgas, portas, colunas, vigas e marcadores. Com Bloquear sala as caixas respeitam os limites (também ao encolher e em X/Y/Z) e a edição de paredes/zonas fica desactivada. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.
+- PIMO Arte: Módulo do PIMO PRO para criar texto árabe, pré-visualizar e exportar artefactos de produção laser. Abre pelo menu Projetos PIMO (✦ PIMO Arte) na página /arte, sem exigir login, e fica isolado do editor de mobiliário.
 
 ## Features
 - Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
@@ -108,7 +109,8 @@ Locale: pt-PT
 - Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado («Tradução em breve»); a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
-- Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Sala 3D no Salão: contorno fechado com cantos em mitre, PIMO Info HUD com medidas (sem rótulo 3D da zona), atalho na barra de ícones à esquerda, cutaway opaco, formas em cartões compactos, cotas nas paredes, acabamentos cosméticos, Enquadrar sala, folgas, portas, colunas, vigas e instalações. Continua só contextual (fora da lista de corte, CNC e PDF).
+- Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Sala 3D no Salão: contorno fechado com cantos em mitre, PIMO Info HUD, cutaway opaco, aberturas estáveis, piso visível em perspectiva, limites ao encolher (X/Y/Z), Bloquear sala desactiva paredes e zonas, acabamentos cosméticos, Enquadrar sala, folgas, portas, colunas, vigas e instalações. Só contextual (fora da lista de corte, CNC e PDF).
+- PIMO Arte [implemented] https://pimo.info/pt-pt/funcionalidades/pimo-arte/, Módulo para criar texto árabe, pré-visualizar e exportar artefactos de produção laser. Abre em /arte pelo menu Projetos PIMO, sem exigir login, e fica isolado do editor de mobiliário.
 - Modo foto [implemented] https://pimo.info/pt-pt/funcionalidades/modo-foto/, Capturas do projeto 3D e Exportar linhas (PNG) com contornos técnicos de painéis, portas e frentes.
 - Remates [implemented] https://pimo.info/pt-pt/funcionalidades/remates/, Acabamentos associados aos módulos, incluindo o tipo Remate Completo. No Salão pode ver a folga até à parede e aplicá-la nos remates existentes.
 
@@ -119,12 +121,12 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (341)
-- Cabeçalho: 14 controlos
+## UI buttons (343)
+- Cabeçalho: 15 controlos
 - Navegação lateral: 11 controlos
 - Barra superior: 37 controlos
 - Ferramentas 3D: 4 controlos
-- Painéis laterais: 80 controlos
+- Painéis laterais: 81 controlos
 - Menu de contexto: 91 controlos
 - Exportação e gravação: 21 controlos
 - Barra inferior: 22 controlos
@@ -203,6 +205,7 @@ Locale: pt-PT
 - Nesting Fast/PRO: https://pimo.info/pt-pt/funcionalidades/nesting-fast-pro/
 - Orçamentos: https://pimo.info/pt-pt/funcionalidades/orcamentos/
 - PDF técnico industrial: https://pimo.info/pt-pt/funcionalidades/pdf-tecnico/
+- PIMO Arte: https://pimo.info/pt-pt/funcionalidades/pimo-arte/
 - PIMO-TRAK: https://pimo.info/pt-pt/funcionalidades/pimo-trak/
 - Portas e Gavetas: https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/
 - Prateleiras: https://pimo.info/pt-pt/funcionalidades/prateleiras/
@@ -1089,6 +1092,14 @@ effects: Não altera o idioma. A interface permanece em português.
 shortcut: -
 features: definicoes
 
+## Button: ✦ PIMO Arte
+area: header
+location: No topo, menu Projetos PIMO
+action: Abre o módulo PIMO Arte (/arte).
+effects: Entra na área de texto árabe e exportação laser, isolada do editor de mobiliário. Abre sem exigir login.
+shortcut: -
+features: pimo-arte
+
 ## Button: PIMO DRILL
 area: header
 location: No topo, menu Projetos PIMO
@@ -1148,10 +1159,10 @@ features: pimo-trak, modulo-industrial
 ## Button: Projetos PIMO
 area: header
 location: No topo do ecrã
-action: Abre o menu de troca entre PIMO PRO / TRAK / PROJETOS / NESTING / Industrial / DRILL.
-effects: O ecrã e o projeto atualizam-se conforme a ação.
+action: Abre o menu de troca entre PIMO PRO / Arte / TRAK / PROJETOS / NESTING / Industrial / DRILL.
+effects: O ecrã e o projeto atualizam-se conforme a ação. PIMO Arte abre /arte sem exigir login.
 shortcut: -
-features: configurador-3d, conta-e-acesso
+features: configurador-3d, pimo-arte, conta-e-acesso
 
 ## Button: Selecionar ficheiro de projeto
 area: header
@@ -2461,7 +2472,15 @@ features: configurador-3d
 area: paineis-laterais
 location: No painel Sala, aberturas da parede activa
 action: Adiciona uma porta (ou porta de correr) na parede activa e controla lado, direcção e arco de abertura.
-effects: A abertura não pode ficar maior do que a parede. Pode definir lado, direcção e arco. Com bloqueio activo, fica desactivada.
+effects: A abertura não pode ficar maior do que a parede. Pode definir lado, direcção e arco sem deslocar a posição. Com bloqueio activo, fica desactivada.
+shortcut: -
+features: sala-e-ambiente, configurador-3d
+
+## Button: Bloquear sala
+area: paineis-laterais
+location: No cartão Salão
+action: Activa ou desactiva o bloqueio da sala.
+effects: Com bloqueio activo, as caixas respeitam os limites (inclui encolher a sala e posições X/Y/Z). A edição de paredes no viewer e as zonas ficam desactivadas.
 shortcut: -
 features: sala-e-ambiente, configurador-3d
 
@@ -4887,6 +4906,7 @@ Serviços do PIMO PRO por área: design 3D, produção, conta, industrial e apre
      PRAT  Prateleiras  Altura e lado no DIV   
      DIV  Divisórias e separadores  Vão interno e furos   
      SALA  Sala e ambiente  HUD, contorno e mitre   
+     ARTE  PIMO Arte  Texto árabe e laser   
      REM  Remates  Acabamentos   
      FOTO  Modo foto  Capturas 3D   
  
@@ -5085,6 +5105,8 @@ Entrar na conta, registo, visitantes, contas pendentes, Meus Projetos e partilha
 # Conta e acesso
 
 No PIMO PRO pode criar conta, entrar, recuperar a palavra-passe e gerir o perfil. O painel, os projetos e outras áreas pessoais pedem que tenha sessão iniciada. Pode começar como visitante e registar-se depois.
+
+O **editor 3D** e o módulo **[PIMO Arte](/pt-pt/funcionalidades/pimo-arte/)** (`/arte`) **abrem sem exigir login**. O atalho ✦ PIMO Arte no menu Projetos PIMO não o envia para o ecrã de autenticação.
 
 ## Fluxos
 
@@ -5597,6 +5619,68 @@ Aparece o aviso **Erro ao gerar PDF técnico.** Pode voltar a tentar a exportaç
 
 ---
 
+## PIMO Arte
+URL: https://pimo.info/pt-pt/funcionalidades/pimo-arte/
+Módulo PIMO Arte no PIMO PRO: texto árabe, pré-visualização e exportação para produção laser, separado do editor de mobiliário.
+
+# PIMO Arte
+
+O **PIMO Arte** é um módulo do PIMO PRO para criar **texto árabe**, pré-visualizar o resultado e **exportar artefactos** para produção laser. Funciona **à parte** do editor de mobiliário: não altera caixas, lista de corte nem ficheiros CNC de móveis.
+
+## O que faz
+
+No PIMO Arte pode:
+
+- criar e ajustar texto árabe para corte ou gravação laser;
+- pré-visualizar o desenho antes de exportar;
+- exportar os artefactos de produção laser prontos para o fluxo de fabrico adequado.
+
+O módulo é independente do configurador 3D de mobiliário. Use-o quando o objectivo é arte ou sinalética a laser, não carcaça nem ferragens.
+
+## Onde está no ecrã
+
+1. No **cabeçalho**, abra o menu **Projetos PIMO**.
+2. Escolha **✦ PIMO Arte**.
+3. Abre a página `/arte` do PIMO PRO.
+
+A página **abre sem exigir login**, como o editor 3D. O atalho do menu **não** o envia para o ecrã de autenticação.
+
+## Para que serve
+
+- Preparar texto árabe para produção laser.
+- Rever a pré-visualização antes de exportar.
+- Manter este trabalho separado do projecto de mobiliário.
+
+Se precisa de móveis, cutlist ou TCN, volte ao [configurador 3D](/pt-pt/funcionalidades/configurador-3d/) pelo menu Projetos PIMO.
+
+## O que acontece a seguir
+
+1. Abra o PIMO Arte pelo menu Projetos PIMO.
+2. Crie ou edite o texto árabe e veja a pré-visualização.
+3. Exporte os artefactos de produção laser.
+4. Se quiser voltar ao mobiliário, escolha **PIMO PRO** no mesmo menu.
+
+## Dicas
+
+- Trate o PIMO Arte como uma área própria: o que faz aqui não mexe nas caixas do editor.
+- Guarde ou exporte o trabalho de laser antes de mudar de módulo, se precisar de o recuperar depois.
+- Não precisa de entrar na conta só para abrir `/arte`; para gravar projectos de mobiliário online continue a usar a [conta](/pt-pt/funcionalidades/conta-e-acesso/).
+
+## Erros comuns
+
+- Esperar que o PIMO Arte altere a lista de corte ou o CNC de um móvel: são fluxos separados.
+- Procurar o módulo só no painel da caixa: o atalho está no menu **Projetos PIMO** do cabeçalho.
+- Pensar que precisa de login para abrir `/arte`: a página abre sem autenticação, como o editor.
+
+## Relacionado
+
+- [Configurador 3D](/pt-pt/funcionalidades/configurador-3d/)
+- [Conta e acesso](/pt-pt/funcionalidades/conta-e-acesso/)
+- [Exportação](/pt-pt/guias-utilizador/exportacao/)
+- [Catálogo de botões](/pt-pt/referencia/botoes/)
+
+---
+
 ## PIMO-TRAK
 URL: https://pimo.info/pt-pt/funcionalidades/pimo-trak/
 Rastreio por etiqueta QR: geração UEE v5 implementada; acompanhamento industrial por posto na camada PIMO-TRAK.
@@ -5825,7 +5909,7 @@ Disponível no modelo de projeto. As regras por tipo continuam a ser documentada
 
 ## Sala e ambiente
 URL: https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/
-Configure a sala 3D no PIMO PRO: contorno fechado com cantos em mitre, HUD PIMO Info, cutaway opaco, formas com diagrama e cotas.
+Configure a sala 3D no PIMO PRO: contorno fechado com mitre, HUD PIMO Info, cutaway opaco, aberturas estáveis, limites ao encolher e acabamentos.
 
 # Sala e ambiente
 
@@ -5871,6 +5955,8 @@ O cartão Salão ficou mais limpo:
 
 A lista de **paredes e aberturas** no Salão mostra **cotas** e uma **selecção mais clara**, para identificar cada parede ou abertura e ver as medidas sem confusão.
 
+Ao editar a **distância** da porta ou janela na parede, a posição **deixa de saltar** por causa de aberturas noutras paredes. Mudar **dobradiça**, **direcção** ou **arco** da porta **já não desloca** a abertura na parede.
+
 ## Acabamentos (paredes, tecto e piso)
 
 No Salão, o painel **Acabamentos** deixa personalizar o aspeto da divisão, só para apresentação:
@@ -5879,6 +5965,8 @@ No Salão, o painel **Acabamentos** deixa personalizar o aspeto da divisão, só
 - **tecto**: acabamentos como branco, cinza ou madeira, com cor ajustável;
 - **piso**: madeira, azulejo, betão ou vinil, com cor ajustável;
 - **Aplicar a todas as paredes** replica o acabamento da parede activa às restantes.
+
+O **piso com acabamento** fica **visível em perspectiva**, para a divisão parecer mais realista ao orbitar a câmara.
 
 Estes acabamentos são cosméticos: **não afectam** a lista de corte, os ficheiros CNC nem o PDF técnico.
 
@@ -5890,7 +5978,9 @@ A sala continua só contextual: esta ajuda de medida **não altera** a lista de 
 
 ## Limites, bloqueio e aberturas
 
-Com o **bloqueio da sala** activo, as caixas respeitam os limites da divisão: não atravessam paredes nem ficam fora ao redimensionar a sala. Enquanto a sala está bloqueada, não altera dimensões, presets, acabamentos nem aberturas até desbloquear.
+Com o **bloqueio da sala** activo, as caixas respeitam os limites da divisão: não atravessam paredes nem ficam fora ao redimensionar a sala. Ao **encolher** a sala, as caixas são **trazidas para dentro** do espaço útil (não ficam a meio fora). As posições **X / Y / Z** digitadas no painel também **respeitam os limites**.
+
+Com **Bloquear sala**, a **edição de paredes no viewer** e as **zonas** ficam desactivadas. Enquanto a sala está bloqueada, não altera dimensões, presets, acabamentos nem aberturas até desbloquear.
 
 Portas e janelas (incluindo de correr) **não podem ficar maiores do que a parede** onde estão. Ao editar largura ou altura da abertura, o PIMO PRO limita o tamanho à parede hospedeira.
 
@@ -5950,7 +6040,8 @@ Depois de configurar a sala, pode:
 
 - Trate a sala como cenário de apresentação, não como peça de fabrico.
 - Se a vista parece «apertada», use **Enquadrar sala** ou ajuste as dimensões antes de culpar o módulo.
-- Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas, acabamentos ou aberturas.
+- Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas, acabamentos, paredes no viewer ou aberturas.
+- Ao encolher a sala, confirme que as caixas ficaram dentro do espaço útil; as posições X/Y/Z no painel também respeitam os limites.
 - Na vista superior, o tecto some sozinho; use **Tecto visível** nas outras vistas se precisar de o esconder ou mostrar.
 - Com cutaway activo, paredes e tecto entre a câmara e o interior ficam totalmente ocultos (não translúcidos), em qualquer ângulo.
 - Use a folga mostrada no Salão para alinhar remates ao vão; confirme depois no fluxo de remates se a peça de fabrico está correcta.
@@ -5963,9 +6054,10 @@ Depois de configurar a sala, pode:
 - Pensar que pintar paredes ou escolher piso já altera a lista de corte ou o CNC: os acabamentos da sala são só cosméticos.
 - Pensar que aplicar a folga no Salão já altera a lista de corte ou o CNC: a sala é só contexto; a produção segue o fluxo normal.
 - Tentar pôr uma porta ou janela maior do que a parede: o tamanho fica limitado à parede.
+- Esperar que a distância da porta «salte» ao editar: a posição mantém-se estável; mudar dobradiça, direcção ou arco também já não desloca a abertura.
 - Ligar o modo foto sem ter a sala ou a iluminação mínimas: a captura fica pobre.
 - Confundir cartão Salão com painel Materiais ou Móveis.
-- Confundir o bloqueio da sala (limites do espaço) com Bloquear / Desbloquear da toolbar 3D (peças).
+- Confundir o bloqueio da sala (limites do espaço e edição de paredes/zonas) com Bloquear / Desbloquear da toolbar 3D (peças).
 - Procurar o atalho Salão na barra superior: está na **barra de ícones à esquerda**.
 
 ## Relacionado
@@ -6809,7 +6901,9 @@ Na toolbar 3D, o estado **Desbloquear / Bloquear** fica **guardado no projeto**.
 
 ## Limites da sala (bloqueio no Salão)
 
-Se tiver uma [sala](/pt-pt/funcionalidades/sala-e-ambiente/) e o **bloqueio da sala** estiver activo, as caixas **respeitam os limites** da divisão: não atravessam paredes nem ficam fora ao alterar dimensões da sala. Isto é distinto do Bloquear / Desbloquear da toolbar 3D (peças). Para mudar a forma ou as medidas da sala, desbloqueie primeiro no painel Salão.
+Se tiver uma [sala](/pt-pt/funcionalidades/sala-e-ambiente/) e o **bloqueio da sala** estiver activo, as caixas **respeitam os limites** da divisão: não atravessam paredes nem ficam fora ao alterar dimensões da sala. Ao **encolher** a sala, as caixas são **trazidas para dentro** do espaço útil. As posições **X / Y / Z** digitadas no painel também respeitam esses limites.
+
+Com **Bloquear sala**, a edição de paredes no viewer e as zonas ficam desactivadas. Isto é distinto do Bloquear / Desbloquear da toolbar 3D (peças). Para mudar a forma, as medidas ou as paredes da sala, desbloqueie primeiro no cartão Salão.
 
 ## Onde está no ecrã
 
@@ -7566,6 +7660,10 @@ Na documentação e na interface do PIMO PRO o termo é **caixa** (já não «ca
 ## O ícone e a partilha de links ficaram mais rápidos?
 
 Sim. O ícone do PIMO PRO no browser e a imagem que aparece ao partilhar um link ficaram mais leves e carregam mais depressa. Os links do rodapé têm nomes acessíveis para teclado e leitores de ecrã.
+
+## O que é o PIMO Arte?
+
+O **PIMO Arte** cria texto árabe, pré-visualiza e exporta artefactos para produção laser. Abre pelo menu **Projetos PIMO** (✦ PIMO Arte) e fica isolado do editor de mobiliário. A página `/arte` **abre sem exigir login**, como o editor. Detalhe em [PIMO Arte](/pt-pt/funcionalidades/pimo-arte/).
 
 ## Como entro e saio da conta?
 

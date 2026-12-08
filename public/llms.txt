@@ -85,7 +85,8 @@ Locale: pt-PT
 - Remate Completo: Nome do remate do tipo completo na aplicação PIMO PRO. Completa a caixa para fabrico e apresentação, em conjunto com rodapés e outros acabamentos.
 - Pimo casa: Marca apresentada no cabeçalho, rodapé (© 2026 Pimo casa), página de apresentação, textos de ajuda e no cabeçalho/rodapé do PDF de nesting da aplicação PIMO PRO.
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
-- Sala / Salão: Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão na barra de ícones à esquerda. Serve para apresentar e validar o mobiliário no espaço. As formas (Retangular, Aberta, Em L, Em U) são um contorno fechado com cantos em mitre; piso e tecto seguem o mesmo contorno. As medidas aparecem no PIMO Info HUD (canto inferior esquerdo), só com o cartão aberto; o rótulo 3D da zona já não existe. Tem cutaway opaco, cotas nas paredes, acabamentos cosméticos, Enquadrar sala, Tecto visível, folgas, portas, colunas, vigas e marcadores. Com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.
+- Sala / Salão: Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão na barra de ícones à esquerda. Serve para apresentar e validar o mobiliário no espaço. As formas (Retangular, Aberta, Em L, Em U) são um contorno fechado com cantos em mitre; piso e tecto seguem o mesmo contorno. As medidas aparecem no PIMO Info HUD (canto inferior esquerdo), só com o cartão aberto; o rótulo 3D da zona já não existe. Tem cutaway opaco, cotas nas paredes, aberturas estáveis, acabamentos cosméticos (piso visível em perspectiva), Enquadrar sala, Tecto visível, folgas, portas, colunas, vigas e marcadores. Com Bloquear sala as caixas respeitam os limites (também ao encolher e em X/Y/Z) e a edição de paredes/zonas fica desactivada. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.
+- PIMO Arte: Módulo do PIMO PRO para criar texto árabe, pré-visualizar e exportar artefactos de produção laser. Abre pelo menu Projetos PIMO (✦ PIMO Arte) na página /arte, sem exigir login, e fica isolado do editor de mobiliário.
 
 ## Features
 - Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
@@ -105,7 +106,8 @@ Locale: pt-PT
 - Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado («Tradução em breve»); a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
-- Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Sala 3D no Salão: contorno fechado com cantos em mitre, PIMO Info HUD com medidas (sem rótulo 3D da zona), atalho na barra de ícones à esquerda, cutaway opaco, formas em cartões compactos, cotas nas paredes, acabamentos cosméticos, Enquadrar sala, folgas, portas, colunas, vigas e instalações. Continua só contextual (fora da lista de corte, CNC e PDF).
+- Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Sala 3D no Salão: contorno fechado com cantos em mitre, PIMO Info HUD, cutaway opaco, aberturas estáveis, piso visível em perspectiva, limites ao encolher (X/Y/Z), Bloquear sala desactiva paredes e zonas, acabamentos cosméticos, Enquadrar sala, folgas, portas, colunas, vigas e instalações. Só contextual (fora da lista de corte, CNC e PDF).
+- PIMO Arte [implemented] https://pimo.info/pt-pt/funcionalidades/pimo-arte/, Módulo para criar texto árabe, pré-visualizar e exportar artefactos de produção laser. Abre em /arte pelo menu Projetos PIMO, sem exigir login, e fica isolado do editor de mobiliário.
 - Modo foto [implemented] https://pimo.info/pt-pt/funcionalidades/modo-foto/, Capturas do projeto 3D e Exportar linhas (PNG) com contornos técnicos de painéis, portas e frentes.
 - Remates [implemented] https://pimo.info/pt-pt/funcionalidades/remates/, Acabamentos associados aos módulos, incluindo o tipo Remate Completo. No Salão pode ver a folga até à parede e aplicá-la nos remates existentes.
 
@@ -116,12 +118,12 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (341)
-- Cabeçalho: 14 controlos
+## UI buttons (343)
+- Cabeçalho: 15 controlos
 - Navegação lateral: 11 controlos
 - Barra superior: 37 controlos
 - Ferramentas 3D: 4 controlos
-- Painéis laterais: 80 controlos
+- Painéis laterais: 81 controlos
 - Menu de contexto: 91 controlos
 - Exportação e gravação: 21 controlos
 - Barra inferior: 22 controlos
@@ -200,6 +202,7 @@ Locale: pt-PT
 - Nesting Fast/PRO: https://pimo.info/pt-pt/funcionalidades/nesting-fast-pro/
 - Orçamentos: https://pimo.info/pt-pt/funcionalidades/orcamentos/
 - PDF técnico industrial: https://pimo.info/pt-pt/funcionalidades/pdf-tecnico/
+- PIMO Arte: https://pimo.info/pt-pt/funcionalidades/pimo-arte/
 - PIMO-TRAK: https://pimo.info/pt-pt/funcionalidades/pimo-trak/
 - Portas e Gavetas: https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/
 - Prateleiras: https://pimo.info/pt-pt/funcionalidades/prateleiras/

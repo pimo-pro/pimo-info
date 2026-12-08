@@ -335,12 +335,25 @@ export const glossaryTerms = [
     term: "Sala / Salão",
     aliases: ["sala", "salão", "ambiente 3D", "painel Sala"],
     definition:
-      "Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão na barra de ícones à esquerda. Serve para apresentar e validar o mobiliário no espaço. As formas (Retangular, Aberta, Em L, Em U) são um contorno fechado com cantos em mitre; piso e tecto seguem o mesmo contorno. As medidas aparecem no PIMO Info HUD (canto inferior esquerdo), só com o cartão aberto; o rótulo 3D da zona já não existe. Tem cutaway opaco, cotas nas paredes, acabamentos cosméticos, Enquadrar sala, Tecto visível, folgas, portas, colunas, vigas e marcadores. Com bloqueio activo as caixas respeitam os limites. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.",
+      "Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão na barra de ícones à esquerda. Serve para apresentar e validar o mobiliário no espaço. As formas (Retangular, Aberta, Em L, Em U) são um contorno fechado com cantos em mitre; piso e tecto seguem o mesmo contorno. As medidas aparecem no PIMO Info HUD (canto inferior esquerdo), só com o cartão aberto; o rótulo 3D da zona já não existe. Tem cutaway opaco, cotas nas paredes, aberturas estáveis, acabamentos cosméticos (piso visível em perspectiva), Enquadrar sala, Tecto visível, folgas, portas, colunas, vigas e marcadores. Com Bloquear sala as caixas respeitam os limites (também ao encolher e em X/Y/Z) e a edição de paredes/zonas fica desactivada. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.",
     status: "implemented",
     relatedPaths: [
       "/pt-pt/funcionalidades/sala-e-ambiente/",
       "/pt-pt/funcionalidades/modo-foto/",
       "/pt-pt/funcionalidades/remates/",
+    ],
+  },
+  {
+    id: "pimo-arte",
+    term: "PIMO Arte",
+    aliases: ["arte", "/arte", "texto árabe", "laser"],
+    definition:
+      "Módulo do PIMO PRO para criar texto árabe, pré-visualizar e exportar artefactos de produção laser. Abre pelo menu Projetos PIMO (✦ PIMO Arte) na página /arte, sem exigir login, e fica isolado do editor de mobiliário.",
+    status: "implemented",
+    relatedPaths: [
+      "/pt-pt/funcionalidades/pimo-arte/",
+      "/pt-pt/funcionalidades/configurador-3d/",
+      "/pt-pt/funcionalidades/conta-e-acesso/",
     ],
   },
 ]

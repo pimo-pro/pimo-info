@@ -1,6 +1,6 @@
 ---
 title: Sala e ambiente
-description: "Configure a sala 3D no PIMO PRO: contorno fechado com cantos em mitre, HUD PIMO Info, cutaway opaco, formas com diagrama e cotas."
+description: "Configure a sala 3D no PIMO PRO: contorno fechado com mitre, HUD PIMO Info, cutaway opaco, aberturas estáveis, limites ao encolher e acabamentos."
 category: funcionalidade
 tags:
   - sala
@@ -60,6 +60,8 @@ O cartão Salão ficou mais limpo:
 
 A lista de **paredes e aberturas** no Salão mostra **cotas** e uma **selecção mais clara**, para identificar cada parede ou abertura e ver as medidas sem confusão.
 
+Ao editar a **distância** da porta ou janela na parede, a posição **deixa de saltar** por causa de aberturas noutras paredes. Mudar **dobradiça**, **direcção** ou **arco** da porta **já não desloca** a abertura na parede.
+
 ## Acabamentos (paredes, tecto e piso)
 
 No Salão, o painel **Acabamentos** deixa personalizar o aspeto da divisão, só para apresentação:
@@ -68,6 +70,8 @@ No Salão, o painel **Acabamentos** deixa personalizar o aspeto da divisão, só
 - **tecto**: acabamentos como branco, cinza ou madeira, com cor ajustável;
 - **piso**: madeira, azulejo, betão ou vinil, com cor ajustável;
 - **Aplicar a todas as paredes** replica o acabamento da parede activa às restantes.
+
+O **piso com acabamento** fica **visível em perspectiva**, para a divisão parecer mais realista ao orbitar a câmara.
 
 Estes acabamentos são cosméticos: **não afectam** a lista de corte, os ficheiros CNC nem o PDF técnico.
 
@@ -79,7 +83,9 @@ A sala continua só contextual: esta ajuda de medida **não altera** a lista de 
 
 ## Limites, bloqueio e aberturas
 
-Com o **bloqueio da sala** activo, as caixas respeitam os limites da divisão: não atravessam paredes nem ficam fora ao redimensionar a sala. Enquanto a sala está bloqueada, não altera dimensões, presets, acabamentos nem aberturas até desbloquear.
+Com o **bloqueio da sala** activo, as caixas respeitam os limites da divisão: não atravessam paredes nem ficam fora ao redimensionar a sala. Ao **encolher** a sala, as caixas são **trazidas para dentro** do espaço útil (não ficam a meio fora). As posições **X / Y / Z** digitadas no painel também **respeitam os limites**.
+
+Com **Bloquear sala**, a **edição de paredes no viewer** e as **zonas** ficam desactivadas. Enquanto a sala está bloqueada, não altera dimensões, presets, acabamentos nem aberturas até desbloquear.
 
 Portas e janelas (incluindo de correr) **não podem ficar maiores do que a parede** onde estão. Ao editar largura ou altura da abertura, o PIMO PRO limita o tamanho à parede hospedeira.
 
@@ -139,7 +145,8 @@ Depois de configurar a sala, pode:
 
 - Trate a sala como cenário de apresentação, não como peça de fabrico.
 - Se a vista parece «apertada», use **Enquadrar sala** ou ajuste as dimensões antes de culpar o módulo.
-- Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas, acabamentos ou aberturas.
+- Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas, acabamentos, paredes no viewer ou aberturas.
+- Ao encolher a sala, confirme que as caixas ficaram dentro do espaço útil; as posições X/Y/Z no painel também respeitam os limites.
 - Na vista superior, o tecto some sozinho; use **Tecto visível** nas outras vistas se precisar de o esconder ou mostrar.
 - Com cutaway activo, paredes e tecto entre a câmara e o interior ficam totalmente ocultos (não translúcidos), em qualquer ângulo.
 - Use a folga mostrada no Salão para alinhar remates ao vão; confirme depois no fluxo de remates se a peça de fabrico está correcta.
@@ -152,9 +159,10 @@ Depois de configurar a sala, pode:
 - Pensar que pintar paredes ou escolher piso já altera a lista de corte ou o CNC: os acabamentos da sala são só cosméticos.
 - Pensar que aplicar a folga no Salão já altera a lista de corte ou o CNC: a sala é só contexto; a produção segue o fluxo normal.
 - Tentar pôr uma porta ou janela maior do que a parede: o tamanho fica limitado à parede.
+- Esperar que a distância da porta «salte» ao editar: a posição mantém-se estável; mudar dobradiça, direcção ou arco também já não desloca a abertura.
 - Ligar o modo foto sem ter a sala ou a iluminação mínimas: a captura fica pobre.
 - Confundir cartão Salão com painel Materiais ou Móveis.
-- Confundir o bloqueio da sala (limites do espaço) com Bloquear / Desbloquear da toolbar 3D (peças).
+- Confundir o bloqueio da sala (limites do espaço e edição de paredes/zonas) com Bloquear / Desbloquear da toolbar 3D (peças).
 - Procurar o atalho Salão na barra superior: está na **barra de ícones à esquerda**.
 
 ## Relacionado

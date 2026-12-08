@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:16:54.696Z",
+  "generatedAt": "2026-12-08T18:57:56.895Z",
   "items": [
     {
       "path": "/",
@@ -937,7 +937,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-08",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1005,7 +1005,7 @@
         "/pt-pt/primeiros-passos/",
         "/pt-pt/referencia/botoes/"
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-08",
       "status": "",
       "draft": false,
       "noindex": false
@@ -1316,6 +1316,29 @@
       "noindex": false
     },
     {
+      "path": "/pt-pt/funcionalidades/pimo-arte/",
+      "file": "pages/pt-pt/funcionalidades/pimo-arte.mdx",
+      "title": "PIMO Arte",
+      "description": "Módulo PIMO Arte no PIMO PRO: texto árabe, pré-visualização e exportação para produção laser, separado do editor de mobiliário.",
+      "author": "",
+      "category": "funcionalidade",
+      "tags": [
+        "arte",
+        "laser",
+        "texto"
+      ],
+      "related": [
+        "/pt-pt/funcionalidades/configurador-3d/",
+        "/pt-pt/funcionalidades/conta-e-acesso/",
+        "/pt-pt/guias-utilizador/exportacao/",
+        "/pt-pt/referencia/botoes/"
+      ],
+      "lastUpdated": "2026-12-08",
+      "status": "",
+      "draft": false,
+      "noindex": false
+    },
+    {
       "path": "/pt-pt/funcionalidades/pimo-trak/",
       "file": "pages/pt-pt/funcionalidades/pimo-trak.mdx",
       "title": "PIMO-TRAK",
@@ -1435,7 +1458,7 @@
       "path": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "file": "pages/pt-pt/funcionalidades/sala-e-ambiente.mdx",
       "title": "Sala e ambiente",
-      "description": "Configure a sala 3D no PIMO PRO: contorno fechado com cantos em mitre, HUD PIMO Info, cutaway opaco, formas com diagrama e cotas.",
+      "description": "Configure a sala 3D no PIMO PRO: contorno fechado com mitre, HUD PIMO Info, cutaway opaco, aberturas estáveis, limites ao encolher e acabamentos.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -2045,7 +2068,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-08",
       "status": "implemented",
       "draft": false,
       "noindex": false

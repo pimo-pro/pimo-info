@@ -140,6 +140,29 @@ Manter `status` alinhado com o criativo (`em-desenvolvimento` / `parcial` / `dis
 
 **Página nova:** ver secção [Criar página nova](#criar-página-nova).
 
+Para **PIMO Arte** (`/arte`, menu Projetos PIMO): ver [`funcionalidades` (PIMO Arte)](#funcionalidades-pimo-arte).
+
+---
+
+### `funcionalidades` (PIMO Arte)
+
+Módulo de texto árabe e exportação laser (rota `/arte`), isolado do editor de mobiliário. Só o que o utilizador final vê.
+
+| O quê | Onde no pimo.info |
+|---|---|
+| Página canónica | `/pt-pt/funcionalidades/pimo-arte/` → `pages/pt-pt/funcionalidades/pimo-arte.mdx` |
+| Feature | `data/features.js` (`id: pimo-arte`) |
+| Índice funcionalidades | `pages/pt-pt/funcionalidades/index.mdx`, `_meta.js` |
+| Conta / acesso (abre sem login) | `/pt-pt/funcionalidades/conta-e-acesso/` |
+| Botões | `data/buttons.js` (`nav-app-arte`, `header-projects-switcher`) |
+| Glossário | `data/glossary.js` (PIMO Arte) |
+| Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
+| Cobertura | `route-arte`, `domain-arte` em `scripts/generate-coverage.cjs` |
+
+**Adicionado / alterado:** actualizar texto árabe, pré-visualização, exportação laser, abertura sem login e isolamento do editor; regenerar artefactos.  
+**Removido:** marcar na página se o módulo ou o atalho do menu deixar de existir; actualizar botões e cobertura.  
+**Ignorar:** detalhe interno de fontes/rotas SPA, caminhos de código, painéis de administração, inventário £N / btnids.
+
 ---
 
 ### `exportacao`
@@ -230,7 +253,7 @@ Sala / Salão no editor 3D (rota `/`, painel Sala). Só o que o utilizador final
 | Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
 | Cobertura | `domain-room` em `scripts/generate-coverage.cjs` |
 
-**Adicionado / alterado:** actualizar **PIMO Info HUD** (medidas no canto inferior esquerdo, só com o cartão Salão aberto), atalho Salão na **barra de ícones à esquerda**, cartão limpo (**?** e **×** na mesma linha do ícone; cartões de forma mais pequenos), formas em **contorno fechado** com **cantos em mitre** (Retangular, Aberta com pontas a esquadro, Em L, Em U; piso e tecto no mesmo contorno; projectos antigos com o mesmo aspeto), **cutaway opaco**, lista de paredes e aberturas com **cotas**, botão **Enquadrar sala**, confirmação de medidas ao sair do campo, limites com bloqueio, aberturas limitadas à parede, **acabamentos cosméticos**, **Tecto visível**, **folgas para remate**, portas, colunas/vigas, marcadores, e a nota de que a sala é só contextual; regenerar artefactos.  
+**Adicionado / alterado:** actualizar **PIMO Info HUD**, atalho na **barra de ícones à esquerda**, cartão limpo (**?** / **×**), **contorno fechado** com **mitre**, **cutaway opaco**, cotas, **aberturas estáveis** (distância sem saltos; dobradiça/direcção/arco sem deslocar), **piso visível em perspectiva**, **Enquadrar sala**, limites ao **encolher** (caixas para dentro; X/Y/Z), **Bloquear sala** (paredes no viewer e zonas desactivadas), acabamentos, **Tecto visível**, folgas, portas, colunas/vigas, marcadores, e a nota de que a sala é só contextual; regenerar artefactos.  
 **Removido:** marcar o **rótulo 3D da zona** (deixou de existir); marcar se o painel ou um preset deixar de existir; actualizar botões e cobertura.  
 **Ignorar:** detalhe interno do motor de sala, footprints AABB, inventário interno de botões (£N / btnids), caminhos de código, painéis de administração.
 

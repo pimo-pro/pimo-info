@@ -1,12 +1,12 @@
 # Matriz de cobertura PIMO PRO → pimo.info
 
-Gerado: 2026-12-08T18:16:55.172Z
+Gerado: 2026-12-08T18:57:57.373Z
 
-Total de itens: **68**
+Total de itens: **70**
 
 | Estado | Quantidade |
 |---|---|
-| coberto | 66 |
+| coberto | 68 |
 | em-desenvolvimento | 2 |
 
 | ID | Tipo | Nome | Página | Estado |
@@ -26,6 +26,7 @@ Total de itens: **68**
 | route-projetos-analise | route | Análise de projeto | [/pt-pt/funcionalidades/analise-projetos/](/pt-pt/funcionalidades/analise-projetos/) | coberto |
 | route-nesting-v3 | route | Nesting v3 | [/pt-pt/sistemas-pimo/pimo-nesting/](/pt-pt/sistemas-pimo/pimo-nesting/) | coberto |
 | route-legacy-root | route | Configurador legado / projeto | [/pt-pt/funcionalidades/configurador-3d/](/pt-pt/funcionalidades/configurador-3d/) | coberto |
+| route-arte | route | PIMO Arte | [/pt-pt/funcionalidades/pimo-arte/](/pt-pt/funcionalidades/pimo-arte/) | coberto |
 | route-ajuda | route | Ajuda in-app | [/pt-pt/guias-utilizador/](/pt-pt/guias-utilizador/) | coberto |
 | route-whats-new | route | Novidades in-app | [/pt-pt/novidades/](/pt-pt/novidades/) | coberto |
 | route-industrial | route | Industrial home | [/pt-pt/sistemas-pimo/pimo-industrial/](/pt-pt/sistemas-pimo/pimo-industrial/) | coberto |
@@ -63,6 +64,7 @@ Total de itens: **68**
 | domain-budget | domain | Orçamentos | [/pt-pt/funcionalidades/orcamentos/](/pt-pt/funcionalidades/orcamentos/) | coberto |
 | domain-photo | domain | Modo foto | [/pt-pt/funcionalidades/modo-foto/](/pt-pt/funcionalidades/modo-foto/) | coberto |
 | domain-room | domain | Sala e ambiente | [/pt-pt/funcionalidades/sala-e-ambiente/](/pt-pt/funcionalidades/sala-e-ambiente/) | coberto |
+| domain-arte | domain | PIMO Arte | [/pt-pt/funcionalidades/pimo-arte/](/pt-pt/funcionalidades/pimo-arte/) | coberto |
 | domain-remates | domain | Remates e acabamentos | [/pt-pt/funcionalidades/remates/](/pt-pt/funcionalidades/remates/) | coberto |
 | domain-move | domain | Mover e posicionar | [/pt-pt/guias-utilizador/mover-e-posicionar/](/pt-pt/guias-utilizador/mover-e-posicionar/) | coberto |
 | domain-shortcuts | domain | Atalhos de teclado | [/pt-pt/guias-utilizador/atalhos-teclado/](/pt-pt/guias-utilizador/atalhos-teclado/) | coberto |

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T18:16:55.172Z",
+  "generatedAt": "2026-12-08T18:57:57.373Z",
   "totals": {
-    "items": 68,
+    "items": 70,
     "byStatus": {
-      "coberto": 66,
+      "coberto": 68,
       "em-desenvolvimento": 2
     }
   },
@@ -150,6 +150,16 @@
       "page": "/pt-pt/funcionalidades/configurador-3d/",
       "status": "coberto",
       "notes": "Início sem recarregar rota; zoom mais suave; altura corpo/pés/total; ajuda nas profundidades; aviso sem WebGL; memória local cheia; 404 real (dez 2026)",
+      "pageExists": true
+    },
+    {
+      "id": "route-arte",
+      "kind": "route",
+      "name": "PIMO Arte",
+      "purpose": "Texto árabe, pré-visualização e exportação laser",
+      "page": "/pt-pt/funcionalidades/pimo-arte/",
+      "status": "coberto",
+      "notes": "Abre sem login; menu Projetos PIMO ✦ PIMO Arte; isolado do editor de mobiliário (dez 2026)",
       "pageExists": true
     },
     {
@@ -497,7 +507,17 @@
       "purpose": "Salão 3D: contorno fechado com mitre, HUD PIMO Info, presets, acabamentos, folgas, portas, colunas/vigas e instalações",
       "page": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "status": "coberto",
-      "notes": "HUD medidas (sem rótulo 3D zona); atalho na barra esquerda; cartão limpo (?/×); contorno fechado mitre; cutaway opaco; cotas; acabamentos; Tecto visível; folgas; portas; colunas/vigas; instalações; só contextual",
+      "notes": "HUD; mitre; cutaway opaco; aberturas estáveis; piso em perspectiva; encolher traz caixas; X/Y/Z com limites; Bloquear sala desactiva paredes/zonas; acabamentos; folgas; só contextual",
+      "pageExists": true
+    },
+    {
+      "id": "domain-arte",
+      "kind": "domain",
+      "name": "PIMO Arte",
+      "purpose": "Texto árabe e artefactos laser",
+      "page": "/pt-pt/funcionalidades/pimo-arte/",
+      "status": "coberto",
+      "notes": "Menu Projetos PIMO; /arte sem login; isolado do editor de mobiliário (dez 2026)",
       "pageExists": true
     },
     {
@@ -517,6 +537,7 @@
       "purpose": "Manipulação no viewport",
       "page": "/pt-pt/guias-utilizador/mover-e-posicionar/",
       "status": "coberto",
+      "notes": "Limites da sala: encolher traz caixas; X/Y/Z; Bloquear sala desactiva paredes/zonas (dez 2026)",
       "pageExists": true
     },
     {

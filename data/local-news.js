@@ -6,6 +6,24 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-08g",
+    title: "PIMO Arte: texto árabe e exportação laser",
+    description:
+      "Passa a existir o módulo PIMO Arte, aberto pelo menu Projetos PIMO no cabeçalho (✦ PIMO Arte). Permite criar texto árabe, pré-visualizar e exportar artefactos de produção laser, isolado do editor de mobiliário. A página /arte abre sem exigir login, como o editor.",
+    publishedAt: "2026-12-08T20:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
+    version: "2026-12-08f",
+    title: "Salão: aberturas estáveis, piso em perspectiva e limites ao encolher",
+    description:
+      "Ao editar a distância da porta ou janela, a posição deixa de saltar; mudar dobradiça, direcção ou arco já não desloca a abertura. O piso com acabamento fica visível em perspectiva. Ao encolher a sala, as caixas são trazidas para dentro do espaço útil; as posições X/Y/Z no painel também respeitam os limites. Com Bloquear sala, a edição de paredes no viewer e as zonas ficam desactivadas.",
+    publishedAt: "2026-12-08T19:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-08e",
     title: "Salão: HUD PIMO Info, contorno fechado e cartão limpo",
     description:

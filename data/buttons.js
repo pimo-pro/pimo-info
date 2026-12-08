@@ -1582,6 +1582,20 @@ export const buttons = [
     ]
   },
   {
+    "id": "nav-app-arte",
+    "label": "✦ PIMO Arte",
+    "iconName": "projects",
+    "icon": null,
+    "shortcut": null,
+    "area": "header",
+    "location": "No topo, menu Projetos PIMO",
+    "action": "Abre o módulo PIMO Arte (/arte).",
+    "effects": "Entra na área de texto árabe e exportação laser, isolada do editor de mobiliário. Abre sem exigir login.",
+    "featureIds": [
+      "pimo-arte"
+    ]
+  },
+  {
     "id": "nav-app-drill",
     "label": "PIMO DRILL",
     "iconName": "projects",
@@ -1689,10 +1703,11 @@ export const buttons = [
     "shortcut": null,
     "area": "header",
     "location": "No topo do ecrã",
-    "action": "Abre o menu de troca entre PIMO PRO / TRAK / PROJETOS / NESTING / Industrial / DRILL.",
-    "effects": "O ecrã e o projeto atualizam-se conforme a ação.",
+    "action": "Abre o menu de troca entre PIMO PRO / Arte / TRAK / PROJETOS / NESTING / Industrial / DRILL.",
+    "effects": "O ecrã e o projeto atualizam-se conforme a ação. PIMO Arte abre /arte sem exigir login.",
     "featureIds": [
       "configurador-3d",
+      "pimo-arte",
       "conta-e-acesso"
     ]
   },
@@ -4017,7 +4032,22 @@ export const buttons = [
     "area": "paineis-laterais",
     "location": "No painel Sala, aberturas da parede activa",
     "action": "Adiciona uma porta (ou porta de correr) na parede activa e controla lado, direcção e arco de abertura.",
-    "effects": "A abertura não pode ficar maior do que a parede. Pode definir lado, direcção e arco. Com bloqueio activo, fica desactivada.",
+    "effects": "A abertura não pode ficar maior do que a parede. Pode definir lado, direcção e arco sem deslocar a posição. Com bloqueio activo, fica desactivada.",
+    "featureIds": [
+      "sala-e-ambiente",
+      "configurador-3d"
+    ]
+  },
+  {
+    "id": "sala-bloquear",
+    "label": "Bloquear sala",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No cartão Salão",
+    "action": "Activa ou desactiva o bloqueio da sala.",
+    "effects": "Com bloqueio activo, as caixas respeitam os limites (inclui encolher a sala e posições X/Y/Z). A edição de paredes no viewer e as zonas ficam desactivadas.",
     "featureIds": [
       "sala-e-ambiente",
       "configurador-3d"

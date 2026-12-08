@@ -26,6 +26,7 @@ export default {
   "conta-e-acesso": "Conta e acesso",
   "modo-foto": "Modo foto",
   "sala-e-ambiente": "Sala e ambiente",
+  "pimo-arte": "PIMO Arte",
   remates: "Remates",
   "relatorio-final": "Relatório final",
   "analise-projetos": "Análise de projetos",
