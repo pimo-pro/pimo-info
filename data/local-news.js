@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-08b",
+    title: "Salão: folgas para remate, portas e instalações",
+    description:
+      "O Salão mostra a folga para remate (por exemplo, faltam 23 mm) e permite aplicar essa medida nos remates existentes. Há auto-ocultar paredes à frente da câmara, controlo completo de portas (lado, direcção, arco), colunas e vigas, e marcadores de instalações (tomada, interruptor, água, esgoto). A sala continua só contextual e não altera a lista de corte, os ficheiros CNC nem o PDF.",
+    publishedAt: "2026-12-08T14:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-08a",
     title: "Salão: presets de forma, Enquadrar sala e limites",
     description:

@@ -187,7 +187,7 @@ export const features = [
     id: "sala-e-ambiente",
     name: "Sala e ambiente",
     summary:
-      "Sala 3D no Salão: presets Retangular, Aberta, Em L e Em U, Enquadrar sala, edição estável ao confirmar medidas, limites com bloqueio activo e aberturas limitadas à parede.",
+      "Sala 3D no Salão: presets, Enquadrar sala, folgas para remate, auto-ocultar paredes à frente da câmara, portas com lado/direcção/arco, colunas e vigas, e marcadores de instalações. Continua só contextual (fora da lista de corte, CNC e PDF).",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/sala-e-ambiente/",
     tags: ["sala", "ambiente"],
@@ -205,7 +205,7 @@ export const features = [
     id: "remates",
     name: "Remates",
     summary:
-      "Acabamentos associados aos módulos, incluindo o tipo Remate Completo.",
+      "Acabamentos associados aos módulos, incluindo o tipo Remate Completo. No Salão pode ver a folga até à parede e aplicá-la nos remates existentes.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/remates/",
     tags: ["acabamentos"],

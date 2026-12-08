@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:31:59.300Z",
+  "generatedAt": "2026-12-08T11:38:52.612Z",
   "items": [
     {
       "path": "/",
@@ -1411,7 +1411,7 @@
       "path": "/pt-pt/funcionalidades/remates/",
       "file": "pages/pt-pt/funcionalidades/remates.mdx",
       "title": "Remates e acabamentos",
-      "description": "Remates, rodapés e acabamentos de caixa no PIMO PRO, incluindo Remate Completo.",
+      "description": "Remates, rodapés e acabamentos de caixa no PIMO PRO, incluindo Remate Completo e folgas a partir do Salão.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -1423,9 +1423,10 @@
         "/pt-pt/guias-utilizador/criar-caixa/",
         "/pt-pt/guias-utilizador/desenho-tecnico/",
         "/pt-pt/funcionalidades/materiais/",
-        "/pt-pt/funcionalidades/configurador-3d/"
+        "/pt-pt/funcionalidades/configurador-3d/",
+        "/pt-pt/funcionalidades/sala-e-ambiente/"
       ],
-      "lastUpdated": "2026-11-03",
+      "lastUpdated": "2026-12-08",
       "status": "",
       "draft": false,
       "noindex": false
@@ -1434,7 +1435,7 @@
       "path": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "file": "pages/pt-pt/funcionalidades/sala-e-ambiente.mdx",
       "title": "Sala e ambiente",
-      "description": "Configure a sala 3D no PIMO PRO: presets de forma, Enquadrar sala, limites com bloqueio activo, aberturas e rótulos em português.",
+      "description": "Configure a sala 3D no PIMO PRO: presets, Enquadrar sala, folgas para remate, portas com lado e arco, colunas, vigas e marcadores de instalações.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -1445,7 +1446,8 @@
       "related": [
         "/pt-pt/funcionalidades/modo-foto/",
         "/pt-pt/funcionalidades/definicoes/",
-        "/pt-pt/funcionalidades/configurador-3d/"
+        "/pt-pt/funcionalidades/configurador-3d/",
+        "/pt-pt/funcionalidades/remates/"
       ],
       "lastUpdated": "2026-12-08",
       "status": "",

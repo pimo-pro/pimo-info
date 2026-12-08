@@ -987,7 +987,7 @@ export const buttons = [
     "area": "barra-superior",
     "location": "Na barra superior do espaço de trabalho 3D",
     "action": "Abre/fecha o painel Salão de configuração da sala.",
-    "effects": "Abre o painel com dimensões, presets de forma, Enquadrar sala, paredes e aberturas.",
+    "effects": "Abre o painel com dimensões, presets, Enquadrar sala, folgas para remate, portas, colunas, vigas e marcadores de instalações.",
     "featureIds": [
       "sala-e-ambiente",
       "configurador-3d"
@@ -3974,11 +3974,140 @@ export const buttons = [
     "shortcut": null,
     "area": "paineis-laterais",
     "location": "No painel Sala, aberturas da parede activa",
-    "action": "Adiciona uma porta (ou porta de correr) na parede activa.",
-    "effects": "A abertura não pode ficar maior do que a parede. Com bloqueio activo, fica desactivada.",
+    "action": "Adiciona uma porta (ou porta de correr) na parede activa e controla lado, direcção e arco de abertura.",
+    "effects": "A abertura não pode ficar maior do que a parede. Pode definir lado, direcção e arco. Com bloqueio activo, fica desactivada.",
     "featureIds": [
       "sala-e-ambiente",
       "configurador-3d"
+    ]
+  },
+  {
+    "id": "sala-folga-remate",
+    "label": "Folga para remate",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala (Salão), com sala e móveis",
+    "action": "Mostra a folga entre o móvel e a parede (por exemplo, faltam 23 mm).",
+    "effects": "Apresenta a medida em milímetros. Não altera por si a lista de corte, o CNC nem o PDF.",
+    "featureIds": [
+      "sala-e-ambiente",
+      "remates"
+    ]
+  },
+  {
+    "id": "sala-aplicar-folga-remate",
+    "label": "Aplicar folga nos remates",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala (Salão), com folga calculada",
+    "action": "Aplica a folga mostrada nos remates existentes do projecto.",
+    "effects": "Actualiza a medida dos remates existentes com a folga da sala. A sala continua contextual face à lista de corte e ao CNC.",
+    "featureIds": [
+      "sala-e-ambiente",
+      "remates"
+    ]
+  },
+  {
+    "id": "sala-auto-ocultar-paredes",
+    "label": "Ocultar paredes à frente",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala (Salão) e vistas da câmara",
+    "action": "Oculta automaticamente as paredes que ficam à frente da câmara.",
+    "effects": "As paredes da frente deixam de tapar o mobiliário enquanto orbitar ou na visita virtual.",
+    "featureIds": [
+      "sala-e-ambiente",
+      "configurador-3d"
+    ]
+  },
+  {
+    "id": "sala-add-coluna",
+    "label": "Coluna",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala (Salão)",
+    "action": "Adiciona uma coluna na divisão.",
+    "effects": "Marca uma coluna no ambiente 3D para contexto de layout. Não entra na lista de corte nem no PDF técnico.",
+    "featureIds": [
+      "sala-e-ambiente"
+    ]
+  },
+  {
+    "id": "sala-add-viga",
+    "label": "Viga",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala (Salão)",
+    "action": "Adiciona uma viga na divisão.",
+    "effects": "Marca uma viga no ambiente 3D para contexto de layout. Não entra na lista de corte nem no PDF técnico.",
+    "featureIds": [
+      "sala-e-ambiente"
+    ]
+  },
+  {
+    "id": "sala-marcador-tomada",
+    "label": "Tomada",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala, marcadores de instalações",
+    "action": "Coloca um marcador de tomada na parede ou zona activa.",
+    "effects": "Mostra a posição da tomada no ambiente. Só contextual; não altera fabrico nem exportação.",
+    "featureIds": [
+      "sala-e-ambiente"
+    ]
+  },
+  {
+    "id": "sala-marcador-interruptor",
+    "label": "Interruptor",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala, marcadores de instalações",
+    "action": "Coloca um marcador de interruptor na parede ou zona activa.",
+    "effects": "Mostra a posição do interruptor no ambiente. Só contextual; não altera fabrico nem exportação.",
+    "featureIds": [
+      "sala-e-ambiente"
+    ]
+  },
+  {
+    "id": "sala-marcador-agua",
+    "label": "Água",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala, marcadores de instalações",
+    "action": "Coloca um marcador de ponto de água na divisão.",
+    "effects": "Mostra a posição da água no ambiente. Só contextual; não altera fabrico nem exportação.",
+    "featureIds": [
+      "sala-e-ambiente"
+    ]
+  },
+  {
+    "id": "sala-marcador-esgoto",
+    "label": "Esgoto",
+    "iconName": "room",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "No painel Sala, marcadores de instalações",
+    "action": "Coloca um marcador de esgoto na divisão.",
+    "effects": "Mostra a posição do esgoto no ambiente. Só contextual; não altera fabrico nem exportação.",
+    "featureIds": [
+      "sala-e-ambiente"
     ]
   },
   {

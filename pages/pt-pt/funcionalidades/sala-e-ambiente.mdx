@@ -1,6 +1,6 @@
 ---
 title: Sala e ambiente
-description: "Configure a sala 3D no PIMO PRO: presets de forma, Enquadrar sala, limites com bloqueio activo, aberturas e rótulos em português."
+description: "Configure a sala 3D no PIMO PRO: presets, Enquadrar sala, folgas para remate, portas com lado e arco, colunas, vigas e marcadores de instalações."
 category: funcionalidade
 tags:
   - sala
@@ -10,6 +10,7 @@ related:
   - /pt-pt/funcionalidades/modo-foto/
   - /pt-pt/funcionalidades/definicoes/
   - /pt-pt/funcionalidades/configurador-3d/
+  - /pt-pt/funcionalidades/remates/
 lastUpdated: 2026-12-08
 ---
 
@@ -27,6 +28,7 @@ Isto ajuda a:
 
 - mostrar ao cliente como o móvel ocupa a parede ou o canto;
 - alinhar módulos aos limites da sala quando o **bloqueio** está activo;
+- ver a folga até à parede e aplicá-la nos remates existentes;
 - preparar uma vista mais realista antes de descarregar uma imagem.
 
 ## Forma da sala e Enquadrar
@@ -40,21 +42,41 @@ No painel Sala, em **Forma da sala**, há presets:
 
 Com a sala criada, o botão **Enquadrar sala** ajusta a câmara para mostrar toda a divisão (vista isométrica). Os valores numéricos (largura, profundidade, altura, espessura e comprimento de parede) só confirmam ao sair do campo ou com Enter, para a edição ficar estável enquanto escreve.
 
+## Folgas para remate
+
+O Salão mostra a **folga para remate** entre o móvel e a parede (por exemplo, «faltam 23 mm»). Pode **aplicar essa medida** nos remates que já existem no projeto, para o acabamento acompanhar o vão real da divisão.
+
+A sala continua só contextual: esta ajuda de medida **não altera** a lista de corte, os ficheiros CNC nem o PDF técnico por si só. Os remates de fabrico continuam a gerir-se no fluxo normal de [remates](/pt-pt/funcionalidades/remates/).
+
 ## Limites, bloqueio e aberturas
 
 Com o **bloqueio da sala** activo, as caixas respeitam os limites da divisão: não atravessam paredes nem ficam fora ao redimensionar a sala. Enquanto a sala está bloqueada, não altera dimensões, presets nem aberturas até desbloquear.
 
 Portas e janelas (incluindo de correr) **não podem ficar maiores do que a parede** onde estão. Ao editar largura ou altura da abertura, o PIMO PRO limita o tamanho à parede hospedeira.
 
+Nas portas da sala tem controlo completo de **lado**, **direcção** e **arco** de abertura, para a porta abrir como na divisão real.
+
+## Colunas, vigas e instalações
+
+No Salão pode marcar elementos da divisão que influenciam o layout:
+
+- **colunas** e **vigas**;
+- marcadores de instalações: **tomada**, **interruptor**, **água** e **esgoto**.
+
+Estes elementos servem para apresentar e posicionar o mobiliário com contexto. Continuam fora da lista de corte, dos ficheiros CNC e do PDF técnico.
+
+## Câmara e paredes
+
+A sala pode **ocultar automaticamente as paredes à frente da câmara**, para não tapar o mobiliário enquanto orbitar ou entrar na visita virtual. No menu de **vistas da câmara**, os rótulos estão em português (vista superior, frontal, isométrica, etc.).
+
 ## Onde está no ecrã
 
 - Na **barra superior** do espaço de trabalho 3D, o controlo **Salão** abre ou fecha o painel da sala.
-- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma, enquadra a vista, gere paredes e aberturas, e usa a **visita virtual** (navegação em 1.ª pessoa).
+- No **painel Sala** cria a sala, aplica dimensões, escolhe a forma, enquadra a vista, gere paredes e aberturas, colunas, vigas e marcadores, e usa a **visita virtual** (navegação em 1.ª pessoa).
 - Opções de ambiente também aparecem nas **definições** da aplicação, quando disponíveis.
 - No **menu de contexto**, pode haver ações ligadas ao encaixe à sala.
-- No menu de **vistas da câmara**, os rótulos estão em português (vista superior, frontal, isométrica, etc.).
 
-A sala não substitui o layout de produção: paredes e ambiente **não entram** no Desenho Técnico (PDF).
+A sala não substitui o layout de produção: paredes, ambiente e marcadores **não entram** no Desenho Técnico (PDF) nem mudam a lista de corte ou a exportação CNC.
 
 ## Para que serve
 
@@ -65,8 +87,10 @@ Fluxo típico:
 1. Desenhe e posicione os módulos.
 2. Abra o Salão, escolha um preset de forma ou ajuste as dimensões.
 3. Confirme os valores ao sair dos campos; use **Enquadrar sala** se precisar de ver o conjunto.
-4. Active o bloqueio se quiser manter as caixas dentro dos limites.
-5. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
+4. Veja a folga para remate e, se fizer sentido, aplique-a nos remates existentes.
+5. Ajuste portas (lado, direcção, arco), colunas, vigas ou marcadores de instalações se a divisão o pedir.
+6. Active o bloqueio se quiser manter as caixas dentro dos limites.
+7. Passe ao [modo foto](/pt-pt/funcionalidades/modo-foto/) se quiser capturar a vista.
 
 ## O que acontece a seguir
 
@@ -74,18 +98,20 @@ Depois de configurar a sala, pode:
 
 - continuar a editar módulos normalmente (mover, rodar, materiais);
 - entrar no modo foto para descarregar a imagem;
-- gerar o design 3D e exportar ficheiros de produção (a sala continua fora do PDF técnico e do Desenho Técnico).
+- gerar o design 3D e exportar ficheiros de produção (a sala continua fora do PDF técnico, da lista de corte e do Desenho Técnico).
 
 ## Dicas
 
 - Trate a sala como cenário de apresentação, não como peça de fabrico.
 - Se a vista parece «apertada», use **Enquadrar sala** ou ajuste as dimensões antes de culpar o módulo.
 - Com bloqueio activo, desbloqueie a sala antes de mudar forma, medidas ou aberturas.
-- Para medidas de montagem, use cotas no viewport ou o Desenho Técnico, não a escala visual da sala.
+- Use a folga mostrada no Salão para alinhar remates ao vão; confirme depois no fluxo de remates se a peça de fabrico está correcta.
+- Para medidas de montagem oficiais, use cotas no viewport ou o Desenho Técnico, não só a escala visual da sala.
 
 ## Erros comuns
 
-- Esperar cotas de paredes no Desenho Técnico: o ambiente arquitectónico é excluído de propósito.
+- Esperar cotas de paredes, colunas ou tomadas no Desenho Técnico: o ambiente arquitectónico é excluído de propósito.
+- Pensar que aplicar a folga no Salão já altera a lista de corte ou o CNC: a sala é só contexto; a produção segue o fluxo normal.
 - Tentar pôr uma porta ou janela maior do que a parede: o tamanho fica limitado à parede.
 - Ligar o modo foto sem ter a sala ou a iluminação mínimas: a captura fica pobre.
 - Confundir painel Sala com painel Materiais ou Móveis.
@@ -96,11 +122,13 @@ Depois de configurar a sala, pode:
 - [Modo foto](/pt-pt/funcionalidades/modo-foto/)
 - [Definições](/pt-pt/funcionalidades/definicoes/)
 - [Configurador 3D](/pt-pt/funcionalidades/configurador-3d/)
+- [Remates](/pt-pt/funcionalidades/remates/)
 
 <RelatedLinks
   items={[
     { href: "/pt-pt/funcionalidades/modo-foto/", label: "Modo foto" },
     { href: "/pt-pt/funcionalidades/configurador-3d/", label: "Configurador 3D" },
+    { href: "/pt-pt/funcionalidades/remates/", label: "Remates" },
     { href: "/pt-pt/guias-utilizador/mover-e-posicionar/", label: "Mover e posicionar" },
     { href: "/pt-pt/guias-utilizador/desenho-tecnico/", label: "Guia do Desenho Técnico" },
   ]}

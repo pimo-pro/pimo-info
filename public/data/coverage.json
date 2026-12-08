@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:31:59.770Z",
+  "generatedAt": "2026-12-08T11:38:53.044Z",
   "totals": {
     "items": 68,
     "byStatus": {
@@ -494,10 +494,10 @@
       "id": "domain-room",
       "kind": "domain",
       "name": "Sala e ambiente",
-      "purpose": "Salão 3D: presets, Enquadrar sala, bloqueio e aberturas",
+      "purpose": "Salão 3D: presets, folgas para remate, portas, colunas/vigas e instalações",
       "page": "/pt-pt/funcionalidades/sala-e-ambiente/",
       "status": "coberto",
-      "notes": "Presets Retangular/Aberta/Em L/Em U; limites com bloqueio; aberturas ≤ parede",
+      "notes": "Folgas para remate; auto-ocultar paredes; portas lado/direcção/arco; colunas/vigas; tomadas/água/esgoto; só contextual",
       "pageExists": true
     },
     {

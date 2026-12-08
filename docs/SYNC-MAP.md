@@ -230,7 +230,7 @@ Sala / Salão no editor 3D (rota `/`, painel Sala). Só o que o utilizador final
 | Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
 | Cobertura | `domain-room` em `scripts/generate-coverage.cjs` |
 
-**Adicionado / alterado:** actualizar presets de forma (Retangular, Aberta, Em L, Em U), botão **Enquadrar sala**, confirmação de medidas ao sair do campo, limites das caixas com bloqueio activo, aberturas limitadas à parede, rótulos da câmara e da visita virtual em português; regenerar artefactos.  
+**Adicionado / alterado:** actualizar presets de forma (Retangular, Aberta, Em L, Em U), botão **Enquadrar sala**, confirmação de medidas ao sair do campo, limites das caixas com bloqueio activo, aberturas limitadas à parede, **folgas para remate** (mostrar e aplicar medida), auto-ocultar paredes à frente da câmara, controlo completo de portas (lado, direcção, arco), colunas/vigas, marcadores de instalações (tomada, interruptor, água, esgoto), e a nota de que a sala é só contextual (fora de lista de corte, CNC e PDF); regenerar artefactos.  
 **Removido:** marcar na página se o painel ou um preset deixar de existir; actualizar botões e cobertura.  
 **Ignorar:** detalhe interno do motor de sala, footprints AABB, caminhos de código, painéis de administração.
 
