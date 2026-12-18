@@ -1,20 +1,23 @@
 ---
 title: "PIMO DRILL"
-description: "Sistema próprio de furação (UI 2D/3D) em https://pimo.pro/industrial/pimo-drill, estado em desenvolvimento."
+description: "Furação 2D/3D em pimo.pro/industrial/pimo-drill: face do furo nas vistas; rasgos importados só para leitura."
 category: sistemas
 tags:
   - sistemas
   - pimo-drill
 related:
   - /pt-pt/sistemas-pimo/
+  - /pt-pt/sistemas-pimo/pimo-industrial/
+  - /pt-pt/funcionalidades/exportacao-tcn-drill-xml/
   - /pt-pt/como-funciona/
   - /pt-pt/referencia/botoes/
   - /pt-pt/glossario/
-lastUpdated: 2026-10-07
+lastUpdated: 2026-12-18
 status: implemented
 ---
 
 import { SystemDetail } from "../../../components/SystemsSections"
+import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
 
 # PIMO DRILL
 
@@ -22,4 +25,25 @@ import { SystemDetail } from "../../../components/SystemsSections"
 
 ## Acesso
 
-Rota `/industrial/pimo-drill` com `ProtectedRoute` dedicado (login obrigatório; layout isolado sem TopBar TRAK). Estado de produto continua **em desenvolvimento**; a exportação Drill XML pelo configurador é o caminho paralelo já disponível.
+Rota `/industrial/pimo-drill` (é preciso ter sessão iniciada; ecrã próprio na área industrial). Estado de produto continua **em desenvolvimento**; a exportação Drill XML pelo configurador é o caminho paralelo já disponível.
+
+## Face do furo e rasgos
+
+Na vista **2D/3D**, a **face de cada furo** (face ou espessura) passa a ser considerada, para ver melhor onde a furação se aplica.
+
+Os **rasgos importados** aparecem **só para leitura** no painel e no visualizador 2D. A **edição de rasgos** ainda não está disponível.
+
+## Relacionado
+
+- [PIMO INDUSTRIAL](/pt-pt/sistemas-pimo/pimo-industrial/)
+- [Exportação TCN / Drill XML](/pt-pt/funcionalidades/exportacao-tcn-drill-xml/)
+- [Estações industriais](/pt-pt/funcionalidades/estacoes-industriais/)
+
+<RelatedLinks
+  items={[
+    { href: "/pt-pt/sistemas-pimo/pimo-industrial/", label: "PIMO INDUSTRIAL" },
+    { href: "/pt-pt/funcionalidades/exportacao-tcn-drill-xml/", label: "Exportação TCN / Drill XML" },
+    { href: "/pt-pt/funcionalidades/estacoes-industriais/", label: "Estações industriais" },
+    { href: "/pt-pt/novidades/", label: "Novidades" },
+  ]}
+/>

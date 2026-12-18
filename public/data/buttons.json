@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:57:56.894Z",
+  "generatedAt": "2026-12-18T13:39:42.693Z",
   "areas": [
     {
       "id": "header",
@@ -62,7 +62,7 @@
       "name": "Atalhos de teclado"
     }
   ],
-  "count": 343,
+  "count": 345,
   "items": [
     {
       "id": "kbd-history-h",
@@ -1487,6 +1487,20 @@
       "location": "Na barra superior, ferramentas 3D",
       "action": "Ativa a ferramenta 3D «Selecionar» (evento).",
       "effects": "Define a ferramenta ativa do viewer para select.",
+      "featureIds": [
+        "configurador-3d"
+      ]
+    },
+    {
+      "id": "box-floating-settings",
+      "label": "Definições da caixa (menu radial)",
+      "iconName": "settings",
+      "icon": null,
+      "shortcut": null,
+      "area": "ferramentas-3d",
+      "location": "No editor 3D, ao seleccionar uma caixa (ícone flutuante; pode arrastar)",
+      "action": "Abre um menu radial de atalhos da caixa seleccionada.",
+      "effects": "Mostra atalhos como Mover, Rodar, Dimensões, Porta e Material. Os botões originais continuam no sítio habitual.",
       "featureIds": [
         "configurador-3d"
       ]
@@ -3585,6 +3599,21 @@
       "featureIds": [
         "configurador-3d",
         "conta-e-acesso"
+      ]
+    },
+    {
+      "id": "shares-convite-guest",
+      "label": "Partilhar por convite",
+      "iconName": "projects",
+      "icon": null,
+      "shortcut": null,
+      "area": "paineis-laterais",
+      "location": "Nas partilhas do projeto e na página /convite",
+      "action": "Cria ou abre uma partilha por convite, também sem conta.",
+      "effects": "Quem recebe o link pode abrir a partilha sem ter conta. Criar e abrir voltaram a funcionar de forma estável.",
+      "featureIds": [
+        "conta-e-acesso",
+        "configurador-3d"
       ]
     },
     {

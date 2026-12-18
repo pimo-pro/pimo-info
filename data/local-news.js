@@ -6,6 +6,60 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-18a",
+    title: "Menu radial ao seleccionar uma caixa",
+    description:
+      "Ao seleccionar uma caixa no editor 3D aparece um ícone flutuante de definições (pode arrastar) com um menu radial de atalhos: Mover, Rodar, Dimensões, Porta, Material e outras. Os botões originais continuam no sítio habitual.",
+    publishedAt: "2026-12-18T12:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
+    version: "2026-12-17a",
+    title: "Partilhas por convite sem conta",
+    description:
+      "Voltou a ser possível criar e abrir partilhas por convite sem conta. Antes podia aparecer um erro ao criar ou ao usar um convite.",
+    publishedAt: "2026-12-17T12:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
+    version: "2026-12-10e",
+    title: "PIMO Arte: formas, camadas e exportação de produção",
+    description:
+      "No editor do PIMO Arte pode adicionar rectângulos e elipses, gerir a visibilidade e o bloqueio de camadas, e inserir letras da grelha na placa. A pré-visualização 3D continua a ser uma estimativa visual, não um modelo industrial. A exportação de produção gera um PDF válido dentro do ZIP, aplica a escala às peças, mantém os contornos DXF separados e bloqueia lotes incompletos ou geometria desactualizada depois de alterar texto.",
+    publishedAt: "2026-12-10T16:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
+    version: "2026-12-10d",
+    title: "PIMO DRILL: face do furo e rasgos só leitura",
+    description:
+      "No PIMO DRILL a face de cada furo (face ou espessura) passa a ser considerada na vista 2D/3D. Os rasgos importados aparecem só para leitura no painel e no visualizador 2D; a edição de rasgos ainda não está disponível.",
+    publishedAt: "2026-12-10T15:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
+    version: "2026-12-10c",
+    title: "Industrial: páginas em preparação bem identificadas",
+    description:
+      "As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) passam a indicar claramente que não estão ligadas a dados de produção reais. A página principal do Industrial identifica as peças do canvas como demonstração visual.",
+    publishedAt: "2026-12-10T14:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
+    version: "2026-12-10b",
+    title: "Nesting V3 deixa de gravar o projecto ao abrir",
+    description:
+      "A estação Nesting V3 deixa de gravar automaticamente o projecto do editor e de substituir o estado industrial ao abrir essa página. Continua a poder ler o projecto activo no arranque.",
+    publishedAt: "2026-12-10T13:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-08g",
     title: "PIMO Arte: texto árabe e exportação laser",
     description:

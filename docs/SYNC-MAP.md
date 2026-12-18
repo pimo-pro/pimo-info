@@ -198,6 +198,27 @@ Módulo de texto árabe e exportação laser (rota `/arte`), isolado do editor d
 
 ---
 
+### `sistemas/partilhas`
+
+Partilhas de projecto (conta a conta e convite). Só o que o utilizador final vê. Rota típica `/convite` e fluxos em Meus Projetos.
+
+| O quê | Onde no pimo.info |
+|---|---|
+| Página canónica | `/pt-pt/funcionalidades/conta-e-acesso/` (secção Partilhas) |
+| Guia | `/pt-pt/guias-utilizador/gerir-projetos/` (secção Partilhas) |
+| Sistema | `/pt-pt/sistemas-pimo/pimo-projetos/` + `data/systems.js` (`pimo-projetos`) |
+| Botões | `data/buttons.js` (`shares-*`, `meus-projetos-partilhar`) |
+| FAQ | `/pt-pt/perguntas-frequentes/` |
+| Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
+| Glossário | `data/glossary.js` (PIMO PROJETOS / partilhas) |
+| Cobertura | `domain-auth`, `sys-projetos` em `scripts/generate-coverage.cjs` |
+
+**Adicionado / alterado:** actualizar partilha com conta, convite sem conta, confirmações e nomes visíveis; regenerar artefactos.  
+**Removido:** marcar na página se o convite ou a partilha deixar de existir; actualizar botões e FAQ.  
+**Ignorar:** detalhe interno de tokens, permissões privilegiadas, caminhos de código.
+
+---
+
 ### `sistemas/relatorio-final`
 
 Vista de fecho do projeto (Relatório final). Só o que o utilizador vê na app.

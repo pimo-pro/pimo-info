@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:57:57.373Z",
+  "generatedAt": "2026-12-18T13:39:43.278Z",
   "totals": {
     "items": 70,
     "byStatus": {
@@ -140,6 +140,7 @@
       "purpose": "Motor de nesting Fast/PRO",
       "page": "/pt-pt/sistemas-pimo/pimo-nesting/",
       "status": "coberto",
+      "notes": "Lê projecto activo no arranque; já não grava automaticamente o editor nem substitui estado industrial (dez 2026)",
       "pageExists": true
     },
     {
@@ -149,7 +150,7 @@
       "purpose": "Editor 3D principal",
       "page": "/pt-pt/funcionalidades/configurador-3d/",
       "status": "coberto",
-      "notes": "Início sem recarregar rota; zoom mais suave; altura corpo/pés/total; ajuda nas profundidades; aviso sem WebGL; memória local cheia; 404 real (dez 2026)",
+      "notes": "Menu radial flutuante na caixa seleccionada; Início sem recarregar rota; zoom mais suave; altura corpo/pés/total; ajuda nas profundidades; aviso sem WebGL; memória local cheia; 404 real (dez 2026)",
       "pageExists": true
     },
     {
@@ -159,7 +160,7 @@
       "purpose": "Texto árabe, pré-visualização e exportação laser",
       "page": "/pt-pt/funcionalidades/pimo-arte/",
       "status": "coberto",
-      "notes": "Abre sem login; menu Projetos PIMO ✦ PIMO Arte; isolado do editor de mobiliário (dez 2026)",
+      "notes": "Formas, camadas, letras da grelha; PDF válido no ZIP; DXF separados; estimativa visual 3D; abre sem login (dez 2026)",
       "pageExists": true
     },
     {
@@ -188,6 +189,7 @@
       "purpose": "Hub industrial",
       "page": "/pt-pt/sistemas-pimo/pimo-industrial/",
       "status": "coberto",
+      "notes": "Peças do canvas = demonstração visual; páginas em preparação sem dados de produção reais (dez 2026)",
       "pageExists": true
     },
     {
@@ -278,6 +280,7 @@
       "purpose": "Rastreio de peças",
       "page": "/pt-pt/funcionalidades/estacoes-industriais/",
       "status": "coberto",
+      "notes": "Em preparação: aviso de não ligado a dados de produção reais (dez 2026)",
       "pageExists": true
     },
     {
@@ -287,6 +290,7 @@
       "purpose": "Controlo de qualidade",
       "page": "/pt-pt/funcionalidades/estacoes-industriais/",
       "status": "coberto",
+      "notes": "Em preparação: aviso de não ligado a dados de produção reais (dez 2026)",
       "pageExists": true
     },
     {
@@ -296,6 +300,7 @@
       "purpose": "Rework industrial",
       "page": "/pt-pt/funcionalidades/estacoes-industriais/",
       "status": "coberto",
+      "notes": "Em preparação: aviso de não ligado a dados de produção reais (dez 2026)",
       "pageExists": true
     },
     {
@@ -305,6 +310,7 @@
       "purpose": "Tempos de estação",
       "page": "/pt-pt/funcionalidades/estacoes-industriais/",
       "status": "coberto",
+      "notes": "Em preparação: aviso de não ligado a dados de produção reais (dez 2026)",
       "pageExists": true
     },
     {
@@ -314,6 +320,7 @@
       "purpose": "Log de eventos",
       "page": "/pt-pt/funcionalidades/estacoes-industriais/",
       "status": "coberto",
+      "notes": "Em preparação: aviso de não ligado a dados de produção reais (dez 2026)",
       "pageExists": true
     },
     {
@@ -323,7 +330,7 @@
       "purpose": "Sistema de furação",
       "page": "/pt-pt/sistemas-pimo/pimo-drill/",
       "status": "em-desenvolvimento",
-      "notes": "UI/rota existem; fluxo operativo completo em evolução",
+      "notes": "Face do furo nas vistas 2D/3D; rasgos importados só leitura; edição de rasgos ainda não disponível (dez 2026)",
       "pageExists": true
     },
     {
@@ -343,7 +350,7 @@
       "purpose": "Entrar na conta, terminar sessão, perfil, sessão expirada",
       "page": "/pt-pt/funcionalidades/conta-e-acesso/",
       "status": "coberto",
-      "notes": "Regresso ao ecrã anterior; sessão expirada como navegação normal (out 2026)",
+      "notes": "Partilhas por convite sem conta; regresso ao ecrã anterior; sessão expirada como navegação normal (dez 2026)",
       "pageExists": true
     },
     {
@@ -517,7 +524,7 @@
       "purpose": "Texto árabe e artefactos laser",
       "page": "/pt-pt/funcionalidades/pimo-arte/",
       "status": "coberto",
-      "notes": "Menu Projetos PIMO; /arte sem login; isolado do editor de mobiliário (dez 2026)",
+      "notes": "Rectângulos/elipses; camadas; letras da grelha; PDF no ZIP; DXF separados; estimativa visual 3D (dez 2026)",
       "pageExists": true
     },
     {
@@ -556,7 +563,7 @@
       "purpose": "Catálogo de ações",
       "page": "/pt-pt/referencia/botoes/",
       "status": "coberto",
-      "notes": "Pedir Orçamento e Apagar módulo no Início; preset de material (painel direito) indisponível até o 3D estar pronto (nov 2026)",
+      "notes": "Menu radial flutuante na caixa seleccionada; partilha por convite; Pedir Orçamento e Apagar módulo no Início (dez 2026)",
       "pageExists": true
     },
     {
@@ -595,6 +602,7 @@
       "purpose": "Nesting dedicado",
       "page": "/pt-pt/sistemas-pimo/pimo-nesting/",
       "status": "coberto",
+      "notes": "Sem auto-gravação do editor ao abrir; lê projecto activo (dez 2026)",
       "pageExists": true
     },
     {
@@ -604,7 +612,7 @@
       "purpose": "Módulo industrial",
       "page": "/pt-pt/sistemas-pimo/pimo-industrial/",
       "status": "coberto",
-      "notes": "Produto parcial (canvas demo); documentação de hub/ops completa",
+      "notes": "Canvas demo; páginas em preparação avisam ausência de dados reais (dez 2026)",
       "pageExists": true
     },
     {
@@ -614,6 +622,7 @@
       "purpose": "Furação",
       "page": "/pt-pt/sistemas-pimo/pimo-drill/",
       "status": "em-desenvolvimento",
+      "notes": "Face do furo; rasgos só leitura (dez 2026)",
       "pageExists": true
     },
     {

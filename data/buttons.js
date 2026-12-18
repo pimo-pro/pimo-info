@@ -1512,6 +1512,20 @@ export const buttons = [
     ]
   },
   {
+    "id": "box-floating-settings",
+    "label": "Definições da caixa (menu radial)",
+    "iconName": "settings",
+    "icon": null,
+    "shortcut": null,
+    "area": "ferramentas-3d",
+    "location": "No editor 3D, ao seleccionar uma caixa (ícone flutuante; pode arrastar)",
+    "action": "Abre um menu radial de atalhos da caixa seleccionada.",
+    "effects": "Mostra atalhos como Mover, Rodar, Dimensões, Porta e Material. Os botões originais continuam no sítio habitual.",
+    "featureIds": [
+      "configurador-3d"
+    ]
+  },
+  {
     "id": "header-definicoes",
     "label": "Abrir definições",
     "iconName": "settings",
@@ -3605,6 +3619,21 @@ export const buttons = [
     "featureIds": [
       "configurador-3d",
       "conta-e-acesso"
+    ]
+  },
+  {
+    "id": "shares-convite-guest",
+    "label": "Partilhar por convite",
+    "iconName": "projects",
+    "icon": null,
+    "shortcut": null,
+    "area": "paineis-laterais",
+    "location": "Nas partilhas do projeto e na página /convite",
+    "action": "Cria ou abre uma partilha por convite, também sem conta.",
+    "effects": "Quem recebe o link pode abrir a partilha sem ter conta. Criar e abrir voltaram a funcionar de forma estável.",
+    "featureIds": [
+      "conta-e-acesso",
+      "configurador-3d"
     ]
   },
   {

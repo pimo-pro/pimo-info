@@ -1,25 +1,57 @@
 ---
 title: "PIMO INDUSTRIAL"
-description: "Camada industrial completa: hub, estações e operações."
+description: "Camada industrial: hub com demonstração visual e páginas em preparação bem identificadas."
 category: sistemas
 tags:
   - sistemas
   - pimo-industrial
 related:
   - /pt-pt/sistemas-pimo/
+  - /pt-pt/funcionalidades/modulo-industrial/
+  - /pt-pt/funcionalidades/estacoes-industriais/
+  - /pt-pt/documentacao-tecnica/sistema-industrial/
   - /pt-pt/como-funciona/
   - /pt-pt/referencia/botoes/
   - /pt-pt/glossario/
-lastUpdated: 2026-10-07
+lastUpdated: 2026-12-18
 status: implemented
 ---
 
 import { SystemDetail } from "../../../components/SystemsSections"
+import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
 
 # PIMO INDUSTRIAL
 
 <SystemDetail systemId="pimo-industrial" />
 
-## Hub e operações
+## Hub e demonstração visual
 
-Hub em `/industrial` (login). Operações em `/industrial/operations/*`. A operação CNC redireciona para a estação de nesting de work orders. Documentação consolidada: [Sistema industrial](/pt-pt/documentacao-tecnica/sistema-industrial/).
+Hub em `/industrial` (é preciso ter sessão iniciada). Na **página principal**, as peças do canvas são **demonstração visual**: servem para ler o ecrã e o fluxo, não como dados de produção reais.
+
+Operações em `/industrial/operations/*`. A operação CNC redireciona para a estação de nesting de work orders.
+
+## Páginas ainda em preparação
+
+Estas páginas passam a indicar claramente que **não estão ligadas a dados de produção reais**:
+
+- Eventos
+- Operações
+- Qualidade
+- Retrabalho
+- Tempos
+- Tracking
+- Definições industriais
+
+Use-as para conhecer o ecrã e o fluxo; para trabalho com ordens e estações, siga as [estações industriais](/pt-pt/funcionalidades/estacoes-industriais/) e o [módulo industrial](/pt-pt/funcionalidades/modulo-industrial/).
+
+Documentação consolidada: [Sistema industrial](/pt-pt/documentacao-tecnica/sistema-industrial/).
+
+<RelatedLinks
+  items={[
+    { href: "/pt-pt/funcionalidades/modulo-industrial/", label: "Módulo industrial" },
+    { href: "/pt-pt/funcionalidades/estacoes-industriais/", label: "Estações industriais" },
+    { href: "/pt-pt/sistemas-pimo/pimo-drill/", label: "PIMO DRILL" },
+    { href: "/pt-pt/documentacao-tecnica/sistema-industrial/", label: "Sistema industrial" },
+    { href: "/pt-pt/novidades/", label: "Novidades" },
+  ]}
+/>

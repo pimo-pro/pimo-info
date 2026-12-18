@@ -1,7 +1,71 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-12-08T18:57:57.334Z",
+  "fetchedAt": "2026-12-18T13:39:43.210Z",
   "entries": [
+    {
+      "version": "2026-12-18a",
+      "title": "Menu radial ao seleccionar uma caixa",
+      "description": "Ao seleccionar uma caixa no editor 3D aparece um ícone flutuante de definições (pode arrastar) com um menu radial de atalhos: Mover, Rodar, Dimensões, Porta, Material e outras. Os botões originais continuam no sítio habitual",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "type": "feature",
+      "author": "Equipa PIMO"
+    },
+    {
+      "version": "2026-12-17a",
+      "title": "Partilhas por convite sem conta",
+      "description": "Voltou a ser possível criar e abrir partilhas por convite sem conta. Antes podia aparecer um erro ao criar ou ao usar um convite",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "type": "fix",
+      "author": "Equipa PIMO"
+    },
+    {
+      "version": "v6.1217.1458",
+      "title": "allowlist btnids Arte em listas de camadas",
+      "description": "allowlist btnids Arte em listas de camadas Inclui controlos repetidos por registo em PimoArteWorkspace na allowlist de loops btnids",
+      "publishedAt": "2026-12-15T18:16:56Z",
+      "type": "update",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1213.2213",
+      "title": "Correção: show £N badges only with ?btnids=1 (session-only, purge legacy localStorage); fix duplicate/missing button",
+      "description": "Correção: show £N badges only with ?btnids=1 (session-only, purge legacy localStorage); fix duplicate/missing button numbers - toggle: sessionStorage only, legacy pimo.btnids removed on load\n- UnifiedPopover/MiniHelpTooltip btnId prop; box cards £60-68 rendered\n- btnIdDomProps(key,itemKey): per-item numbers for menus/tabs/toolbars (new £972+; existing numbers unchanged)\n- tests: toggle, no-duplicate guard ()",
+      "publishedAt": "2026-12-13T22:07:57Z",
+      "type": "fix",
+      "author": "pimo.pro bot"
+    },
+    {
+      "version": "2026-12-10e",
+      "title": "PIMO Arte: formas, camadas e exportação de produção",
+      "description": "No editor do PIMO Arte pode adicionar rectângulos e elipses, gerir a visibilidade e o bloqueio de camadas, e inserir letras da grelha na placa. A pré-visualização 3D continua a ser uma estimativa visual, não um modelo industrial. A exportação de produção gera um PDF válido dentro do ZIP, aplica a escala às peças, mantém os contornos DXF separados e bloqueia lotes incompletos ou geometria desactualizada depois de alterar texto",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "type": "feature",
+      "author": "Equipa PIMO"
+    },
+    {
+      "version": "2026-12-10d",
+      "title": "PIMO DRILL: face do furo e rasgos só leitura",
+      "description": "No PIMO DRILL a face de cada furo (face ou espessura) passa a ser considerada na vista 2D/3D. Os rasgos importados aparecem só para leitura no painel e no visualizador 2D; a edição de rasgos ainda não está disponível",
+      "publishedAt": "2026-12-10T15:00:00.000Z",
+      "type": "fix",
+      "author": "Equipa PIMO"
+    },
+    {
+      "version": "2026-12-10c",
+      "title": "Industrial: páginas em preparação bem identificadas",
+      "description": "As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) passam a indicar claramente que não estão ligadas a dados de produção reais. A página principal do Industrial identifica as peças do canvas como demonstração visual",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "type": "fix",
+      "author": "Equipa PIMO"
+    },
+    {
+      "version": "2026-12-10b",
+      "title": "Nesting V3 deixa de gravar o projecto ao abrir",
+      "description": "A estação Nesting V3 deixa de gravar automaticamente o projecto do editor e de substituir o estado industrial ao abrir essa página. Continua a poder ler o projecto activo no arranque",
+      "publishedAt": "2026-12-10T13:00:00.000Z",
+      "type": "fix",
+      "author": "Equipa PIMO"
+    },
     {
       "version": "2026-12-08g",
       "title": "PIMO Arte: texto árabe e exportação laser",
@@ -185,6 +249,14 @@
       "publishedAt": "2026-12-07T22:00:00.000Z",
       "type": "fix",
       "author": "Equipa PIMO"
+    },
+    {
+      "version": "v6.1207.btnids",
+      "title": "Foi adicionado um inventário de todos os botões e ícones do PIMO PRO. Com ?btnids=1 vê os números £N na interface (de",
+      "description": "Foi adicionado um inventário de todos os botões e ícones do PIMO PRO. Com ?btnids=1 vê os números £N na interface (desligado por omissão; ?btnids=0 desliga). No painel Info, o separador Botões lista em português o que cada controlo faz. Os números não entram em PDF, cutlist nem exportações",
+      "publishedAt": "2026-12-07T21:33:17.314Z",
+      "type": "feature",
+      "author": "pimo-pro"
     },
     {
       "version": "2026-12-07i",
@@ -2495,54 +2567,6 @@
       "title": "Novidade: SSOT de mercado PT/EU em pricing.json",
       "description": "Novidade: SSOT de mercado PT/EU em pricing.json",
       "publishedAt": "2026-07-25T18:22:38+01:00",
-      "type": "feature",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0725.1711",
-      "title": "Correção: devolver 404 real para /assets em falta (evitar MIME text/html)",
-      "description": "Correção: devolver 404 real para /assets em falta (evitar MIME text/html)",
-      "publishedAt": "2026-07-25T17:11:22+01:00",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0725.1706",
-      "title": "Correção: registar erros PDF/Layout em invariantes e impedir SPA fallback em /assets",
-      "description": "Correção: registar erros PDF/Layout em invariantes e impedir SPA fallback em /assets",
-      "publishedAt": "2026-07-25T17:05:58+01:00",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0725.1640",
-      "title": "P3.9 - Unificar preços via pricing.json, sync financeiroAdmin e filtrar remates inválidos",
-      "description": "P3.9 - Unificar preços via pricing.json, sync financeiroAdmin e filtrar remates inválidos",
-      "publishedAt": "2026-07-25T16:39:25+01:00",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0725.1413",
-      "title": "P3.9 - Novidades do Sistema: actionUrl, commit hash curto, ícones por tipo, ordenação automática",
-      "description": "P3.9 - Novidades do Sistema: actionUrl, commit hash curto, ícones por tipo, ordenação automática",
-      "publishedAt": "2026-07-25T14:13:45+01:00",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0724.1853",
-      "title": "Correção: restaurar Novidades com /updates/news.json automático no deploy",
-      "description": "Correção: restaurar Novidades com /updates/news.json automático no deploy",
-      "publishedAt": "2026-07-24T18:53:25+01:00",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0724.1837",
-      "title": "P3.9 - Documentação oficial atualizada: integração completa das Fases 1 - 4 em /documentacao, /project-progress, /paine",
-      "description": "P3.9 - Documentação oficial atualizada: integração completa das Fases 1 - 4 em /documentacao, /project-progress, /painel-referencia e nova secção /ajuda. Sistema financeiro industrial P3.9 totalmente documentado",
-      "publishedAt": "2026-07-24T17:38:00.828Z",
       "type": "feature",
       "author": "pimo-pro"
     }

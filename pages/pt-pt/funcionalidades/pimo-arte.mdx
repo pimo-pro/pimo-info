@@ -1,6 +1,6 @@
 ---
 title: PIMO Arte
-description: "Módulo PIMO Arte no PIMO PRO: texto árabe, pré-visualização e exportação para produção laser, separado do editor de mobiliário."
+description: "Módulo PIMO Arte no PIMO PRO: texto árabe, formas, camadas, pré-visualização e exportação laser com PDF no ZIP."
 category: funcionalidade
 tags:
   - arte
@@ -11,22 +11,27 @@ related:
   - /pt-pt/funcionalidades/conta-e-acesso/
   - /pt-pt/guias-utilizador/exportacao/
   - /pt-pt/referencia/botoes/
-lastUpdated: 2026-12-08
+lastUpdated: 2026-12-18
 ---
 
 import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
 
 # PIMO Arte
 
-O **PIMO Arte** é um módulo do PIMO PRO para criar **texto árabe**, pré-visualizar o resultado e **exportar artefactos** para produção laser. Funciona **à parte** do editor de mobiliário: não altera caixas, lista de corte nem ficheiros CNC de móveis.
+O **PIMO Arte** é um módulo do PIMO PRO para criar **texto árabe**, formas simples, pré-visualizar o resultado e **exportar artefactos** para produção laser. Funciona **à parte** do editor de mobiliário: não altera caixas, lista de corte nem ficheiros CNC de móveis.
 
 ## O que faz
 
 No PIMO Arte pode:
 
 - criar e ajustar texto árabe para corte ou gravação laser;
+- adicionar **rectângulos** e **elipses**;
+- gerir a **visibilidade** e o **bloqueio** de camadas;
+- inserir **letras da grelha** na placa;
 - pré-visualizar o desenho antes de exportar;
 - exportar os artefactos de produção laser prontos para o fluxo de fabrico adequado.
+
+A **pré-visualização 3D** continua a ser uma **estimativa visual**, não um modelo industrial.
 
 O módulo é independente do configurador 3D de mobiliário. Use-o quando o objectivo é arte ou sinalética a laser, não carcaça nem ferragens.
 
@@ -38,9 +43,21 @@ O módulo é independente do configurador 3D de mobiliário. Use-o quando o obje
 
 A página **abre sem exigir login**, como o editor 3D. O atalho do menu **não** o envia para o ecrã de autenticação.
 
+## Exportação de produção
+
+A exportação de produção do PIMO Arte:
+
+- gera um **PDF válido** dentro do ZIP;
+- aplica a **escala** às peças;
+- mantém os **contornos DXF separados**;
+- **bloqueia** lotes incompletos ou geometria desactualizada depois de alterar texto.
+
+A pré-visualização e o editor mantêm-se disponíveis para continuar a trabalhar o desenho.
+
 ## Para que serve
 
-- Preparar texto árabe para produção laser.
+- Preparar texto árabe e formas para produção laser.
+- Organizar camadas (mostrar, esconder ou bloquear) e letras da grelha na placa.
 - Rever a pré-visualização antes de exportar.
 - Manter este trabalho separado do projecto de mobiliário.
 
@@ -49,19 +66,21 @@ Se precisa de móveis, cutlist ou TCN, volte ao [configurador 3D](/pt-pt/funcion
 ## O que acontece a seguir
 
 1. Abra o PIMO Arte pelo menu Projetos PIMO.
-2. Crie ou edite o texto árabe e veja a pré-visualização.
-3. Exporte os artefactos de produção laser.
+2. Crie ou edite o texto, as formas e as camadas; veja a pré-visualização.
+3. Exporte os artefactos de produção laser (ZIP com PDF e DXF).
 4. Se quiser voltar ao mobiliário, escolha **PIMO PRO** no mesmo menu.
 
 ## Dicas
 
 - Trate o PIMO Arte como uma área própria: o que faz aqui não mexe nas caixas do editor.
+- Depois de alterar texto, confirme a geometria antes de exportar: a app bloqueia lotes incompletos ou desactualizados.
 - Guarde ou exporte o trabalho de laser antes de mudar de módulo, se precisar de o recuperar depois.
 - Não precisa de entrar na conta só para abrir `/arte`; para gravar projectos de mobiliário online continue a usar a [conta](/pt-pt/funcionalidades/conta-e-acesso/).
 
 ## Erros comuns
 
 - Esperar que o PIMO Arte altere a lista de corte ou o CNC de um móvel: são fluxos separados.
+- Tratar a pré-visualização 3D como modelo industrial: é só uma estimativa visual.
 - Procurar o módulo só no painel da caixa: o atalho está no menu **Projetos PIMO** do cabeçalho.
 - Pensar que precisa de login para abrir `/arte`: a página abre sem autenticação, como o editor.
 

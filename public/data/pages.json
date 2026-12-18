@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:57:56.895Z",
+  "generatedAt": "2026-12-18T13:39:42.695Z",
   "items": [
     {
       "path": "/",
@@ -759,7 +759,7 @@
         "/pt-pt/sistemas-pimo/pimo-industrial/",
         "/pt-pt/funcionalidades/estacoes-industriais/"
       ],
-      "lastUpdated": "2026-10-12",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -982,7 +982,7 @@
         "/pt-pt/primeiros-passos/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1005,7 +1005,7 @@
         "/pt-pt/primeiros-passos/",
         "/pt-pt/referencia/botoes/"
       ],
-      "lastUpdated": "2026-12-08",
+      "lastUpdated": "2026-12-18",
       "status": "",
       "draft": false,
       "noindex": false
@@ -1103,7 +1103,7 @@
         "/pt-pt/sistemas-pimo/pimo-drill/",
         "/pt-pt/funcionalidades/modulo-industrial/"
       ],
-      "lastUpdated": "2026-10-07",
+      "lastUpdated": "2026-12-18",
       "status": "",
       "draft": false,
       "noindex": false
@@ -1249,7 +1249,7 @@
         "/pt-pt/funcionalidades/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-10-07",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1319,7 +1319,7 @@
       "path": "/pt-pt/funcionalidades/pimo-arte/",
       "file": "pages/pt-pt/funcionalidades/pimo-arte.mdx",
       "title": "PIMO Arte",
-      "description": "Módulo PIMO Arte no PIMO PRO: texto árabe, pré-visualização e exportação para produção laser, separado do editor de mobiliário.",
+      "description": "Módulo PIMO Arte no PIMO PRO: texto árabe, formas, camadas, pré-visualização e exportação laser com PDF no ZIP.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -1333,7 +1333,7 @@
         "/pt-pt/guias-utilizador/exportacao/",
         "/pt-pt/referencia/botoes/"
       ],
-      "lastUpdated": "2026-12-08",
+      "lastUpdated": "2026-12-18",
       "status": "",
       "draft": false,
       "noindex": false
@@ -1642,7 +1642,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1731,7 +1731,7 @@
         "/pt-pt/guias-utilizador/medicoes-e-cotas/",
         "/pt-pt/funcionalidades/configurador-3d/"
       ],
-      "lastUpdated": "2026-12-08",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1752,7 +1752,7 @@
         "/pt-pt/guias-utilizador/exportacao/",
         "/pt-pt/referencia/botoes/"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -2068,7 +2068,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-08",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -2161,7 +2161,7 @@
         "/pt-pt/funcionalidades/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -2192,7 +2192,7 @@
       "path": "/pt-pt/sistemas-pimo/pimo-drill/",
       "file": "pages/pt-pt/sistemas-pimo/pimo-drill.mdx",
       "title": "PIMO DRILL",
-      "description": "Sistema próprio de furação (UI 2D/3D) em https://pimo.pro/industrial/pimo-drill, estado em desenvolvimento.",
+      "description": "Furação 2D/3D em pimo.pro/industrial/pimo-drill: face do furo nas vistas; rasgos importados só para leitura.",
       "author": "",
       "category": "sistemas",
       "tags": [
@@ -2201,11 +2201,13 @@
       ],
       "related": [
         "/pt-pt/sistemas-pimo/",
+        "/pt-pt/sistemas-pimo/pimo-industrial/",
+        "/pt-pt/funcionalidades/exportacao-tcn-drill-xml/",
         "/pt-pt/como-funciona/",
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-10-07",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -2214,7 +2216,7 @@
       "path": "/pt-pt/sistemas-pimo/pimo-industrial/",
       "file": "pages/pt-pt/sistemas-pimo/pimo-industrial.mdx",
       "title": "PIMO INDUSTRIAL",
-      "description": "Camada industrial completa: hub, estações e operações.",
+      "description": "Camada industrial: hub com demonstração visual e páginas em preparação bem identificadas.",
       "author": "",
       "category": "sistemas",
       "tags": [
@@ -2223,11 +2225,14 @@
       ],
       "related": [
         "/pt-pt/sistemas-pimo/",
+        "/pt-pt/funcionalidades/modulo-industrial/",
+        "/pt-pt/funcionalidades/estacoes-industriais/",
+        "/pt-pt/documentacao-tecnica/sistema-industrial/",
         "/pt-pt/como-funciona/",
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-10-07",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -2236,7 +2241,7 @@
       "path": "/pt-pt/sistemas-pimo/pimo-nesting/",
       "file": "pages/pt-pt/sistemas-pimo/pimo-nesting.mdx",
       "title": "PIMO NESTING",
-      "description": "Motor próprio de nesting e otimização de chapas (Nesting V3).",
+      "description": "Motor próprio de nesting e otimização de chapas (Nesting V3), sem gravar automaticamente o projecto do editor.",
       "author": "",
       "category": "sistemas",
       "tags": [
@@ -2245,11 +2250,13 @@
       ],
       "related": [
         "/pt-pt/sistemas-pimo/",
+        "/pt-pt/funcionalidades/nesting-fast-pro/",
+        "/pt-pt/guias-utilizador/nesting-layout-corte/",
         "/pt-pt/como-funciona/",
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-10-01",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -2271,7 +2278,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-18",
       "status": "implemented",
       "draft": false,
       "noindex": false

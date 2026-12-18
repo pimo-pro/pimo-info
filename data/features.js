@@ -20,7 +20,7 @@ export const features = [
     id: "configurador-3d",
     name: "Configurador 3D",
     summary:
-      "Modelação paramétrica no workspace 3D: pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.",
+      "Modelação paramétrica no workspace 3D: ao seleccionar uma caixa aparece um ícone flutuante de definições com menu radial (Mover, Rodar, Dimensões, Porta, Material, etc.); pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/configurador-3d/",
     guidePath: "/pt-pt/guias-utilizador/criar-caixa/",
@@ -148,7 +148,7 @@ export const features = [
     id: "modulo-industrial",
     name: "Módulo Industrial",
     summary:
-      "Camada industrial (estações, work-orders, documentação). Evolui por fases; ver docs técnicos.",
+      "Camada industrial (estações, work-orders, documentação). No hub as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) indicam que não estão ligadas a dados de produção reais.",
     status: "mixed",
     canonicalPath: "/pt-pt/funcionalidades/modulo-industrial/",
     guidePath: "/pt-pt/documentacao-tecnica/sistema-industrial/",
@@ -158,7 +158,7 @@ export const features = [
     id: "conta-e-acesso",
     name: "Conta e acesso",
     summary:
-      "Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão.",
+      "Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão. Partilhas por convite voltam a criar e abrir sem conta.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/conta-e-acesso/",
     guidePath: "/pt-pt/guias-utilizador/gerir-projetos/",
@@ -196,7 +196,7 @@ export const features = [
     id: "pimo-arte",
     name: "PIMO Arte",
     summary:
-      "Módulo para criar texto árabe, pré-visualizar e exportar artefactos de produção laser. Abre em /arte pelo menu Projetos PIMO, sem exigir login, e fica isolado do editor de mobiliário.",
+      "Módulo para criar texto árabe, rectângulos e elipses, gerir visibilidade e bloqueio de camadas, inserir letras da grelha na placa, pré-visualizar (estimativa visual) e exportar produção laser (PDF válido no ZIP, escala nas peças, DXF separados; bloqueia lotes incompletos ou geometria desactualizada após alterar texto). Abre em /arte pelo menu Projetos PIMO, sem exigir login, e fica isolado do editor de mobiliário.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/pimo-arte/",
     tags: ["arte", "laser", "texto"],

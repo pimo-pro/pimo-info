@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-08T18:57:56.897Z
+Generated: 2026-12-18T13:39:42.697Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -77,10 +77,10 @@ Locale: pt-PT
 - Relatório final: Vista de fecho do projeto no PIMO PRO: geometria 3D, botão Abrir projeto 3D, lista de caixas com os mesmos identificadores das etiquetas, PDF profissional alinhado com a vista, imagens atualizadas quando está online, e painéis de produção só depois da ordem de trabalho. Não substitui a análise documental em PIMO PROJETOS nem o PDF Técnico industrial.
 - Desenho Técnico (PDF): Documento A4 horizontal com vistas, arestas de painéis, portas, gavetas e remates, e cotas técnicas. No viewer há o botão Desenho Técnico (vista de linhas sem alterar o projeto). Guia na Ajuda. Não substitui o PDF Técnico industrial. Entra por omissão no ZIP.
 - PIMO TRAK: Sistema de ordens de trabalho e rastreamento da produção, incluindo etiquetas QR UEE v5. Estado parcial no código: work orders e etiquetas existem; algumas páginas agregadas ainda podem estar incompletas.
-- PIMO PROJETOS: Área da app para listar e abrir projetos da conta. Em Meus Projetos, o botão Partilhar mostra o nome do projeto. No editor, a janela Projetos cabe no ecrã e fecha com Escape; NOVO só limpa o trabalho local; nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, e criar ou gravar não apaga outro projeto com o mesmo nome.
-- PIMO NESTING: Sistema próprio de nesting (Nesting V3): layout manual/automático de peças em chapas com exportação PDF, TCN e etiquetas. Distinto do nesting Fast/PRO do pipeline de exportação do configurador.
-- PIMO INDUSTRIAL: Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial, rotas reais com canvas de demonstração na home.
-- PIMO DRILL: Sistema dedicado de furação (UI 2D/3D), acessível em https://pimo.pro/industrial/pimo-drill. Estado: em desenvolvimento. A exportação Drill XML pelo configurador («Arquivos CNC») está disponível à parte.
+- PIMO PROJETOS: Área da app para listar e abrir projetos da conta. Em Meus Projetos, o botão Partilhar mostra o nome do projeto. No editor, a janela Projetos cabe no ecrã e fecha com Escape; NOVO só limpa o trabalho local; nas partilhas aparece confirmação e o nome da conta quando conhecido. Voltou a ser possível criar e abrir partilhas por convite sem conta. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, e criar ou gravar não apaga outro projeto com o mesmo nome.
+- PIMO NESTING: Sistema próprio de nesting (Nesting V3): layout manual/automático de peças em chapas com exportação PDF, TCN e etiquetas. Ao abrir a estação, pode ler o projecto activo no arranque, mas já não grava automaticamente o projecto do editor nem substitui o estado industrial. Distinto do nesting Fast/PRO do pipeline de exportação do configurador.
+- PIMO INDUSTRIAL: Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial. Na página principal as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) avisam que não estão ligadas a dados de produção reais.
+- PIMO DRILL: Sistema dedicado de furação (UI 2D/3D), acessível em https://pimo.pro/industrial/pimo-drill. A face de cada furo (face ou espessura) entra nas vistas 2D/3D; rasgos importados aparecem só para leitura. Estado: em desenvolvimento. A exportação Drill XML pelo configurador («Arquivos CNC») está disponível à parte.
 - Arquivo completo (ZIP): ZIP com os principais artefactos de produção (PDFs, XLSX de ferragens, TCN, Drill XML, etiquetas, layouts). Conteúdo exacto definido pelo gerador na app, ver formatos de exportação.
 - Ficheiro de envio (pimo-envio): Ficheiro para importar um projeto no PIMO PRO. A importação mostra uma mensagem clara de sucesso ou de erro.
 - Análise arquivo completo (online): Edição documental online de PDFs industriais em PIMO PROJETOS (análise do projeto). Não substitui o ZIP de produção.
@@ -89,10 +89,10 @@ Locale: pt-PT
 - Pimo casa: Marca apresentada no cabeçalho, rodapé (© 2026 Pimo casa), página de apresentação, textos de ajuda e no cabeçalho/rodapé do PDF de nesting da aplicação PIMO PRO.
 - Sessão / terminar sessão: Estado da conta depois de entrar. Ao terminar sessão, a app envia o utilizador para o ecrã de login. Se a sessão expirar, é pedido para entrar de novo.
 - Sala / Salão: Ambiente 3D do projecto (paredes, chão, aberturas) aberto pelo Salão na barra de ícones à esquerda. Serve para apresentar e validar o mobiliário no espaço. As formas (Retangular, Aberta, Em L, Em U) são um contorno fechado com cantos em mitre; piso e tecto seguem o mesmo contorno. As medidas aparecem no PIMO Info HUD (canto inferior esquerdo), só com o cartão aberto; o rótulo 3D da zona já não existe. Tem cutaway opaco, cotas nas paredes, aberturas estáveis, acabamentos cosméticos (piso visível em perspectiva), Enquadrar sala, Tecto visível, folgas, portas, colunas, vigas e marcadores. Com Bloquear sala as caixas respeitam os limites (também ao encolher e em X/Y/Z) e a edição de paredes/zonas fica desactivada. Não entra no Desenho Técnico, na lista de corte nem nos ficheiros CNC.
-- PIMO Arte: Módulo do PIMO PRO para criar texto árabe, pré-visualizar e exportar artefactos de produção laser. Abre pelo menu Projetos PIMO (✦ PIMO Arte) na página /arte, sem exigir login, e fica isolado do editor de mobiliário.
+- PIMO Arte: Módulo do PIMO PRO para criar texto árabe, rectângulos e elipses, gerir visibilidade e bloqueio de camadas, inserir letras da grelha na placa, pré-visualizar (estimativa visual, não modelo industrial) e exportar produção laser (PDF válido no ZIP, escala nas peças, DXF separados; bloqueia lotes incompletos ou geometria desactualizada após alterar texto). Abre pelo menu Projetos PIMO (✦ PIMO Arte) na página /arte, sem exigir login, e fica isolado do editor de mobiliário.
 
 ## Features
-- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
+- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: ao seleccionar uma caixa aparece um ícone flutuante de definições com menu radial (Mover, Rodar, Dimensões, Porta, Material, etc.); pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, incluindo Melamina Branco Mate 19 mm. No seletor rápido de espessura a opção 18 mm saiu. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Portas com abertura para cima ou para baixo mantêm a posição no 3D ao editar a altura. Porta dupla Esquerda/direita ou Cima e baixo. Gavetas embutidas na caixa. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.
 - Prateleiras [implemented] https://pimo.info/pt-pt/funcionalidades/prateleiras/, Altura editável de cada prateleira. Sem DIVISÓRIO define na ficha de prateleiras; com DIV as alturas exactas e o lado esquerdo/direito ficam no painel DIVISÓRIOS.
@@ -105,12 +105,12 @@ Locale: pt-PT
 - PIMO-TRAK [mixed] https://pimo.info/pt-pt/funcionalidades/pimo-trak/, Etiquetas QR (implementado) e rastreio industrial por peça (camada industrial).
 - Orçamentos [implemented] https://pimo.info/pt-pt/funcionalidades/orcamentos/, Pedido de orçamento a partir do Início ou da exportação (também para visitantes). Se houver demasiados pedidos seguidos, a app pede para tentar mais tarde.
 - Relatório final [implemented] https://pimo.info/pt-pt/funcionalidades/relatorio-final/, Vista de fecho do projeto com geometria 3D, botão Abrir projeto 3D, lista de caixas alinhada às etiquetas, PDF profissional e painéis de produção após a ordem de trabalho.
-- Módulo Industrial [mixed] https://pimo.info/pt-pt/funcionalidades/modulo-industrial/, Camada industrial (estações, work-orders, documentação). Evolui por fases; ver docs técnicos.
-- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão.
+- Módulo Industrial [mixed] https://pimo.info/pt-pt/funcionalidades/modulo-industrial/, Camada industrial (estações, work-orders, documentação). No hub as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) indicam que não estão ligadas a dados de produção reais.
+- Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão. Partilhas por convite voltam a criar e abrir sem conta.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado («Tradução em breve»); a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
 - Sala e ambiente [implemented] https://pimo.info/pt-pt/funcionalidades/sala-e-ambiente/, Sala 3D no Salão: contorno fechado com cantos em mitre, PIMO Info HUD, cutaway opaco, aberturas estáveis, piso visível em perspectiva, limites ao encolher (X/Y/Z), Bloquear sala desactiva paredes e zonas, acabamentos cosméticos, Enquadrar sala, folgas, portas, colunas, vigas e instalações. Só contextual (fora da lista de corte, CNC e PDF).
-- PIMO Arte [implemented] https://pimo.info/pt-pt/funcionalidades/pimo-arte/, Módulo para criar texto árabe, pré-visualizar e exportar artefactos de produção laser. Abre em /arte pelo menu Projetos PIMO, sem exigir login, e fica isolado do editor de mobiliário.
+- PIMO Arte [implemented] https://pimo.info/pt-pt/funcionalidades/pimo-arte/, Módulo para criar texto árabe, rectângulos e elipses, gerir visibilidade e bloqueio de camadas, inserir letras da grelha na placa, pré-visualizar (estimativa visual) e exportar produção laser (PDF válido no ZIP, escala nas peças, DXF separados; bloqueia lotes incompletos ou geometria desactualizada após alterar texto). Abre em /arte pelo menu Projetos PIMO, sem exigir login, e fica isolado do editor de mobiliário.
 - Modo foto [implemented] https://pimo.info/pt-pt/funcionalidades/modo-foto/, Capturas do projeto 3D e Exportar linhas (PNG) com contornos técnicos de painéis, portas e frentes.
 - Remates [implemented] https://pimo.info/pt-pt/funcionalidades/remates/, Acabamentos associados aos módulos, incluindo o tipo Remate Completo. No Salão pode ver a folga até à parede e aplicá-la nos remates existentes.
 
@@ -121,12 +121,12 @@ Locale: pt-PT
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 - PIMO DRILL [em-desenvolvimento] https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/, Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
 
-## UI buttons (343)
+## UI buttons (345)
 - Cabeçalho: 15 controlos
 - Navegação lateral: 11 controlos
 - Barra superior: 37 controlos
-- Ferramentas 3D: 4 controlos
-- Painéis laterais: 81 controlos
+- Ferramentas 3D: 5 controlos
+- Painéis laterais: 82 controlos
 - Menu de contexto: 91 controlos
 - Exportação e gravação: 21 controlos
 - Barra inferior: 22 controlos
@@ -1049,6 +1049,14 @@ area: ferramentas-3d
 location: Na barra superior, ferramentas 3D
 action: Ativa a ferramenta 3D «Selecionar» (evento).
 effects: Define a ferramenta ativa do viewer para select.
+shortcut: -
+features: configurador-3d
+
+## Button: Definições da caixa (menu radial)
+area: ferramentas-3d
+location: No editor 3D, ao seleccionar uma caixa (ícone flutuante; pode arrastar)
+action: Abre um menu radial de atalhos da caixa seleccionada.
+effects: Mostra atalhos como Mover, Rodar, Dimensões, Porta e Material. Os botões originais continuam no sítio habitual.
 shortcut: -
 features: configurador-3d
 
@@ -2236,6 +2244,14 @@ effects: Aparece uma confirmação. Quando o nome da conta é conhecido, esse no
 shortcut: -
 features: configurador-3d, conta-e-acesso
 
+## Button: Partilhar por convite
+area: paineis-laterais
+location: Nas partilhas do projeto e na página /convite
+action: Cria ou abre uma partilha por convite, também sem conta.
+effects: Quem recebe o link pode abrir a partilha sem ter conta. Criar e abrir voltaram a funcionar de forma estável.
+shortcut: -
+features: conta-e-acesso, configurador-3d
+
 ## Button: Partilhar
 area: paineis-laterais
 location: Em Meus Projetos, no cartão do projeto
@@ -3082,48 +3098,48 @@ id: pimo-projetos
 status: disponivel
 definition: Área para listar e abrir projetos da conta no PIMO PRO, com showroom e análise quando aplicável.
 purpose: Listar, abrir e apresentar projetos guardados, separados do workspace de edição do configurador.
-howItWorks: A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. Em Meus Projetos, o botão Partilhar mostra o nome do projeto para evitar o cartão errado. No editor, a janela Projetos cabe no ecrã e fecha com Escape após criar. NOVO só limpa o trabalho local. Nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.
-features: Índice de projetos da conta | Acesso com sessão iniciada | Cartões de projeto com navegação | Showroom de projetos | Análise industrial online (quando disponível) | Gravação online também para visitantes e contas pendentes | Indicador de gravação local / online / falha | Nome como título; criar ou gravar sem apagar outro projeto | Janela Projetos com botões sempre visíveis e Escape | Partilhas com confirmação e nome da conta | Botão Partilhar com o nome do projeto em Meus Projetos
+howItWorks: A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. Em Meus Projetos, o botão Partilhar mostra o nome do projeto para evitar o cartão errado. No editor, a janela Projetos cabe no ecrã e fecha com Escape após criar. NOVO só limpa o trabalho local. Nas partilhas aparece confirmação e o nome da conta quando conhecido. Voltou a ser possível criar e abrir partilhas por convite sem conta. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.
+features: Índice de projetos da conta | Acesso com sessão iniciada | Cartões de projeto com navegação | Showroom de projetos | Análise industrial online (quando disponível) | Gravação online também para visitantes e contas pendentes | Indicador de gravação local / online / falha | Nome como título; criar ou gravar sem apagar outro projeto | Janela Projetos com botões sempre visíveis e Escape | Partilhas com confirmação e nome da conta | Partilhas por convite sem conta (/convite) | Botão Partilhar com o nome do projeto em Meus Projetos
 inputs: Projetos da conta | Sessão iniciada ou modo visitante / conta pendente
 outputs: Lista e abertura de projetos | Vista showroom | Entrada para análise industrial
 relatedSystems: pimo-trak, pimo-industrial, pimo-nesting
-statusNotes: Listagem, abertura, janela Projetos, partilhas e gravação online disponíveis. Estado «disponível».
+statusNotes: Listagem, abertura, janela Projetos, partilhas (incluindo convite sem conta) e gravação online disponíveis. Estado «disponível».
 
 ## System: PIMO NESTING
 id: pimo-nesting
 status: disponivel
 definition: Motor e UI próprios de otimização da distribuição das peças nas chapas (Nesting V3), com redução de desperdício via auto-layout e colocação manual.
 purpose: Permitir layout de corte interativo (drag/drop, rotação, multi-folha) e exportar PDF, TCN e etiquetas a partir do nesting, sem substituir o pipeline industrial automático Fast/PRO do configurador.
-howItWorks: As peças vêm da lista de corte do projeto ou de entrada manual. O nesting calcula a utilização das chapas; o Auto Layout organiza o aproveitamento. Exporta PDF técnico, ficheiros de máquina e etiquetas oficiais. O PDF de nesting mostra a marca Pimo casa no cabeçalho e no rodapé. Acessível no ecrã de nesting ou pela opção de nesting manual na exportação. O nesting dedicado não altera o pipeline industrial Fast/PRO.
-features: Canvas SVG 2D com zoom/pan | Drag & drop e rotação 0/90/180/270° | Auto Layout (shelf-packing) | Multi-folha | Export PDF + TCN + etiquetas UEE | Atalhos: R, Delete, +/-, 0, Escape
+howItWorks: As peças vêm da lista de corte do projeto ou de entrada manual. Ao abrir Nesting V3, a estação pode ler o projecto activo no arranque, mas deixa de gravar automaticamente o projecto do editor e de substituir o estado industrial. O nesting calcula a utilização das chapas; o Auto Layout organiza o aproveitamento. Exporta PDF técnico, ficheiros de máquina e etiquetas oficiais. O PDF de nesting mostra a marca Pimo casa no cabeçalho e no rodapé. Acessível no ecrã de nesting ou pela opção de nesting manual na exportação. O nesting dedicado não altera o pipeline industrial Fast/PRO.
+features: Canvas SVG 2D com zoom/pan | Drag & drop e rotação 0/90/180/270° | Auto Layout (shelf-packing) | Multi-folha | Lê o projecto activo no arranque sem gravar nem substituir o estado industrial | Export PDF + TCN + etiquetas UEE | Atalhos: R, Delete, +/-, 0, Escape
 inputs: Peças da cutlist do projeto | Peças manuais | Definições de chapa / settings V3
 outputs: Layout de folhas com utilização | PDF de layout | Ficheiros TCN | Etiquetas oficiais
 relatedSystems: pimo-trak, pimo-industrial, pimo-drill
-statusNotes: Nesting V3 está implementado como sistema próprio. Distinto do nesting Fast/PRO embutido no pipeline de exportação do configurador. Estado «disponível».
+statusNotes: Nesting V3 está implementado como sistema próprio. Distinto do nesting Fast/PRO embutido no pipeline de exportação do configurador. Ao abrir /nesting_v3 já não grava automaticamente o projecto do editor nem substitui o estado industrial; pode ler o projecto activo no arranque. Estado «disponível».
 
 ## System: PIMO INDUSTRIAL
 id: pimo-industrial
 status: parcial
 definition: Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 purpose: Concentrar a visão de fábrica, da entrada do projeto exportado até às estações de produção, com UI industrial partilhada (layout de 3 colunas, station toolbar, ferragens 3D).
-howItWorks: O hub industrial mostra as estações (armazém, nesting, furação, orlagem, montagem, embalagem e supervisão) e um quadro de peças. Liga-se ao PIMO TRAK, ao nesting e à furação. No hub pode haver peças de demonstração no quadro visual; as ordens de fabrico e operações reais estão nas restantes áreas industriais.
-features: Hub industrial /industrial | Operações por estação (CNC, Nesting, Drill, Orlar, Montagem, Embalagem) | Station toolbar (Mover, Rodar, Snap, Histórico) | Ferragens 3D overlay | Perfis operador / supervisor / quality | Bridge SGPI / arquivo completo
+howItWorks: O hub industrial mostra as estações (armazém, nesting, furação, orlagem, montagem, embalagem e supervisão) e um quadro de peças. As peças do canvas na página principal são demonstração visual. As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) indicam claramente que não estão ligadas a dados de produção reais. Liga-se ao PIMO TRAK, ao nesting e à furação.
+features: Hub industrial /industrial com peças de demonstração visual | Aviso claro nas páginas ainda em preparação (sem dados de produção reais) | Operações por estação (CNC, Nesting, Drill, Orlar, Montagem, Embalagem) | Station toolbar (Mover, Rodar, Snap, Histórico) | Ferragens 3D overlay | Perfis operador / supervisor / quality | Bridge SGPI / arquivo completo
 inputs: Projeto / cutlist exportados | Work orders e estados de operação | Opções industriais da conta e do projeto
 outputs: Vista de estações e operações | Conclusão de operações | Integração com TRAK e exportações
 relatedSystems: pimo-trak, pimo-nesting, pimo-drill, pimo-projetos
-statusNotes: Os ecrãs industriais existem; o hub pode mostrar peças de demonstração. A migração completa do módulo industrial continua. Estado «parcial».
+statusNotes: Os ecrãs industriais existem; o hub identifica as peças do canvas como demonstração visual. Páginas ainda em preparação avisam que não estão ligadas a dados de produção reais. Estado «parcial».
 
 ## System: PIMO DRILL
 id: pimo-drill
 status: em-desenvolvimento
 definition: Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.
-purpose: Oferecer um workspace dedicado de furação (buraco, entalhe, rect, círculo, arco, caminho) separado do configurador 3D, complementar à exportação Drill XML do menu Arquivos CNC.
-howItWorks: O PIMO DRILL (em pimo.pro, área industrial) oferece barra de ferramentas, painel lateral e vistas 2D/3D, com ligação ao Design industrial e importação KDT XML. Está acessível e em desenvolvimento: a inserção e validação completa de furos continua a evoluir. A geração de ficheiros de furação a partir do configurador já está disponível em paralelo.
-features: Rota e UI acessíveis em pimo.pro | Vistas 2D/3D e toolbar de ferramentas de furação | Bridge Design Industrial mínimo | Importação de ficheiros KDT XML | Exportação Drill XML via configurador (sistema à parte, disponível)
-inputs: Modelo de peça (PieceModel) | Import KDT XML | Cutlist / furos do projeto (via exportação CNC do configurador)
+purpose: Oferecer um workspace dedicado de furação (buraco, entalhe, rectângulo, círculo, arco, caminho) separado do configurador 3D, complementar à exportação Drill XML do menu Arquivos CNC.
+howItWorks: O PIMO DRILL (em pimo.pro, área industrial) oferece barra de ferramentas, painel lateral e vistas 2D/3D. A face de cada furo (face ou espessura) passa a ser considerada na vista 2D/3D. Os rasgos importados aparecem só para leitura no painel e no visualizador 2D; a edição de rasgos ainda não está disponível. Há ligação ao Design industrial e importação KDT XML. A geração de ficheiros de furação a partir do configurador já está disponível em paralelo.
+features: Rota e UI acessíveis em pimo.pro | Vistas 2D/3D com face do furo (face ou espessura) | Rasgos importados só para leitura (painel e vista 2D) | Toolbar de ferramentas de furação | Importação de ficheiros KDT XML | Exportação Drill XML via configurador (sistema à parte, disponível)
+inputs: Modelo de peça | Import KDT XML | Cutlist / furos do projeto (via exportação CNC do configurador)
 outputs: Plano de furação no workspace DRILL (em evolução) | Drill XML / TCN via fluxo «Arquivos CNC» do configurador (já disponível)
 relatedSystems: pimo-industrial, pimo-trak, pimo-nesting
-statusNotes: Acessível em https://pimo.pro/industrial/pimo-drill. Estado «em desenvolvimento»: a app e a rota existem; o simulador/fluxo operativo completo ainda evolui. A exportação Drill XML do configurador continua disponível.
+statusNotes: Acessível em https://pimo.pro/industrial/pimo-drill. Estado «em desenvolvimento»: face do furo nas vistas 2D/3D; rasgos importados só leitura; edição de rasgos ainda não disponível. A exportação Drill XML do configurador continua disponível.
 
 
 # Full page content
@@ -4807,12 +4823,13 @@ Camada industrial da app em `/industrial/*` (é preciso ter sessão iniciada), c
 ## Garantias explicitadas
 
 - Sem alteração arbitrária de rotas `/industrial` existentes na documentação de fases.
-- Shells de Tracking/Quality/Rework/Time/Events usam placeholder até ligarem dados reais.
+- As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) **indicam claramente** que não estão ligadas a dados de produção reais.
+- Na página principal do Industrial, as peças do canvas são **demonstração visual**.
 - Preparado para integração futura com dados reais adicionais sem reescrever os painéis.
 
 ## Nota
 
-Scores, tempos e custos exibidos nesta camada devem ser interpretados como leitura operacional/estimativa visual quando indicado, não como faturação oficial.
+Scores, tempos e custos exibidos nesta camada devem ser interpretados como leitura operacional ou estimativa visual quando indicado, não como faturação oficial.
 
 ---
 
@@ -5019,7 +5036,7 @@ Permite selecionar módulos, configurar dimensões/opções e organizar o layout
  
     Fluxo orientado a produção  Os módulos entram como placeholders e são calculados em bloco com «Gerar Design 3D». Sem outro selecionado, o novo alinha-se ao lado dos existentes.  
     Posição em milímetros  Na caixa selecionada, Dimensões da caixa tem campos X, Y e Z em mm para colocar a caixa com precisão.  
-    Movimento e rotação direta  Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Caixas de chão com pés ficam assentes por omissão. O zoom com a roda do rato fica mais suave.  
+    Movimento e rotação direta  Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Ao seleccionar uma caixa aparece um ícone flutuante de definições (pode arrastar) com menu radial de atalhos. Caixas de chão com pés ficam assentes por omissão. O zoom com a roda do rato fica mais suave.  
     Bloquear na toolbar  O estado Desbloquear/Bloquear da toolbar 3D fica guardado no projeto e mantém-se depois de recarregar a página.  
     Alinhamento com distância  Ao alinhar peças, vê a distância em milímetros. Com várias peças selecionadas, o menu de contexto oferece alinhar.  
  
@@ -5041,6 +5058,10 @@ Ao abrir a **Ajuda** a partir do editor, o PIMO PRO pede confirmação antes de 
 ## Notas do projeto e seleção
 
 As **notas do projeto** ficam **guardadas com o projeto** (já não são só locais) e **continuam visíveis** com uma caixa selecionada. A tecla **Esc** limpa a seleção.
+
+## Menu radial da caixa seleccionada
+
+Ao **seleccionar uma caixa** no editor 3D aparece um **ícone flutuante de definições**. Pode **arrastar** o ícone para o posicionar. Ao abrir, mostra um **menu radial** de atalhos (Mover, Rodar, Dimensões, Porta, Material, entre outros). Os botões originais na barra e nos painéis **continuam no sítio habitual**.
 
 ## Caixas novas por omissão
 
@@ -5125,7 +5146,9 @@ O indicador de gravação (local / online / falha) e o botão **Tentar novamente
 
 ## Partilhas
 
-Em **Meus Projetos**, o botão **Partilhar** mostra o **nome do projeto**, para não abrir o cartão errado quando há vários parecidos. Ao partilhar com outra conta, o PIMO PRO mostra uma confirmação. Quando o nome da conta é conhecido, esse nome aparece na lista e na mensagem de sucesso. Detalhe em [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+Em **Meus Projetos**, o botão **Partilhar** mostra o **nome do projeto**, para não abrir o cartão errado quando há vários parecidos. Ao partilhar com outra conta, o PIMO PRO mostra uma confirmação. Quando o nome da conta é conhecido, esse nome aparece na lista e na mensagem de sucesso.
+
+Voltou a ser possível **criar e abrir partilhas por convite sem conta** (página `/convite`). Antes podia aparecer um erro ao criar ou ao usar um convite. Detalhe em [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
 
 ## Entrar na conta
 
@@ -5329,9 +5352,13 @@ Além das estações, a área industrial inclui vistas de acompanhamento com lei
 | Time tracking | `/industrial/time-tracking` | Tempos por posto |
 | Eventos | `/industrial/events` | Registo de eventos operacionais |
 
+## Páginas ainda em preparação
+
+As páginas de **Eventos**, **Operações**, **Qualidade**, **Retrabalho**, **Tempos**, **Tracking** e **Definições industriais** passam a indicar claramente que **não estão ligadas a dados de produção reais**. Na página principal do Industrial, as peças do canvas são **demonstração visual**.
+
 ## Estado
 
-**Disponível** na app: estações e perfis; algumas vistas auxiliares podem ainda evoluir. App: [pimo.pro/industrial](https://pimo.pro/industrial) (é preciso ter sessão iniciada).
+**Disponível** na app: estações e perfis; as vistas auxiliares acima ainda podem estar em preparação (sem dados de produção reais). App: [pimo.pro/industrial](https://pimo.pro/industrial) (é preciso ter sessão iniciada).
 
 ## Relacionado
 
@@ -5520,12 +5547,13 @@ Camada industrial com painéis de estação, operador e supervisor.
 
 ## O que faz
 
-A camada industrial reúne o hub industrial, as estações de ordem de fabrico, as operações e os perfis de operador e supervisor. O acesso a estas áreas exige sessão iniciada na app.
+A camada industrial reúne o hub industrial, as estações de ordem de fabrico, as operações e os perfis de operador e supervisor. O acesso a estas áreas exige sessão iniciada na app. No hub, as peças do canvas são **demonstração visual**. As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) **indicam claramente** que não estão ligadas a dados de produção reais.
 
  
     Visão por perfil  Painéis dedicados para estação, operador e supervisor.  
     Operações por posto  Rotas sob `/industrial/operations/*` (CNC, nesting, drill, orlar, montagem, embalagem).  
     TRAK e QR  Work orders e leitura de etiquetas nas estações e vistas auxiliares.  
+    Clareza no estado  Páginas em preparação e canvas de demonstração bem identificados, para não confundir com dados de produção.  
  
 
 ## Operações CNC
@@ -5621,19 +5649,24 @@ Aparece o aviso **Erro ao gerar PDF técnico.** Pode voltar a tentar a exportaç
 
 ## PIMO Arte
 URL: https://pimo.info/pt-pt/funcionalidades/pimo-arte/
-Módulo PIMO Arte no PIMO PRO: texto árabe, pré-visualização e exportação para produção laser, separado do editor de mobiliário.
+Módulo PIMO Arte no PIMO PRO: texto árabe, formas, camadas, pré-visualização e exportação laser com PDF no ZIP.
 
 # PIMO Arte
 
-O **PIMO Arte** é um módulo do PIMO PRO para criar **texto árabe**, pré-visualizar o resultado e **exportar artefactos** para produção laser. Funciona **à parte** do editor de mobiliário: não altera caixas, lista de corte nem ficheiros CNC de móveis.
+O **PIMO Arte** é um módulo do PIMO PRO para criar **texto árabe**, formas simples, pré-visualizar o resultado e **exportar artefactos** para produção laser. Funciona **à parte** do editor de mobiliário: não altera caixas, lista de corte nem ficheiros CNC de móveis.
 
 ## O que faz
 
 No PIMO Arte pode:
 
 - criar e ajustar texto árabe para corte ou gravação laser;
+- adicionar **rectângulos** e **elipses**;
+- gerir a **visibilidade** e o **bloqueio** de camadas;
+- inserir **letras da grelha** na placa;
 - pré-visualizar o desenho antes de exportar;
 - exportar os artefactos de produção laser prontos para o fluxo de fabrico adequado.
+
+A **pré-visualização 3D** continua a ser uma **estimativa visual**, não um modelo industrial.
 
 O módulo é independente do configurador 3D de mobiliário. Use-o quando o objectivo é arte ou sinalética a laser, não carcaça nem ferragens.
 
@@ -5645,9 +5678,21 @@ O módulo é independente do configurador 3D de mobiliário. Use-o quando o obje
 
 A página **abre sem exigir login**, como o editor 3D. O atalho do menu **não** o envia para o ecrã de autenticação.
 
+## Exportação de produção
+
+A exportação de produção do PIMO Arte:
+
+- gera um **PDF válido** dentro do ZIP;
+- aplica a **escala** às peças;
+- mantém os **contornos DXF separados**;
+- **bloqueia** lotes incompletos ou geometria desactualizada depois de alterar texto.
+
+A pré-visualização e o editor mantêm-se disponíveis para continuar a trabalhar o desenho.
+
 ## Para que serve
 
-- Preparar texto árabe para produção laser.
+- Preparar texto árabe e formas para produção laser.
+- Organizar camadas (mostrar, esconder ou bloquear) e letras da grelha na placa.
 - Rever a pré-visualização antes de exportar.
 - Manter este trabalho separado do projecto de mobiliário.
 
@@ -5656,19 +5701,21 @@ Se precisa de móveis, cutlist ou TCN, volte ao [configurador 3D](/pt-pt/funcion
 ## O que acontece a seguir
 
 1. Abra o PIMO Arte pelo menu Projetos PIMO.
-2. Crie ou edite o texto árabe e veja a pré-visualização.
-3. Exporte os artefactos de produção laser.
+2. Crie ou edite o texto, as formas e as camadas; veja a pré-visualização.
+3. Exporte os artefactos de produção laser (ZIP com PDF e DXF).
 4. Se quiser voltar ao mobiliário, escolha **PIMO PRO** no mesmo menu.
 
 ## Dicas
 
 - Trate o PIMO Arte como uma área própria: o que faz aqui não mexe nas caixas do editor.
+- Depois de alterar texto, confirme a geometria antes de exportar: a app bloqueia lotes incompletos ou desactualizados.
 - Guarde ou exporte o trabalho de laser antes de mudar de módulo, se precisar de o recuperar depois.
 - Não precisa de entrar na conta só para abrir `/arte`; para gravar projectos de mobiliário online continue a usar a [conta](/pt-pt/funcionalidades/conta-e-acesso/).
 
 ## Erros comuns
 
 - Esperar que o PIMO Arte altere a lista de corte ou o CNC de um móvel: são fluxos separados.
+- Tratar a pré-visualização 3D como modelo industrial: é só uma estimativa visual.
 - Procurar o módulo só no painel da caixa: o atalho está no menu **Projetos PIMO** do cabeçalho.
 - Pensar que precisa de login para abrir `/arte`: a página abre sem autenticação, como o editor.
 
@@ -6593,6 +6640,8 @@ Em **Meus Projetos**, o botão **Partilhar** de cada cartão **mostra o nome do 
 
 Nas partilhas do projeto, ao partilhar com uma conta aparece uma confirmação clara. Quando o nome da conta é conhecido, esse nome é mostrado na lista e na mensagem de sucesso, para reconhecer facilmente com quem partilhou.
 
+Também pode **criar e abrir partilhas por convite sem conta** (página `/convite`). Quem recebe o link abre a partilha mesmo sem ter conta. Este fluxo voltou a funcionar de forma estável: antes podia aparecer um erro ao criar ou ao usar o convite.
+
 ## Estado da gravação
 
 Enquanto trabalha, o PIMO PRO mostra um indicador claro do estado da gravação:
@@ -6659,7 +6708,7 @@ O armazenamento local no navegador continua a servir de apoio (auto-save e expor
    Use **NOVO** se quiser limpar só o trabalho local. Os projetos na conta mantêm-se.
 
 8. **Partilhar**  
-   Em Meus Projetos, confirme no botão o **nome do projeto** antes de partilhar. Nas partilhas, escolha a conta e confirme. Veja a mensagem de confirmação e o nome da conta quando estiver disponível.
+   Em Meus Projetos, confirme no botão o **nome do projeto** antes de partilhar. Nas partilhas, escolha a conta e confirme, ou use um **convite** (também sem conta). Veja a mensagem de confirmação e o nome da conta quando estiver disponível.
 
 9. **Duplicar ou renomear**  
    Disponível por menu de contexto. Renomear muda só o título; os outros projetos mantêm-se intactos.
@@ -6854,10 +6903,10 @@ Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para ele
 ## Passo a passo
 
 1. **Selecionar (`S`)**  
-   Clique no módulo ou prima `S` e escolha o móvel. A seleção mostra as propriedades no painel. `Ctrl + clique` permite seleção múltipla.
+   Clique no módulo ou prima `S` e escolha o móvel. A seleção mostra as propriedades no painel. `Ctrl + clique` permite seleção múltipla. Com a caixa seleccionada aparece também um **ícone flutuante de definições** (pode arrastar) com **menu radial** de atalhos (Mover, Rodar, Dimensões, Porta, Material, etc.). Os botões originais continuam no sítio habitual.
 
 2. **Mover (`M`)**  
-   Prima `M` para ativar a translação. Aparece o gizmo com setas: eixos no plano (lateral e profundidade) e a seta **Y** para a altura.
+   Prima `M` para ativar a translação, ou use o atalho no menu radial. Aparece o gizmo com setas: eixos no plano (lateral e profundidade) e a seta **Y** para a altura.
 
 3. **Posição em milímetros**  
    Com a caixa selecionada, em **Dimensões da caixa** use os campos **X**, **Y** e **Z** (em mm) para colocar a caixa com precisão, sem depender só do arrasto.
@@ -6976,6 +7025,10 @@ O Layout de Corte distribui peças por chapa com foco em aproveitamento de mater
 
 5. **Validar orientação de furação**  
    Se houver rotação, confirme compatibilidade com o plano de furação.
+
+## Nesting V3 (estação dedicada)
+
+A estação **Nesting V3** (`/nesting_v3`) pode ler o projecto activo no arranque. Ao abrir essa página, **já não grava automaticamente** o projecto do editor nem substitui o estado industrial. Detalhe: [PIMO NESTING](/pt-pt/sistemas-pimo/pimo-nesting/).
 
 ## Atenção crítica
 
@@ -7663,7 +7716,7 @@ Sim. O ícone do PIMO PRO no browser e a imagem que aparece ao partilhar um link
 
 ## O que é o PIMO Arte?
 
-O **PIMO Arte** cria texto árabe, pré-visualiza e exporta artefactos para produção laser. Abre pelo menu **Projetos PIMO** (✦ PIMO Arte) e fica isolado do editor de mobiliário. A página `/arte` **abre sem exigir login**, como o editor. Detalhe em [PIMO Arte](/pt-pt/funcionalidades/pimo-arte/).
+O **PIMO Arte** cria texto árabe, rectângulos e elipses, gere camadas (visibilidade e bloqueio), permite letras da grelha na placa, pré-visualiza (estimativa visual) e exporta produção laser com PDF válido no ZIP. Abre pelo menu **Projetos PIMO** (✦ PIMO Arte) e fica isolado do editor de mobiliário. A página `/arte` **abre sem exigir login**, como o editor. Detalhe em [PIMO Arte](/pt-pt/funcionalidades/pimo-arte/).
 
 ## Como entro e saio da conta?
 
@@ -7749,7 +7802,11 @@ Em ecrãs de detalhe do projeto use o botão **Abrir no editor 3D** para ir ao c
 
 ## O botão Partilhar mostra qual projeto?
 
-Sim. Em **Meus Projetos**, o botão **Partilhar** mostra o **nome do projeto** do cartão, para não partilhar o errado quando há vários parecidos. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+Sim. Em **Meus Projetos**, o botão **Partilhar** mostra o **nome do projeto** do cartão, para não partilhar o errado quando há vários parecidos. Também pode criar e abrir **partilhas por convite sem conta**. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
+
+## Ao seleccionar uma caixa, o que é o ícone flutuante?
+
+É o atalho de **definições da caixa**: pode arrastar o ícone e abrir um **menu radial** (Mover, Rodar, Dimensões, Porta, Material, etc.). Os botões originais continuam no sítio habitual. Detalhe: [Configurador 3D](/pt-pt/funcionalidades/configurador-3d/).
 
 ## As notas do projeto desaparecem ao selecionar uma caixa?
 
@@ -8028,7 +8085,8 @@ Para o fluxo completo (da conta ao projeto final), comece por [Primeiros passos]
 - **Barra inferior**: lista de corte, nesting, exportações e ferramentas do dia a dia
 - **Exportação e gravação**: PDF, lista de corte, etiquetas, ficheiros de máquina, pacotes e pedido de orçamento
 - **Menu de contexto**: ações sobre caixas, frentes e sala (clique direito)
-- **Partilhas**: ao partilhar com uma conta, vê uma confirmação e o nome da conta quando é conhecido
+- **Caixa seleccionada**: ícone flutuante de definições (arrastável) com menu radial de atalhos; os botões originais continuam no sítio habitual
+- **Partilhas**: ao partilhar com uma conta, vê uma confirmação e o nome da conta quando é conhecido; partilhas por convite voltam a criar e abrir sem conta
 
 ---
 
@@ -8058,7 +8116,7 @@ Catálogo dos sistemas acessíveis no menu **Projetos PIMO** do header da aplica
 
 ## PIMO DRILL
 URL: https://pimo.info/pt-pt/sistemas-pimo/pimo-drill/
-Sistema próprio de furação (UI 2D/3D) em https://pimo.pro/industrial/pimo-drill, estado em desenvolvimento.
+Furação 2D/3D em pimo.pro/industrial/pimo-drill: face do furo nas vistas; rasgos importados só para leitura.
 
 # PIMO DRILL
 
@@ -8066,29 +8124,76 @@ Sistema próprio de furação (UI 2D/3D) em https://pimo.pro/industrial/pimo-dri
 
 ## Acesso
 
-Rota `/industrial/pimo-drill` com `ProtectedRoute` dedicado (login obrigatório; layout isolado sem TopBar TRAK). Estado de produto continua **em desenvolvimento**; a exportação Drill XML pelo configurador é o caminho paralelo já disponível.
+Rota `/industrial/pimo-drill` (é preciso ter sessão iniciada; ecrã próprio na área industrial). Estado de produto continua **em desenvolvimento**; a exportação Drill XML pelo configurador é o caminho paralelo já disponível.
+
+## Face do furo e rasgos
+
+Na vista **2D/3D**, a **face de cada furo** (face ou espessura) passa a ser considerada, para ver melhor onde a furação se aplica.
+
+Os **rasgos importados** aparecem **só para leitura** no painel e no visualizador 2D. A **edição de rasgos** ainda não está disponível.
+
+## Relacionado
+
+- [PIMO INDUSTRIAL](/pt-pt/sistemas-pimo/pimo-industrial/)
+- [Exportação TCN / Drill XML](/pt-pt/funcionalidades/exportacao-tcn-drill-xml/)
+- [Estações industriais](/pt-pt/funcionalidades/estacoes-industriais/)
 
 ---
 
 ## PIMO INDUSTRIAL
 URL: https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/
-Camada industrial completa: hub, estações e operações.
+Camada industrial: hub com demonstração visual e páginas em preparação bem identificadas.
 
 # PIMO INDUSTRIAL
 
  
 
-## Hub e operações
+## Hub e demonstração visual
 
-Hub em `/industrial` (login). Operações em `/industrial/operations/*`. A operação CNC redireciona para a estação de nesting de work orders. Documentação consolidada: [Sistema industrial](/pt-pt/documentacao-tecnica/sistema-industrial/).
+Hub em `/industrial` (é preciso ter sessão iniciada). Na **página principal**, as peças do canvas são **demonstração visual**: servem para ler o ecrã e o fluxo, não como dados de produção reais.
+
+Operações em `/industrial/operations/*`. A operação CNC redireciona para a estação de nesting de work orders.
+
+## Páginas ainda em preparação
+
+Estas páginas passam a indicar claramente que **não estão ligadas a dados de produção reais**:
+
+- Eventos
+- Operações
+- Qualidade
+- Retrabalho
+- Tempos
+- Tracking
+- Definições industriais
+
+Use-as para conhecer o ecrã e o fluxo; para trabalho com ordens e estações, siga as [estações industriais](/pt-pt/funcionalidades/estacoes-industriais/) e o [módulo industrial](/pt-pt/funcionalidades/modulo-industrial/).
+
+Documentação consolidada: [Sistema industrial](/pt-pt/documentacao-tecnica/sistema-industrial/).
 
 ---
 
 ## PIMO NESTING
 URL: https://pimo.info/pt-pt/sistemas-pimo/pimo-nesting/
-Motor próprio de nesting e otimização de chapas (Nesting V3).
+Motor próprio de nesting e otimização de chapas (Nesting V3), sem gravar automaticamente o projecto do editor.
 
 # PIMO NESTING
+
+ 
+
+## Nesting V3 e o projecto do editor
+
+A estação **Nesting V3** (`/nesting_v3`) continua a poder **ler o projecto activo** no arranque, para trabalhar as peças da lista de corte.
+
+Ao abrir essa página, **já não**:
+
+- grava automaticamente o projecto do editor;
+- substitui o estado industrial.
+
+Assim pode experimentar o layout de chapas sem alterar por engano o que tinha no editor ou na área industrial.
+
+## Distinto do Nesting Fast/PRO
+
+O Nesting V3 é o sistema próprio de layout manual e automático. O nesting **Fast/PRO** do configurador continua no [pipeline de exportação](/pt-pt/funcionalidades/nesting-fast-pro/) e no [guia de layout de corte](/pt-pt/guias-utilizador/nesting-layout-corte/).
 
 ---
 
@@ -8106,7 +8211,7 @@ No espaço de trabalho 3D, o indicador de gravação mostra se o projeto está *
 
 Visitantes e contas pendentes também gravam online. Se a conta atual não tiver acesso a um projeto, o rascunho local desse projeto não abre automaticamente (a cópia local mantém-se).
 
-No editor, **PROJETO** abre a janela de projetos (cabe no ecrã; Escape fecha). **NOVO** só limpa o trabalho local neste browser. Nas partilhas, vê confirmação e o nome da conta quando é conhecido.
+No editor, **PROJETO** abre a janela de projetos (cabe no ecrã; Escape fecha). **NOVO** só limpa o trabalho local neste browser. Nas partilhas, vê confirmação e o nome da conta quando é conhecido. Voltou a ser possível criar e abrir partilhas por convite sem conta.
 
 Criar ou gravar um projeto não apaga outro com o mesmo nome: o nome é só o título; cada projeto tem um identificador estável. Renomear atualiza o título sem substituir ficheiros de outros projetos.
 

@@ -221,7 +221,7 @@ export const glossaryTerms = [
     term: "PIMO PROJETOS",
     aliases: ["PROJETOS", "/PROJETOS"],
     definition:
-      "Área da app para listar e abrir projetos da conta. Em Meus Projetos, o botão Partilhar mostra o nome do projeto. No editor, a janela Projetos cabe no ecrã e fecha com Escape; NOVO só limpa o trabalho local; nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, e criar ou gravar não apaga outro projeto com o mesmo nome.",
+      "Área da app para listar e abrir projetos da conta. Em Meus Projetos, o botão Partilhar mostra o nome do projeto. No editor, a janela Projetos cabe no ecrã e fecha com Escape; NOVO só limpa o trabalho local; nas partilhas aparece confirmação e o nome da conta quando conhecido. Voltou a ser possível criar e abrir partilhas por convite sem conta. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, e criar ou gravar não apaga outro projeto com o mesmo nome.",
     status: "implemented",
     relatedPaths: [
       "/pt-pt/sistemas-pimo/pimo-projetos/",
@@ -233,7 +233,7 @@ export const glossaryTerms = [
     term: "PIMO NESTING",
     aliases: ["Nesting V3", "/nesting_v3"],
     definition:
-      "Sistema próprio de nesting (Nesting V3): layout manual/automático de peças em chapas com exportação PDF, TCN e etiquetas. Distinto do nesting Fast/PRO do pipeline de exportação do configurador.",
+      "Sistema próprio de nesting (Nesting V3): layout manual/automático de peças em chapas com exportação PDF, TCN e etiquetas. Ao abrir a estação, pode ler o projecto activo no arranque, mas já não grava automaticamente o projecto do editor nem substitui o estado industrial. Distinto do nesting Fast/PRO do pipeline de exportação do configurador.",
     status: "implemented",
     relatedPaths: [
       "/pt-pt/sistemas-pimo/pimo-nesting/",
@@ -245,7 +245,7 @@ export const glossaryTerms = [
     term: "PIMO INDUSTRIAL",
     aliases: ["PIMO Industrial", "/industrial"],
     definition:
-      "Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial, rotas reais com canvas de demonstração na home.",
+      "Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial. Na página principal as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) avisam que não estão ligadas a dados de produção reais.",
     status: "mixed",
     relatedPaths: [
       "/pt-pt/sistemas-pimo/pimo-industrial/",
@@ -257,7 +257,7 @@ export const glossaryTerms = [
     term: "PIMO DRILL",
     aliases: ["Drill", "/industrial/pimo-drill"],
     definition:
-      "Sistema dedicado de furação (UI 2D/3D), acessível em https://pimo.pro/industrial/pimo-drill. Estado: em desenvolvimento. A exportação Drill XML pelo configurador («Arquivos CNC») está disponível à parte.",
+      "Sistema dedicado de furação (UI 2D/3D), acessível em https://pimo.pro/industrial/pimo-drill. A face de cada furo (face ou espessura) entra nas vistas 2D/3D; rasgos importados aparecem só para leitura. Estado: em desenvolvimento. A exportação Drill XML pelo configurador («Arquivos CNC») está disponível à parte.",
     status: "mixed",
     relatedPaths: [
       "/pt-pt/sistemas-pimo/pimo-drill/",
@@ -348,7 +348,7 @@ export const glossaryTerms = [
     term: "PIMO Arte",
     aliases: ["arte", "/arte", "texto árabe", "laser"],
     definition:
-      "Módulo do PIMO PRO para criar texto árabe, pré-visualizar e exportar artefactos de produção laser. Abre pelo menu Projetos PIMO (✦ PIMO Arte) na página /arte, sem exigir login, e fica isolado do editor de mobiliário.",
+      "Módulo do PIMO PRO para criar texto árabe, rectângulos e elipses, gerir visibilidade e bloqueio de camadas, inserir letras da grelha na placa, pré-visualizar (estimativa visual, não modelo industrial) e exportar produção laser (PDF válido no ZIP, escala nas peças, DXF separados; bloqueia lotes incompletos ou geometria desactualizada após alterar texto). Abre pelo menu Projetos PIMO (✦ PIMO Arte) na página /arte, sem exigir login, e fica isolado do editor de mobiliário.",
     status: "implemented",
     relatedPaths: [
       "/pt-pt/funcionalidades/pimo-arte/",

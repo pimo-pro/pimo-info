@@ -7,7 +7,7 @@ tags:
 related:
   - /pt-pt/funcionalidades/
   - /pt-pt/glossario/
-lastUpdated: 2026-10-07
+lastUpdated: 2026-12-18
 status: implemented
 ---
 
@@ -26,12 +26,13 @@ import { FeatureButtons } from "../../../components/ButtonsCatalog"
 
 ## O que faz
 
-A camada industrial reúne o hub industrial, as estações de ordem de fabrico, as operações e os perfis de operador e supervisor. O acesso a estas áreas exige sessão iniciada na app.
+A camada industrial reúne o hub industrial, as estações de ordem de fabrico, as operações e os perfis de operador e supervisor. O acesso a estas áreas exige sessão iniciada na app. No hub, as peças do canvas são **demonstração visual**. As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) **indicam claramente** que não estão ligadas a dados de produção reais.
 
 <section className="pimo-service-benefits">
   <li><strong>Visão por perfil</strong><p>Painéis dedicados para estação, operador e supervisor.</p></li>
   <li><strong>Operações por posto</strong><p>Rotas sob `/industrial/operations/*` (CNC, nesting, drill, orlar, montagem, embalagem).</p></li>
   <li><strong>TRAK e QR</strong><p>Work orders e leitura de etiquetas nas estações e vistas auxiliares.</p></li>
+  <li><strong>Clareza no estado</strong><p>Páginas em preparação e canvas de demonstração bem identificados, para não confundir com dados de produção.</p></li>
 </section>
 
 ## Operações CNC
@@ -52,7 +53,8 @@ A opção de operações CNC leva à área de nesting das work orders. As outras
 
 <InfoAccordion
   items={[
-    { title: "Isto altera o pipeline real de produção?", text: "A documentação refere foco visual/cosmético para leitura operacional, mantendo o core existente." },
+    { title: "As peças do hub são de produção?", text: "Não. Na página principal do Industrial as peças do canvas são demonstração visual." },
+    { title: "As páginas de Tracking ou Qualidade têm dados reais?", text: "Enquanto estiverem em preparação, a app indica claramente que não estão ligadas a dados de produção reais." },
     { title: "Onde está o detalhe de fases?", text: "Na secção Sistema Industrial da documentação técnica do PIMO Info." },
   ]}
 />

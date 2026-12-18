@@ -76,7 +76,7 @@ export const pimoSystems = [
     purpose:
       "Listar, abrir e apresentar projetos guardados, separados do workspace de edição do configurador.",
     howItWorks:
-      "A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. Em Meus Projetos, o botão Partilhar mostra o nome do projeto para evitar o cartão errado. No editor, a janela Projetos cabe no ecrã e fecha com Escape após criar. NOVO só limpa o trabalho local. Nas partilhas aparece confirmação e o nome da conta quando conhecido. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.",
+      "A rota /PROJETOS lista os projetos da conta com sessão iniciada. Cartões abrem o projeto. Em Meus Projetos, o botão Partilhar mostra o nome do projeto para evitar o cartão errado. No editor, a janela Projetos cabe no ecrã e fecha com Escape após criar. NOVO só limpa o trabalho local. Nas partilhas aparece confirmação e o nome da conta quando conhecido. Voltou a ser possível criar e abrir partilhas por convite sem conta. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, por isso criar, gravar ou renomear não apaga outro projeto com o mesmo título. Rascunhos locais de projetos sem acesso na conta atual não abrem automaticamente.",
     features: [
       "Índice de projetos da conta",
       "Acesso com sessão iniciada",
@@ -88,6 +88,7 @@ export const pimoSystems = [
       "Nome como título; criar ou gravar sem apagar outro projeto",
       "Janela Projetos com botões sempre visíveis e Escape",
       "Partilhas com confirmação e nome da conta",
+      "Partilhas por convite sem conta (/convite)",
       "Botão Partilhar com o nome do projeto em Meus Projetos",
     ],
     inputs: [
@@ -104,7 +105,7 @@ export const pimoSystems = [
     relatedButtonAreas: ["header", "barra-superior", "paineis-laterais"],
 
     statusNotes:
-      "Listagem, abertura, janela Projetos, partilhas e gravação online disponíveis. Estado «disponível».",
+      "Listagem, abertura, janela Projetos, partilhas (incluindo convite sem conta) e gravação online disponíveis. Estado «disponível».",
     canonicalPath: "/pt-pt/sistemas-pimo/pimo-projetos/",
   },
   {
@@ -118,12 +119,13 @@ export const pimoSystems = [
     purpose:
       "Permitir layout de corte interativo (drag/drop, rotação, multi-folha) e exportar PDF, TCN e etiquetas a partir do nesting, sem substituir o pipeline industrial automático Fast/PRO do configurador.",
     howItWorks:
-      "As peças vêm da lista de corte do projeto ou de entrada manual. O nesting calcula a utilização das chapas; o Auto Layout organiza o aproveitamento. Exporta PDF técnico, ficheiros de máquina e etiquetas oficiais. O PDF de nesting mostra a marca Pimo casa no cabeçalho e no rodapé. Acessível no ecrã de nesting ou pela opção de nesting manual na exportação. O nesting dedicado não altera o pipeline industrial Fast/PRO.",
+      "As peças vêm da lista de corte do projeto ou de entrada manual. Ao abrir Nesting V3, a estação pode ler o projecto activo no arranque, mas deixa de gravar automaticamente o projecto do editor e de substituir o estado industrial. O nesting calcula a utilização das chapas; o Auto Layout organiza o aproveitamento. Exporta PDF técnico, ficheiros de máquina e etiquetas oficiais. O PDF de nesting mostra a marca Pimo casa no cabeçalho e no rodapé. Acessível no ecrã de nesting ou pela opção de nesting manual na exportação. O nesting dedicado não altera o pipeline industrial Fast/PRO.",
     features: [
       "Canvas SVG 2D com zoom/pan",
       "Drag & drop e rotação 0/90/180/270°",
       "Auto Layout (shelf-packing)",
       "Multi-folha",
+      "Lê o projecto activo no arranque sem gravar nem substituir o estado industrial",
       "Export PDF + TCN + etiquetas UEE",
       "Atalhos: R, Delete, +/-, 0, Escape",
     ],
@@ -143,7 +145,7 @@ export const pimoSystems = [
     relatedButtonAreas: ["nesting-v3", "exportacao"],
 
     statusNotes:
-      "Nesting V3 está implementado como sistema próprio. Distinto do nesting Fast/PRO embutido no pipeline de exportação do configurador. Estado «disponível».",
+      "Nesting V3 está implementado como sistema próprio. Distinto do nesting Fast/PRO embutido no pipeline de exportação do configurador. Ao abrir /nesting_v3 já não grava automaticamente o projecto do editor nem substitui o estado industrial; pode ler o projecto activo no arranque. Estado «disponível».",
     canonicalPath: "/pt-pt/sistemas-pimo/pimo-nesting/",
   },
   {
@@ -157,9 +159,10 @@ export const pimoSystems = [
     purpose:
       "Concentrar a visão de fábrica, da entrada do projeto exportado até às estações de produção, com UI industrial partilhada (layout de 3 colunas, station toolbar, ferragens 3D).",
     howItWorks:
-      "O hub industrial mostra as estações (armazém, nesting, furação, orlagem, montagem, embalagem e supervisão) e um quadro de peças. Liga-se ao PIMO TRAK, ao nesting e à furação. No hub pode haver peças de demonstração no quadro visual; as ordens de fabrico e operações reais estão nas restantes áreas industriais.",
+      "O hub industrial mostra as estações (armazém, nesting, furação, orlagem, montagem, embalagem e supervisão) e um quadro de peças. As peças do canvas na página principal são demonstração visual. As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) indicam claramente que não estão ligadas a dados de produção reais. Liga-se ao PIMO TRAK, ao nesting e à furação.",
     features: [
-      "Hub industrial /industrial",
+      "Hub industrial /industrial com peças de demonstração visual",
+      "Aviso claro nas páginas ainda em preparação (sem dados de produção reais)",
       "Operações por estação (CNC, Nesting, Drill, Orlar, Montagem, Embalagem)",
       "Station toolbar (Mover, Rodar, Snap, Histórico)",
       "Ferragens 3D overlay",
@@ -181,7 +184,7 @@ export const pimoSystems = [
     relatedButtonAreas: ["pimo-trak", "design-industrial", "barra-inferior"],
 
     statusNotes:
-      "Os ecrãs industriais existem; o hub pode mostrar peças de demonstração. A migração completa do módulo industrial continua. Estado «parcial».",
+      "Os ecrãs industriais existem; o hub identifica as peças do canvas como demonstração visual. Páginas ainda em preparação avisam que não estão ligadas a dados de produção reais. Estado «parcial».",
     canonicalPath: "/pt-pt/sistemas-pimo/pimo-industrial/",
   },
   {
@@ -194,18 +197,19 @@ export const pimoSystems = [
     definition:
       "Sistema próprio de furação (UI 2D/3D) acessível na app para desenhar e trabalhar planos de furação; liga-se ao fluxo TCN / Drill XML.",
     purpose:
-      "Oferecer um workspace dedicado de furação (buraco, entalhe, rect, círculo, arco, caminho) separado do configurador 3D, complementar à exportação Drill XML do menu Arquivos CNC.",
+      "Oferecer um workspace dedicado de furação (buraco, entalhe, rectângulo, círculo, arco, caminho) separado do configurador 3D, complementar à exportação Drill XML do menu Arquivos CNC.",
     howItWorks:
-      "O PIMO DRILL (em pimo.pro, área industrial) oferece barra de ferramentas, painel lateral e vistas 2D/3D, com ligação ao Design industrial e importação KDT XML. Está acessível e em desenvolvimento: a inserção e validação completa de furos continua a evoluir. A geração de ficheiros de furação a partir do configurador já está disponível em paralelo.",
+      "O PIMO DRILL (em pimo.pro, área industrial) oferece barra de ferramentas, painel lateral e vistas 2D/3D. A face de cada furo (face ou espessura) passa a ser considerada na vista 2D/3D. Os rasgos importados aparecem só para leitura no painel e no visualizador 2D; a edição de rasgos ainda não está disponível. Há ligação ao Design industrial e importação KDT XML. A geração de ficheiros de furação a partir do configurador já está disponível em paralelo.",
     features: [
       "Rota e UI acessíveis em pimo.pro",
-      "Vistas 2D/3D e toolbar de ferramentas de furação",
-      "Bridge Design Industrial mínimo",
+      "Vistas 2D/3D com face do furo (face ou espessura)",
+      "Rasgos importados só para leitura (painel e vista 2D)",
+      "Toolbar de ferramentas de furação",
       "Importação de ficheiros KDT XML",
       "Exportação Drill XML via configurador (sistema à parte, disponível)",
     ],
     inputs: [
-      "Modelo de peça (PieceModel)",
+      "Modelo de peça",
       "Import KDT XML",
       "Cutlist / furos do projeto (via exportação CNC do configurador)",
     ],
@@ -218,7 +222,7 @@ export const pimoSystems = [
     relatedButtonAreas: ["pimo-drill", "exportacao"],
 
     statusNotes:
-      "Acessível em https://pimo.pro/industrial/pimo-drill. Estado «em desenvolvimento»: a app e a rota existem; o simulador/fluxo operativo completo ainda evolui. A exportação Drill XML do configurador continua disponível.",
+      "Acessível em https://pimo.pro/industrial/pimo-drill. Estado «em desenvolvimento»: face do furo nas vistas 2D/3D; rasgos importados só leitura; edição de rasgos ainda não disponível. A exportação Drill XML do configurador continua disponível.",
     canonicalPath: "/pt-pt/sistemas-pimo/pimo-drill/",
   },
 ]
