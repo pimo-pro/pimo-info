@@ -1,8 +1,9 @@
-name: Deploy static site to Hostinger FTP
+name: Deploy static site to Hostinger FTPS
 
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 concurrency:
   group: deploy-ftp
@@ -34,15 +35,20 @@ jobs:
       # sync entries that tried to delete missing _next/data paths (FTP 550).
       # No clean-slate: keep the live site available during upload.
       # Retry with same state-name to resume after ECONNRESET (avoid full re-upload).
-      - name: Pause before FTP
+      # Hostinger exige FTPS encriptado a partir de 6 de janeiro de 2027
+      # (protocol: ftps = explícito sobre TLS na porta 21; security: loose
+      # para certificados partilhados).
+      - name: Pause before FTPS
         run: sleep 540
 
-      - name: Upload /out via FTP
+      - name: Upload /out via FTPS (encrypted)
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
           local-dir: ./out/
           server-dir: ${{ secrets.FTP_SERVER_DIR }}
           state-name: .ftp-deploy-sync-state-v120.json

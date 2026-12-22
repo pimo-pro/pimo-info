@@ -124,7 +124,7 @@ GitHub Actions (`.github/workflows/deploy-hostinger-ftp.yml`):
 1. `npm ci`
 2. `npm run check`
 3. `npm run export` (includes `kb:generate` via `preexport`)
-4. FTP upload to Hostinger (`concurrency: deploy-ftp`, no clean-slate)
+4. FTPS upload to Hostinger (`protocol: ftps`, porta 21, `security: loose`; `concurrency: deploy-ftp`, no clean-slate)
 5. IndexNow ping (`node scripts/indexnow-ping.cjs`, `continue-on-error`) — POSTs all sitemap URLs to `api.indexnow.org`; key file at `public/<key>.txt`
 
 Sitemap URLs include `<lastmod>` (frontmatter `lastUpdated` when present, else generation date).
@@ -139,6 +139,7 @@ Sitemap URLs include `<lastmod>` (frontmatter `lastUpdated` when present, else g
 ## What not to do
 
 - Do not edit `pimo-criativo` from this repo.
-- Do not reintroduce `dangerous-clean-slate` on FTP deploy.
+- Do not reintroduce `dangerous-clean-slate` on FTPS deploy.
+- Do not drop `protocol: ftps` (Hostinger rejects unencrypted FTP from 6 Jan 2027).
 - Do not invent DXF export or other formats absent from `exportFormats.js`.
 - Do not leave contradictory numbers/units between FAQ, guides, and features.
