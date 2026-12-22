@@ -12,7 +12,7 @@ Este ficheiro diz, por área, **o que atualizar no pimo-info**. Não altera o c�
 2. Atualizar primeiro as fontes em `data/*.js` e as páginas MDX; depois regenerar artefactos.
 3. Nome público da app: **PIMO PRO**. Não renomear sistemas (PIMO TRAK, PIMO PROJETOS, PIMO NESTING, PIMO INDUSTRIAL, PIMO DRILL) nem domínios (`pimo.pro`, etc.).
 4. Sem travessão tipográfico (`—` / `–`) em texto público.
-5. Após editar: `npm run check` (regenera `llms.txt`, `llms-full.txt`, `public/data/*`, `docs/COVERAGE.md`, sitemap, mini-sites) e, se for publicar, push para `main` (deploy FTP).
+5. Após editar: `npm run check` (regenera `llms.txt`, `llms-full.txt`, `public/data/*`, `docs/COVERAGE.md`, sitemap, mini-sites) e, se for publicar, push para `main` (deploy FTPS).
 6. **Só clientes e utilizadores (obrigatório):** o pimo.info publica apenas o que interessa a quem usa o PIMO PRO: novidades, melhorias e correções visíveis, em ajuda simples. Entradas do `INFO-UPDATES.md` só entram nessa perspetiva. **Nunca publicar** informação pessoal ou interna: dono/administrador da plataforma, agentes de IA, Cursor, bots, logins especiais, API, chaves, palavras-passe (exceto texto legítimo de «recuperar palavra-passe»), registos de trabalho interno, notas técnicas de desenvolvimento, servidor/infra/segurança interna, tokens, BFF, persistência, CI, PRs, batches de estabilidade, listagens privilegiadas, projetos órfãos/legado, rotas de gestão interna. Reescrever só a experiência do utilizador (ex.: entrar na conta, terminar sessão, Meus Projetos, mensagens de erro claras). O `npm run check` falha se o output público contiver termos proibidos (ver `scripts/check-no-internal-admin.cjs`).
 
 ### Artefactos sempre regenerados por `npm run kb:generate` / `npm run check`

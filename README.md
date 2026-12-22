@@ -22,24 +22,27 @@ npm run build    # build normal
 npm run export   # build estático (gera /out)
 ```
 
-## Deploy via GitHub Actions + FTP (Hostinger)
+## Deploy via GitHub Actions + FTPS (Hostinger)
 
 O workflow `.github/workflows/deploy-hostinger-ftp.yml` faz:
 
 1. `npm ci`
 2. `npm run export`
-3. upload de `./out/` por FTP
+3. upload de `./out/` por FTPS (FTP encriptado explícito sobre TLS, porta 21)
+
+Também pode ser disparado manualmente (`workflow_dispatch`) a partir do separador Actions.
 
 ### Secrets obrigatórios
 
 Configure estes secrets no repositório GitHub:
 
-- `FTP_SERVER` — hostname do servidor FTP
+- `FTP_SERVER` — hostname do servidor FTP/FTPS
 - `FTP_USERNAME` — utilizador FTP
 - `FTP_PASSWORD` — password FTP
 - `FTP_SERVER_DIR` — diretório remoto onde o conteúdo de `out/` será publicado (ex.: `/public_html/`)
 
 > Sem estes 4 secrets o deploy automático falha.
+> A Hostinger deixa de aceitar FTP sem encriptação a partir de 6 de janeiro de 2027; o workflow usa `protocol: ftps`.
 
 ## Notas de conteúdo
 
