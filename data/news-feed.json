@@ -1,7 +1,47 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-12-18T13:39:43.210Z",
+  "fetchedAt": "2026-12-26T19:01:51.540Z",
   "entries": [
+    {
+      "version": "v6.1226.1426",
+      "title": "Correção: ocultar a margem interna nas partilhas sem precos",
+      "description": "Correção: ocultar a margem interna nas partilhas sem precos A validacao autenticada mostrou que priceVisibility none ainda devolvia resultados.margem ao convidado",
+      "publishedAt": "2026-12-26T14:08:01Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "2026-12-26b",
+      "title": "PIMO TRAK com ordens, tarefas e tempos reais",
+      "description": "O PIMO TRAK volta a mostrar as ordens, tarefas e tempos reais. As páginas de Supervisor deixam de falhar",
+      "publishedAt": "2026-12-26T13:00:00.000Z",
+      "type": "fix",
+      "author": "Equipa PIMO"
+    },
+    {
+      "version": "2026-12-26a",
+      "title": "Ordens de Trabalho e Supervisor com dados reais",
+      "description": "As páginas de Ordens de Trabalho e Supervisor voltam a listar as ordens e tarefas reais do PIMO PRO",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "type": "fix",
+      "author": "Equipa PIMO"
+    },
+    {
+      "version": "v6.1218.1956",
+      "title": "Correção: fechar pimo_share_audit_log_file para restaurar partilhas e orcamentos",
+      "description": "Correção: fechar pimo_share_audit_log_file para restaurar partilhas e orcamentos A chaveta em falta fazia project-shares e commercial-quotes devolverem HTTP 500 em producao",
+      "publishedAt": "2026-12-18T19:46:28Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "v6.1218.1724",
+      "title": "alinhar commercial com strip de custos internos",
+      "description": "alinhar commercial com strip de custos internos O payload commercial já não é identidade: totalFabrica e custos internos\nsão removidos; o preço comercial (preco) permanece",
+      "publishedAt": "2026-12-18T17:13:33Z",
+      "type": "update",
+      "author": "pimo-pro"
+    },
     {
       "version": "2026-12-18a",
       "title": "Menu radial ao seleccionar uma caixa",
@@ -2528,46 +2568,6 @@
       "description": "Correção: eliminar remates fantasma, orla stale, ferragens e CNC inflados",
       "publishedAt": "2026-07-25T18:53:24.963Z",
       "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0725.1924",
-      "title": "Correção: corrigir desperdício, orla, montagem e remates fantasma",
-      "description": "Correção: corrigir desperdício, orla, montagem e remates fantasma",
-      "publishedAt": "2026-07-25T19:26:22+01:00",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0725.1905",
-      "title": "Correção: servir /config/global e evitar POST thumb sem imagem",
-      "description": "Correção: servir /config/global e evitar POST thumb sem imagem",
-      "publishedAt": "2026-07-25T19:07:30+01:00",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0725.1848",
-      "title": "Correção: silenciar parâmetro cornerAtStart não usado após remates off",
-      "description": "Correção: silenciar parâmetro cornerAtStart não usado após remates off",
-      "publishedAt": "2026-07-25T18:50:13+01:00",
-      "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0725.1846",
-      "title": "Correção: Portes só com escolha explícita; remates sem custo fantasma",
-      "description": "Correção: Portes só com escolha explícita; remates sem custo fantasma",
-      "publishedAt": "2026-07-25T17:46:08.312Z",
-      "type": "fix",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0725.1823",
-      "title": "Novidade: SSOT de mercado PT/EU em pricing.json",
-      "description": "Novidade: SSOT de mercado PT/EU em pricing.json",
-      "publishedAt": "2026-07-25T18:22:38+01:00",
-      "type": "feature",
       "author": "pimo-pro"
     }
   ]

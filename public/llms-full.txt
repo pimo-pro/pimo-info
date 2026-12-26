@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-18T13:39:42.697Z
+Generated: 2026-12-26T19:01:51.248Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -76,10 +76,10 @@ Locale: pt-PT
 - PDF Técnico: Relatório industrial do projeto (vista 3D, lista de corte, materiais, ferragens, preço). Continua disponível à parte do Desenho Técnico (PDF). Não substitui TCN nem Drill XML. Se a geração falhar, surge o aviso «Erro ao gerar PDF técnico.»
 - Relatório final: Vista de fecho do projeto no PIMO PRO: geometria 3D, botão Abrir projeto 3D, lista de caixas com os mesmos identificadores das etiquetas, PDF profissional alinhado com a vista, imagens atualizadas quando está online, e painéis de produção só depois da ordem de trabalho. Não substitui a análise documental em PIMO PROJETOS nem o PDF Técnico industrial.
 - Desenho Técnico (PDF): Documento A4 horizontal com vistas, arestas de painéis, portas, gavetas e remates, e cotas técnicas. No viewer há o botão Desenho Técnico (vista de linhas sem alterar o projeto). Guia na Ajuda. Não substitui o PDF Técnico industrial. Entra por omissão no ZIP.
-- PIMO TRAK: Sistema de ordens de trabalho e rastreamento da produção, incluindo etiquetas QR UEE v5. Estado parcial no código: work orders e etiquetas existem; algumas páginas agregadas ainda podem estar incompletas.
+- PIMO TRAK: Sistema de ordens de trabalho e rastreamento na fábrica, incluindo etiquetas QR UEE v5. As Ordens de Trabalho e o Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra também tempos reais e o Supervisor deixa de falhar. Estado parcial: algumas vistas agregadas (Eventos, Qualidade, Retrabalho, Tracking) podem ainda estar em preparação.
 - PIMO PROJETOS: Área da app para listar e abrir projetos da conta. Em Meus Projetos, o botão Partilhar mostra o nome do projeto. No editor, a janela Projetos cabe no ecrã e fecha com Escape; NOVO só limpa o trabalho local; nas partilhas aparece confirmação e o nome da conta quando conhecido. Voltou a ser possível criar e abrir partilhas por convite sem conta. A gravação mostra estado local, online ou falha (com Tentar novamente). Cada projeto tem um identificador estável; o nome é só o título, e criar ou gravar não apaga outro projeto com o mesmo nome.
 - PIMO NESTING: Sistema próprio de nesting (Nesting V3): layout manual/automático de peças em chapas com exportação PDF, TCN e etiquetas. Ao abrir a estação, pode ler o projecto activo no arranque, mas já não grava automaticamente o projecto do editor nem substitui o estado industrial. Distinto do nesting Fast/PRO do pipeline de exportação do configurador.
-- PIMO INDUSTRIAL: Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial. Na página principal as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) avisam que não estão ligadas a dados de produção reais.
+- PIMO INDUSTRIAL: Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial. Ordens de Trabalho e Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra tempos reais. Na página principal as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tracking e Definições industriais) avisam que não estão ligadas a dados de produção reais.
 - PIMO DRILL: Sistema dedicado de furação (UI 2D/3D), acessível em https://pimo.pro/industrial/pimo-drill. A face de cada furo (face ou espessura) entra nas vistas 2D/3D; rasgos importados aparecem só para leitura. Estado: em desenvolvimento. A exportação Drill XML pelo configurador («Arquivos CNC») está disponível à parte.
 - Arquivo completo (ZIP): ZIP com os principais artefactos de produção (PDFs, XLSX de ferragens, TCN, Drill XML, etiquetas, layouts). Conteúdo exacto definido pelo gerador na app, ver formatos de exportação.
 - Ficheiro de envio (pimo-envio): Ficheiro para importar um projeto no PIMO PRO. A importação mostra uma mensagem clara de sucesso ou de erro.
@@ -102,10 +102,10 @@ Locale: pt-PT
 - Exportação TCN / Drill XML [implemented] https://pimo.info/pt-pt/funcionalidades/exportacao-tcn-drill-xml/, Ficheiros industriais `.tcn` e Drill XML via menu Arquivos CNC.
 - PDF Técnico [implemented] https://pimo.info/pt-pt/funcionalidades/pdf-tecnico/, Relatório industrial do projeto (lista, materiais, ferragens). Continua disponível à parte do Desenho Técnico (PDF).
 - Desenho Técnico (PDF) [implemented] https://pimo.info/pt-pt/funcionalidades/desenho-tecnico-pdf/, Vista de linhas no viewer, PDF A4 com arestas e cotas técnicas, e guia na Ajuda. Não substitui o PDF Técnico industrial.
-- PIMO-TRAK [mixed] https://pimo.info/pt-pt/funcionalidades/pimo-trak/, Etiquetas QR (implementado) e rastreio industrial por peça (camada industrial).
+- PIMO-TRAK [mixed] https://pimo.info/pt-pt/funcionalidades/pimo-trak/, Etiquetas QR (implementado) e rastreio industrial por peça. As Ordens de Trabalho e o Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra também tempos reais e o Supervisor deixa de falhar.
 - Orçamentos [implemented] https://pimo.info/pt-pt/funcionalidades/orcamentos/, Pedido de orçamento a partir do Início ou da exportação (também para visitantes). Se houver demasiados pedidos seguidos, a app pede para tentar mais tarde.
 - Relatório final [implemented] https://pimo.info/pt-pt/funcionalidades/relatorio-final/, Vista de fecho do projeto com geometria 3D, botão Abrir projeto 3D, lista de caixas alinhada às etiquetas, PDF profissional e painéis de produção após a ordem de trabalho.
-- Módulo Industrial [mixed] https://pimo.info/pt-pt/funcionalidades/modulo-industrial/, Camada industrial (estações, work-orders, documentação). No hub as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) indicam que não estão ligadas a dados de produção reais.
+- Módulo Industrial [mixed] https://pimo.info/pt-pt/funcionalidades/modulo-industrial/, Camada industrial (estações, ordens de trabalho, documentação). Ordens de Trabalho e Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra tempos reais. No hub as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tracking e Definições industriais) indicam que não estão ligadas a dados de produção reais.
 - Conta e acesso [implemented] https://pimo.info/pt-pt/funcionalidades/conta-e-acesso/, Registo e sessão estável enquanto trabalha: sem pedidos inesperados para voltar a entrar a meio; mantém-se ao recarregar até terminar sessão. Partilhas por convite voltam a criar e abrir sem conta.
 - Definições [implemented] https://pimo.info/pt-pt/funcionalidades/definicoes/, Preferências do utilizador e do projeto no PIMO PRO. O botão de idioma no cabeçalho fica desativado («Tradução em breve»); a interface permanece em português.
 - Ferragens [implemented] https://pimo.info/pt-pt/funcionalidades/ferragens/, Dobradiças, corrediças e conectores gerados a partir da configuração dos módulos.
@@ -115,7 +115,7 @@ Locale: pt-PT
 - Remates [implemented] https://pimo.info/pt-pt/funcionalidades/remates/, Acabamentos associados aos módulos, incluindo o tipo Remate Completo. No Salão pode ver a folga até à parede e aplicá-la nos remates existentes.
 
 ## PIMO systems
-- PIMO TRAK [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-trak/, Sistema de ordens de trabalho e rastreamento da produção na fábrica, incluindo etiquetas QR por peça (UEE v5).
+- PIMO TRAK [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-trak/, Sistema de ordens de trabalho e rastreamento na fábrica, incluindo etiquetas QR por peça (UEE v5).
 - PIMO PROJETOS [disponivel] https://pimo.info/pt-pt/sistemas-pimo/pimo-projetos/, Área para listar e abrir projetos da conta no PIMO PRO, com showroom e análise quando aplicável.
 - PIMO NESTING [disponivel] https://pimo.info/pt-pt/sistemas-pimo/pimo-nesting/, Motor e UI próprios de otimização da distribuição das peças nas chapas (Nesting V3), com redução de desperdício via auto-layout e colocação manual.
 - PIMO INDUSTRIAL [parcial] https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/, Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
@@ -3084,14 +3084,14 @@ dependsOn: exportacoes, projeto
 ## System: PIMO TRAK
 id: pimo-trak
 status: parcial
-definition: Sistema de ordens de trabalho e rastreamento da produção na fábrica, incluindo etiquetas QR por peça (UEE v5).
-purpose: Ligar cada peça física ao projeto digital: gerar etiquetas, criar/executar work orders por estação e acompanhar o progresso (operador, tracking, supervisor).
-howItWorks: A partir do projeto industrial (cutlist + artefactos), o fluxo cria ordens por estação (CNC, nesting, drill, orlar, montagem, embalagem). O operador lê QR (câmara/USB); as etiquetas UEE v5 saem do menu «Salvar e Gerar Design». O menu header «PIMO TRAK» aponta para /industrial/work-orders e rotas industriais associadas.
-features: Work orders por estação (/industrial/work-orders) | Etiquetas QR UEE v5 (exportação no configurador) | Operador com leitura QR (câmara / USB) | Menu industrial: Tracking, Supervisor, Quality, Rework, Time Tracking, Operations | Envio de ordem para fábrica (hub Industriais)
+definition: Sistema de ordens de trabalho e rastreamento na fábrica, incluindo etiquetas QR por peça (UEE v5).
+purpose: Ligar cada peça física ao projeto digital: gerar etiquetas, criar e executar ordens de trabalho por estação e acompanhar o progresso (operador, tracking, supervisor).
+howItWorks: A partir do projeto industrial (cutlist + artefactos), o fluxo cria ordens por estação (CNC, nesting, drill, orlar, montagem, embalagem). As páginas de Ordens de Trabalho (/industrial/work-orders) e Supervisor (/industrial/supervisor) voltam a listar as ordens e tarefas reais; o PIMO TRAK mostra também os tempos reais e as páginas de Supervisor deixam de falhar. O operador lê QR (câmara/USB); as etiquetas UEE v5 saem do menu «Salvar e Gerar Design». O menu header «PIMO TRAK» aponta para /industrial/work-orders e rotas industriais associadas.
+features: Ordens de Trabalho com ordens e tarefas reais (/industrial/work-orders) | Supervisor com ordens e tarefas reais (/industrial/supervisor) | Tempos reais no acompanhamento PIMO TRAK | Etiquetas QR UEE v5 (exportação no configurador) | Operador com leitura QR (câmara / USB) | Menu industrial: Tracking, Supervisor, Quality, Rework, Time Tracking, Operations | Envio de ordem para fábrica (hub Industriais)
 inputs: ProjectState / cutlist com números de etiqueta | Artefactos industriais (ZIP / arquivo completo) | Leitura QR na estação
 outputs: Work orders por estação | PDFs de etiquetas UEE v5 | Estados de tarefa (iniciar / concluir / rejeitar) | Envio de ordem para fábrica quando aplicável
 relatedSystems: pimo-industrial, pimo-nesting, pimo-drill, pimo-projetos
-statusNotes: Ordens de fabrico, etiquetas UEE e ecrãs de operador/estações estão disponíveis. Algumas vistas agregadas de rastreio, qualidade e retrabalho podem ainda estar incompletas (estado «parcial»).
+statusNotes: Ordens de Trabalho e Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra também tempos reais e o Supervisor deixa de falhar. Etiquetas UEE e ecrãs de operador/estações estão disponíveis. Algumas vistas agregadas (Eventos, Qualidade, Retrabalho, Tracking e Definições industriais) podem ainda estar em preparação (estado «parcial»).
 
 ## System: PIMO PROJETOS
 id: pimo-projetos
@@ -3122,12 +3122,12 @@ id: pimo-industrial
 status: parcial
 definition: Camada industrial completa da app: hub de estações, operações (CNC, nesting, drill, orlar, montagem, embalagem), operador/supervisor e integrações de fabrico.
 purpose: Concentrar a visão de fábrica, da entrada do projeto exportado até às estações de produção, com UI industrial partilhada (layout de 3 colunas, station toolbar, ferragens 3D).
-howItWorks: O hub industrial mostra as estações (armazém, nesting, furação, orlagem, montagem, embalagem e supervisão) e um quadro de peças. As peças do canvas na página principal são demonstração visual. As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) indicam claramente que não estão ligadas a dados de produção reais. Liga-se ao PIMO TRAK, ao nesting e à furação.
-features: Hub industrial /industrial com peças de demonstração visual | Aviso claro nas páginas ainda em preparação (sem dados de produção reais) | Operações por estação (CNC, Nesting, Drill, Orlar, Montagem, Embalagem) | Station toolbar (Mover, Rodar, Snap, Histórico) | Ferragens 3D overlay | Perfis operador / supervisor / quality | Bridge SGPI / arquivo completo
+howItWorks: O hub industrial mostra as estações (armazém, nesting, furação, orlagem, montagem, embalagem e supervisão) e um quadro de peças. As peças do canvas na página principal são demonstração visual. As páginas de Ordens de Trabalho e Supervisor voltam a listar as ordens e tarefas reais; o PIMO TRAK mostra também os tempos reais e o Supervisor deixa de falhar. As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tracking e Definições industriais) indicam claramente que não estão ligadas a dados de produção reais. Liga-se ao PIMO TRAK, ao nesting e à furação.
+features: Hub industrial /industrial com peças de demonstração visual | Ordens de Trabalho e Supervisor com ordens e tarefas reais | Tempos reais no PIMO TRAK | Aviso claro nas páginas ainda em preparação (sem dados de produção reais) | Operações por estação (CNC, Nesting, Drill, Orlar, Montagem, Embalagem) | Station toolbar (Mover, Rodar, Snap, Histórico) | Ferragens 3D overlay | Perfis operador / supervisor / quality | Bridge SGPI / arquivo completo
 inputs: Projeto / cutlist exportados | Work orders e estados de operação | Opções industriais da conta e do projeto
 outputs: Vista de estações e operações | Conclusão de operações | Integração com TRAK e exportações
 relatedSystems: pimo-trak, pimo-nesting, pimo-drill, pimo-projetos
-statusNotes: Os ecrãs industriais existem; o hub identifica as peças do canvas como demonstração visual. Páginas ainda em preparação avisam que não estão ligadas a dados de produção reais. Estado «parcial».
+statusNotes: Os ecrãs industriais existem; Ordens de Trabalho e Supervisor voltam a listar ordens e tarefas reais, com tempos reais no PIMO TRAK. O hub identifica as peças do canvas como demonstração visual. Páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tracking e Definições industriais) avisam que não estão ligadas a dados de produção reais. Estado «parcial».
 
 ## System: PIMO DRILL
 id: pimo-drill
@@ -4791,6 +4791,10 @@ Camada industrial da app em `/industrial/*` (é preciso ter sessão iniciada), c
 | PIMO DRILL | `/industrial/pimo-drill` |
 | Release notes industriais | `/industrial/release-notes` |
 
+## Ordens reais no TRAK e no Supervisor
+
+As páginas de **Ordens de Trabalho** (`/industrial/work-orders`) e **Supervisor** (`/industrial/supervisor`) voltam a listar as **ordens e tarefas reais**. O **PIMO TRAK** mostra também os **tempos reais**. As páginas de Supervisor deixam de falhar.
+
 ## Princípio de implementação
 
 - Leitura de estado já existente no UI.
@@ -4823,7 +4827,8 @@ Camada industrial da app em `/industrial/*` (é preciso ter sessão iniciada), c
 ## Garantias explicitadas
 
 - Sem alteração arbitrária de rotas `/industrial` existentes na documentação de fases.
-- As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) **indicam claramente** que não estão ligadas a dados de produção reais.
+- Ordens de Trabalho e Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra tempos reais.
+- As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tracking e Definições industriais) **indicam claramente** que não estão ligadas a dados de produção reais.
 - Na página principal do Industrial, as peças do canvas são **demonstração visual**.
 - Preparado para integração futura com dados reais adicionais sem reescrever os painéis.
 
@@ -5340,6 +5345,10 @@ As **estações** do fluxo industrial do PIMO PRO operam ordens de fabrico por p
 | Peça industrial | `/industrial/piece/:pieceId` |
 | Execução de estação | `/industrial/stations/:station` |
 
+## Ordens reais no TRAK e no Supervisor
+
+As páginas de **Ordens de Trabalho** (`/industrial/work-orders`) e **Supervisor** (`/industrial/supervisor`) voltam a listar as **ordens e tarefas reais**. O **PIMO TRAK** mostra também os **tempos reais**. As páginas de Supervisor deixam de falhar.
+
 ## Vistas auxiliares
 
 Além das estações, a área industrial inclui vistas de acompanhamento com leitura QR:
@@ -5354,11 +5363,11 @@ Além das estações, a área industrial inclui vistas de acompanhamento com lei
 
 ## Páginas ainda em preparação
 
-As páginas de **Eventos**, **Operações**, **Qualidade**, **Retrabalho**, **Tempos**, **Tracking** e **Definições industriais** passam a indicar claramente que **não estão ligadas a dados de produção reais**. Na página principal do Industrial, as peças do canvas são **demonstração visual**.
+As páginas de **Eventos**, **Operações**, **Qualidade**, **Retrabalho**, **Tracking** e **Definições industriais** passam a indicar claramente que **não estão ligadas a dados de produção reais**. Na página principal do Industrial, as peças do canvas são **demonstração visual**.
 
 ## Estado
 
-**Disponível** na app: estações e perfis; as vistas auxiliares acima ainda podem estar em preparação (sem dados de produção reais). App: [pimo.pro/industrial](https://pimo.pro/industrial) (é preciso ter sessão iniciada).
+**Disponível** na app: estações, Ordens de Trabalho e Supervisor com ordens, tarefas e tempos reais. Algumas vistas auxiliares ainda podem estar em preparação (sem dados de produção reais). App: [pimo.pro/industrial](https://pimo.pro/industrial) (é preciso ter sessão iniciada).
 
 ## Relacionado
 
@@ -5543,14 +5552,15 @@ Prepare a sala, alinhe os módulos, escolha um ângulo a três quartos ou de fre
 
 ## Módulo Industrial
 URL: https://pimo.info/pt-pt/funcionalidades/modulo-industrial/
-Camada industrial com painéis de estação, operador e supervisor.
+Camada industrial com painéis de estação, operador e supervisor, com ordens e tarefas reais.
 
 ## O que faz
 
-A camada industrial reúne o hub industrial, as estações de ordem de fabrico, as operações e os perfis de operador e supervisor. O acesso a estas áreas exige sessão iniciada na app. No hub, as peças do canvas são **demonstração visual**. As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) **indicam claramente** que não estão ligadas a dados de produção reais.
+A camada industrial reúne o hub industrial, as estações de ordem de fabrico, as operações e os perfis de operador e supervisor. O acesso a estas áreas exige sessão iniciada na app. As páginas de **Ordens de Trabalho** e **Supervisor** voltam a listar as **ordens e tarefas reais**; o **PIMO TRAK** mostra também os **tempos reais** e o Supervisor deixa de falhar. No hub, as peças do canvas são **demonstração visual**. As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tracking e Definições industriais) **indicam claramente** que não estão ligadas a dados de produção reais.
 
  
     Visão por perfil  Painéis dedicados para estação, operador e supervisor.  
+    Ordens e tarefas reais  Ordens de Trabalho e Supervisor voltam a listar o que está a decorrer no PIMO PRO.  
     Operações por posto  Rotas sob `/industrial/operations/*` (CNC, nesting, drill, orlar, montagem, embalagem).  
     TRAK e QR  Work orders e leitura de etiquetas nas estações e vistas auxiliares.  
     Clareza no estado  Páginas em preparação e canvas de demonstração bem identificados, para não confundir com dados de produção.  
@@ -5730,7 +5740,7 @@ Se precisa de móveis, cutlist ou TCN, volte ao [configurador 3D](/pt-pt/funcion
 
 ## PIMO-TRAK
 URL: https://pimo.info/pt-pt/funcionalidades/pimo-trak/
-Rastreio por etiqueta QR: geração UEE v5 implementada; acompanhamento industrial por posto na camada PIMO-TRAK.
+Rastreio por etiqueta QR e acompanhamento industrial com ordens, tarefas e tempos reais no PIMO PRO.
 
 ## O que faz
 
@@ -5738,11 +5748,12 @@ Liga cada peça física ao projeto digital através de QR único.
 
  
     Etiquetas UEE v5 (implementado)  Exportação de PDFs de etiquetas com QR por peça, tipicamente por espessura.  
-    Camada industrial  Work-orders e tracking PIMO-TRAK na app para acompanhamento por estação.  
+    Ordens e tarefas reais  As páginas de Ordens de Trabalho e Supervisor voltam a listar as ordens e tarefas reais do PIMO PRO.  
+    Tempos reais  O PIMO TRAK volta a mostrar os tempos reais; as páginas de Supervisor deixam de falhar.  
     Boa prática de fábrica  Colar etiquetas logo após o corte, antes de mover peças.  
  
 
-> **Estado misto:** a geração de etiquetas está implementada no menu de exportação. Work-orders com leitura QR existem na camada industrial; páginas agregadas de Tracking/Quality na UI industrial ainda podem ser placeholders, validar a build instalada.
+> **Estado misto:** a geração de etiquetas está implementada no menu de exportação. Ordens de Trabalho e Supervisor voltam a listar dados reais; algumas vistas agregadas (Tracking, Qualidade, Retrabalho, Eventos) podem ainda estar em preparação.
 
 ---
 
@@ -7040,7 +7051,7 @@ Funcionalidade: [Nesting Fast/PRO](/pt-pt/funcionalidades/nesting-fast-pro/). Bo
 
 ## PIMO-TRAK
 URL: https://pimo.info/pt-pt/guias-utilizador/pimo-trak/
-Como gerar e aplicar etiquetas QR (UEE v5) e o que está implementado versus planeado no rastreio.
+Como gerar e aplicar etiquetas QR (UEE v5) e acompanhar ordens, tarefas e tempos reais no PIMO PRO.
 
 # Rastreio de peças com PIMO-TRAK
 
@@ -7059,9 +7070,11 @@ O PIMO-TRAK associa QR por peça ao projeto. A **geração de etiquetas** está 
 
 ## Acompanhamento por posto
 
-Digitalizar QR em postos de trabalho (corte, furação, lacagem, montagem, etc.) e consultar progresso na camada industrial PIMO-TRAK, quando essa instalação estiver activa.
+Digitalizar QR em postos de trabalho (corte, furação, lacagem, montagem, etc.) e consultar o progresso na camada industrial PIMO-TRAK.
 
-> Se a instalação não expuser o fluxo de digitalização, trate o acompanhamento em tempo real como **planeado** nessa instância, as etiquetas continuam válidas para identificação física.
+As páginas de **Ordens de Trabalho** e **Supervisor** voltam a listar as **ordens e tarefas reais**. O PIMO TRAK mostra também os **tempos reais**. As páginas de Supervisor deixam de falhar.
+
+> Algumas vistas agregadas (Tracking, Qualidade, Retrabalho, Eventos) podem ainda estar em preparação. As etiquetas continuam válidas para identificação física.
 
 ## Boa prática
 
@@ -8142,11 +8155,15 @@ Os **rasgos importados** aparecem **só para leitura** no painel e no visualizad
 
 ## PIMO INDUSTRIAL
 URL: https://pimo.info/pt-pt/sistemas-pimo/pimo-industrial/
-Camada industrial: hub com demonstração visual e páginas em preparação bem identificadas.
+Camada industrial: Ordens de Trabalho e Supervisor com dados reais; hub com demonstração visual.
 
 # PIMO INDUSTRIAL
 
  
+
+## Ordens de Trabalho e Supervisor
+
+As páginas de **Ordens de Trabalho** (`/industrial/work-orders`) e **Supervisor** (`/industrial/supervisor`) voltam a listar as **ordens e tarefas reais**. O **PIMO TRAK** mostra também os **tempos reais**. As páginas de Supervisor deixam de falhar.
 
 ## Hub e demonstração visual
 
@@ -8162,7 +8179,6 @@ Estas páginas passam a indicar claramente que **não estão ligadas a dados de 
 - Operações
 - Qualidade
 - Retrabalho
-- Tempos
 - Tracking
 - Definições industriais
 
@@ -8221,18 +8237,22 @@ Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/). Conta: [Conta e
 
 ## PIMO TRAK
 URL: https://pimo.info/pt-pt/sistemas-pimo/pimo-trak/
-Ordens de trabalho, etiquetas QR e rastreamento de produção.
+Ordens de trabalho, etiquetas QR e rastreamento com ordens, tarefas e tempos reais.
 
 # PIMO TRAK
 
  
+
+## Ordens, tarefas e tempos reais
+
+As páginas de **Ordens de Trabalho** e **Supervisor** voltam a listar as **ordens e tarefas reais**. O PIMO TRAK mostra também os **tempos reais**. As páginas de Supervisor deixam de falhar.
 
 ## Rotas TRAK (app, login)
 
 | Função | Rota |
 |---|---|
 | Work orders | `/industrial/work-orders` |
-| Tracking | `/industrial/tracking` (shell + QR; placeholder Fase 3C.2) |
+| Tracking | `/industrial/tracking` |
 | Operador / Supervisor | `/industrial/operador`, `/industrial/supervisor` |
 
 Detalhe das estações: [Estações industriais](/pt-pt/funcionalidades/estacoes-industriais/).

@@ -8,7 +8,7 @@ related:
   - /pt-pt/documentacao-tecnica/
   - /pt-pt/sistemas-pimo/pimo-industrial/
   - /pt-pt/funcionalidades/estacoes-industriais/
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-26
 status: implemented
 ---
 
@@ -26,6 +26,10 @@ Camada industrial da app em `/industrial/*` (é preciso ter sessão iniciada), c
 | Tracking / quality / rework / time / events | `/industrial/tracking`, `/quality`, `/rework`, `/time-tracking`, `/events` |
 | PIMO DRILL | `/industrial/pimo-drill` |
 | Release notes industriais | `/industrial/release-notes` |
+
+## Ordens reais no TRAK e no Supervisor
+
+As páginas de **Ordens de Trabalho** (`/industrial/work-orders`) e **Supervisor** (`/industrial/supervisor`) voltam a listar as **ordens e tarefas reais**. O **PIMO TRAK** mostra também os **tempos reais**. As páginas de Supervisor deixam de falhar.
 
 ## Princípio de implementação
 
@@ -59,7 +63,8 @@ Camada industrial da app em `/industrial/*` (é preciso ter sessão iniciada), c
 ## Garantias explicitadas
 
 - Sem alteração arbitrária de rotas `/industrial` existentes na documentação de fases.
-- As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) **indicam claramente** que não estão ligadas a dados de produção reais.
+- Ordens de Trabalho e Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra tempos reais.
+- As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tracking e Definições industriais) **indicam claramente** que não estão ligadas a dados de produção reais.
 - Na página principal do Industrial, as peças do canvas são **demonstração visual**.
 - Preparado para integração futura com dados reais adicionais sem reescrever os painéis.
 

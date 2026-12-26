@@ -1,6 +1,6 @@
 ---
 title: "PIMO TRAK"
-description: "Ordens de trabalho, etiquetas QR e rastreamento de produção."
+description: "Ordens de trabalho, etiquetas QR e rastreamento com ordens, tarefas e tempos reais."
 category: sistemas
 tags:
   - sistemas
@@ -10,22 +10,37 @@ related:
   - /pt-pt/como-funciona/
   - /pt-pt/referencia/botoes/
   - /pt-pt/glossario/
-lastUpdated: 2026-10-07
+lastUpdated: 2026-12-26
 status: implemented
 ---
 
 import { SystemDetail } from "../../../components/SystemsSections"
+import { RelatedLinks } from "../../../components/RelatedLinks.jsx"
 
 # PIMO TRAK
 
 <SystemDetail systemId="pimo-trak" />
+
+## Ordens, tarefas e tempos reais
+
+As páginas de **Ordens de Trabalho** e **Supervisor** voltam a listar as **ordens e tarefas reais**. O PIMO TRAK mostra também os **tempos reais**. As páginas de Supervisor deixam de falhar.
 
 ## Rotas TRAK (app, login)
 
 | Função | Rota |
 |---|---|
 | Work orders | `/industrial/work-orders` |
-| Tracking | `/industrial/tracking` (shell + QR; placeholder Fase 3C.2) |
+| Tracking | `/industrial/tracking` |
 | Operador / Supervisor | `/industrial/operador`, `/industrial/supervisor` |
 
 Detalhe das estações: [Estações industriais](/pt-pt/funcionalidades/estacoes-industriais/).
+
+<RelatedLinks
+  items={[
+    { href: "/pt-pt/funcionalidades/pimo-trak/", label: "Funcionalidade PIMO-TRAK" },
+    { href: "/pt-pt/guias-utilizador/pimo-trak/", label: "Guia PIMO-TRAK" },
+    { href: "/pt-pt/funcionalidades/estacoes-industriais/", label: "Estações industriais" },
+    { href: "/pt-pt/sistemas-pimo/pimo-industrial/", label: "PIMO INDUSTRIAL" },
+    { href: "/pt-pt/novidades/", label: "Novidades" },
+  ]}
+/>

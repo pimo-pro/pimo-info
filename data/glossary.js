@@ -208,7 +208,7 @@ export const glossaryTerms = [
     term: "PIMO TRAK",
     aliases: ["PIMO-TRAK", "etiquetas QR", "UEE v5", "rastreio", "work orders"],
     definition:
-      "Sistema de ordens de trabalho e rastreamento da produção, incluindo etiquetas QR UEE v5. Estado parcial no código: work orders e etiquetas existem; algumas páginas agregadas ainda podem estar incompletas.",
+      "Sistema de ordens de trabalho e rastreamento na fábrica, incluindo etiquetas QR UEE v5. As Ordens de Trabalho e o Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra também tempos reais e o Supervisor deixa de falhar. Estado parcial: algumas vistas agregadas (Eventos, Qualidade, Retrabalho, Tracking) podem ainda estar em preparação.",
     status: "mixed",
     relatedPaths: [
       "/pt-pt/sistemas-pimo/pimo-trak/",
@@ -245,7 +245,7 @@ export const glossaryTerms = [
     term: "PIMO INDUSTRIAL",
     aliases: ["PIMO Industrial", "/industrial"],
     definition:
-      "Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial. Na página principal as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) avisam que não estão ligadas a dados de produção reais.",
+      "Camada industrial da app: hub de estações, operações de fábrica e UI partilhada. Estado parcial. Ordens de Trabalho e Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra tempos reais. Na página principal as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tracking e Definições industriais) avisam que não estão ligadas a dados de produção reais.",
     status: "mixed",
     relatedPaths: [
       "/pt-pt/sistemas-pimo/pimo-industrial/",
