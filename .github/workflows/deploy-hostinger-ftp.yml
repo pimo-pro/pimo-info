@@ -51,7 +51,7 @@ jobs:
           port: 21
           local-dir: ./out/
           server-dir: ${{ secrets.FTP_SERVER_DIR }}
-          state-name: .ftp-deploy-sync-state-v120.json
+          state-name: .ftp-deploy-sync-state-v121.json
           timeout: 600000
           dangerous-clean-slate: false
           security: loose
