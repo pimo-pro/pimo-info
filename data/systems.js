@@ -34,13 +34,15 @@ export const pimoSystems = [
     route: "/industrial/work-orders",
     status: "parcial",
     definition:
-      "Sistema de ordens de trabalho e rastreamento da produção na fábrica, incluindo etiquetas QR por peça (UEE v5).",
+      "Sistema de ordens de trabalho e rastreamento na fábrica, incluindo etiquetas QR por peça (UEE v5).",
     purpose:
-      "Ligar cada peça física ao projeto digital: gerar etiquetas, criar/executar work orders por estação e acompanhar o progresso (operador, tracking, supervisor).",
+      "Ligar cada peça física ao projeto digital: gerar etiquetas, criar e executar ordens de trabalho por estação e acompanhar o progresso (operador, tracking, supervisor).",
     howItWorks:
-      "A partir do projeto industrial (cutlist + artefactos), o fluxo cria ordens por estação (CNC, nesting, drill, orlar, montagem, embalagem). O operador lê QR (câmara/USB); as etiquetas UEE v5 saem do menu «Salvar e Gerar Design». O menu header «PIMO TRAK» aponta para /industrial/work-orders e rotas industriais associadas.",
+      "A partir do projeto industrial (cutlist + artefactos), o fluxo cria ordens por estação (CNC, nesting, drill, orlar, montagem, embalagem). As páginas de Ordens de Trabalho (/industrial/work-orders) e Supervisor (/industrial/supervisor) voltam a listar as ordens e tarefas reais; o PIMO TRAK mostra também os tempos reais e as páginas de Supervisor deixam de falhar. O operador lê QR (câmara/USB); as etiquetas UEE v5 saem do menu «Salvar e Gerar Design». O menu header «PIMO TRAK» aponta para /industrial/work-orders e rotas industriais associadas.",
     features: [
-      "Work orders por estação (/industrial/work-orders)",
+      "Ordens de Trabalho com ordens e tarefas reais (/industrial/work-orders)",
+      "Supervisor com ordens e tarefas reais (/industrial/supervisor)",
+      "Tempos reais no acompanhamento PIMO TRAK",
       "Etiquetas QR UEE v5 (exportação no configurador)",
       "Operador com leitura QR (câmara / USB)",
       "Menu industrial: Tracking, Supervisor, Quality, Rework, Time Tracking, Operations",
@@ -62,7 +64,7 @@ export const pimoSystems = [
     relatedButtonAreas: ["pimo-trak", "exportacao", "barra-inferior"],
 
     statusNotes:
-      "Ordens de fabrico, etiquetas UEE e ecrãs de operador/estações estão disponíveis. Algumas vistas agregadas de rastreio, qualidade e retrabalho podem ainda estar incompletas (estado «parcial»).",
+      "Ordens de Trabalho e Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra também tempos reais e o Supervisor deixa de falhar. Etiquetas UEE e ecrãs de operador/estações estão disponíveis. Algumas vistas agregadas (Eventos, Qualidade, Retrabalho, Tracking e Definições industriais) podem ainda estar em preparação (estado «parcial»).",
     canonicalPath: "/pt-pt/sistemas-pimo/pimo-trak/",
   },
   {
@@ -159,9 +161,11 @@ export const pimoSystems = [
     purpose:
       "Concentrar a visão de fábrica, da entrada do projeto exportado até às estações de produção, com UI industrial partilhada (layout de 3 colunas, station toolbar, ferragens 3D).",
     howItWorks:
-      "O hub industrial mostra as estações (armazém, nesting, furação, orlagem, montagem, embalagem e supervisão) e um quadro de peças. As peças do canvas na página principal são demonstração visual. As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) indicam claramente que não estão ligadas a dados de produção reais. Liga-se ao PIMO TRAK, ao nesting e à furação.",
+      "O hub industrial mostra as estações (armazém, nesting, furação, orlagem, montagem, embalagem e supervisão) e um quadro de peças. As peças do canvas na página principal são demonstração visual. As páginas de Ordens de Trabalho e Supervisor voltam a listar as ordens e tarefas reais; o PIMO TRAK mostra também os tempos reais e o Supervisor deixa de falhar. As páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tracking e Definições industriais) indicam claramente que não estão ligadas a dados de produção reais. Liga-se ao PIMO TRAK, ao nesting e à furação.",
     features: [
       "Hub industrial /industrial com peças de demonstração visual",
+      "Ordens de Trabalho e Supervisor com ordens e tarefas reais",
+      "Tempos reais no PIMO TRAK",
       "Aviso claro nas páginas ainda em preparação (sem dados de produção reais)",
       "Operações por estação (CNC, Nesting, Drill, Orlar, Montagem, Embalagem)",
       "Station toolbar (Mover, Rodar, Snap, Histórico)",
@@ -184,7 +188,7 @@ export const pimoSystems = [
     relatedButtonAreas: ["pimo-trak", "design-industrial", "barra-inferior"],
 
     statusNotes:
-      "Os ecrãs industriais existem; o hub identifica as peças do canvas como demonstração visual. Páginas ainda em preparação avisam que não estão ligadas a dados de produção reais. Estado «parcial».",
+      "Os ecrãs industriais existem; Ordens de Trabalho e Supervisor voltam a listar ordens e tarefas reais, com tempos reais no PIMO TRAK. O hub identifica as peças do canvas como demonstração visual. Páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tracking e Definições industriais) avisam que não estão ligadas a dados de produção reais. Estado «parcial».",
     canonicalPath: "/pt-pt/sistemas-pimo/pimo-industrial/",
   },
   {

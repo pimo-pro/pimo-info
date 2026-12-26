@@ -1,6 +1,6 @@
 ---
 title: "PIMO-TRAK"
-description: "Rastreio por etiqueta QR: geração UEE v5 implementada; acompanhamento industrial por posto na camada PIMO-TRAK."
+description: "Rastreio por etiqueta QR e acompanhamento industrial com ordens, tarefas e tempos reais no PIMO PRO."
 category: funcionalidade
 tags:
   - funcionalidade
@@ -10,7 +10,7 @@ related:
   - /pt-pt/guias-utilizador/pimo-trak/
   - /pt-pt/guias-utilizador/exportacao/
   - /pt-pt/glossario/
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-26
 status: mixed
 ---
 
@@ -20,7 +20,7 @@ import { FeatureButtons } from "../../../components/ButtonsCatalog"
 
 <ServiceHero
   title="PIMO-TRAK"
-  subtitle="Etiquetas QR por peça (implementado) e camada industrial de acompanhamento de produção."
+  subtitle="Etiquetas QR por peça e acompanhamento industrial com ordens, tarefas e tempos reais."
   image="/visual/readme/ecra-home-workspace.webp"
   imageAlt="Interface do PIMO no contexto de operação de projeto"
   pimoHref="https://pimo.pro"
@@ -33,11 +33,12 @@ Liga cada peça física ao projeto digital através de QR único.
 
 <section className="pimo-service-benefits">
   <li><strong>Etiquetas UEE v5 (implementado)</strong><p>Exportação de PDFs de etiquetas com QR por peça, tipicamente por espessura.</p></li>
-  <li><strong>Camada industrial</strong><p>Work-orders e tracking PIMO-TRAK na app para acompanhamento por estação.</p></li>
+  <li><strong>Ordens e tarefas reais</strong><p>As páginas de Ordens de Trabalho e Supervisor voltam a listar as ordens e tarefas reais do PIMO PRO.</p></li>
+  <li><strong>Tempos reais</strong><p>O PIMO TRAK volta a mostrar os tempos reais; as páginas de Supervisor deixam de falhar.</p></li>
   <li><strong>Boa prática de fábrica</strong><p>Colar etiquetas logo após o corte, antes de mover peças.</p></li>
 </section>
 
-> **Estado misto:** a geração de etiquetas está implementada no menu de exportação. Work-orders com leitura QR existem na camada industrial; páginas agregadas de Tracking/Quality na UI industrial ainda podem ser placeholders, validar a build instalada.
+> **Estado misto:** a geração de etiquetas está implementada no menu de exportação. Ordens de Trabalho e Supervisor voltam a listar dados reais; algumas vistas agregadas (Tracking, Qualidade, Retrabalho, Eventos) podem ainda estar em preparação.
 
 <AnimatedHotspotImage
   src="/visual/readme/ecra-home-workspace.webp"
@@ -59,6 +60,7 @@ Liga cada peça física ao projeto digital através de QR único.
     { title: "Que equipamento preciso para ler QR?", text: "QR standard: câmara de telemóvel ou scanner compatível." },
     { title: "Quando colar as etiquetas?", text: "Boa prática: logo após corte, antes de mover peças, para reduzir trocas." },
     { title: "Onde gerar as etiquetas?", text: "Exportar → Etiquetas (UEE v5), ou incluídas no arquivo ZIP completo." },
+    { title: "As Ordens de Trabalho mostram dados reais?", text: "Sim. As páginas de Ordens de Trabalho e Supervisor voltam a listar as ordens e tarefas reais; o PIMO TRAK mostra também os tempos reais." },
   ]}
 />
 

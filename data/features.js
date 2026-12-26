@@ -118,7 +118,7 @@ export const features = [
     id: "pimo-trak",
     name: "PIMO-TRAK",
     summary:
-      "Etiquetas QR (implementado) e rastreio industrial por peça (camada industrial).",
+      "Etiquetas QR (implementado) e rastreio industrial por peça. As Ordens de Trabalho e o Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra também tempos reais e o Supervisor deixa de falhar.",
     status: "mixed",
     canonicalPath: "/pt-pt/funcionalidades/pimo-trak/",
     guidePath: "/pt-pt/guias-utilizador/pimo-trak/",
@@ -148,7 +148,7 @@ export const features = [
     id: "modulo-industrial",
     name: "Módulo Industrial",
     summary:
-      "Camada industrial (estações, work-orders, documentação). No hub as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tempos, Tracking e Definições industriais) indicam que não estão ligadas a dados de produção reais.",
+      "Camada industrial (estações, ordens de trabalho, documentação). Ordens de Trabalho e Supervisor voltam a listar ordens e tarefas reais; o PIMO TRAK mostra tempos reais. No hub as peças do canvas são demonstração visual; páginas ainda em preparação (Eventos, Operações, Qualidade, Retrabalho, Tracking e Definições industriais) indicam que não estão ligadas a dados de produção reais.",
     status: "mixed",
     canonicalPath: "/pt-pt/funcionalidades/modulo-industrial/",
     guidePath: "/pt-pt/documentacao-tecnica/sistema-industrial/",

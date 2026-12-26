@@ -6,6 +6,24 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-26a",
+    title: "Ordens de Trabalho e Supervisor com dados reais",
+    description:
+      "As páginas de Ordens de Trabalho e Supervisor voltam a listar as ordens e tarefas reais do PIMO PRO.",
+    publishedAt: "2026-12-26T12:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
+    version: "2026-12-26b",
+    title: "PIMO TRAK com ordens, tarefas e tempos reais",
+    description:
+      "O PIMO TRAK volta a mostrar as ordens, tarefas e tempos reais. As páginas de Supervisor deixam de falhar.",
+    publishedAt: "2026-12-26T13:00:00.000Z",
+    type: "fix",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-18a",
     title: "Menu radial ao seleccionar uma caixa",
     description:

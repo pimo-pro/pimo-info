@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:39:42.695Z",
+  "generatedAt": "2026-12-26T19:01:51.247Z",
   "items": [
     {
       "path": "/",
@@ -759,7 +759,7 @@
         "/pt-pt/sistemas-pimo/pimo-industrial/",
         "/pt-pt/funcionalidades/estacoes-industriais/"
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-26",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1103,7 +1103,7 @@
         "/pt-pt/sistemas-pimo/pimo-drill/",
         "/pt-pt/funcionalidades/modulo-industrial/"
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-26",
       "status": "",
       "draft": false,
       "noindex": false
@@ -1239,7 +1239,7 @@
       "path": "/pt-pt/funcionalidades/modulo-industrial/",
       "file": "pages/pt-pt/funcionalidades/modulo-industrial.mdx",
       "title": "Módulo Industrial",
-      "description": "Camada industrial com painéis de estação, operador e supervisor.",
+      "description": "Camada industrial com painéis de estação, operador e supervisor, com ordens e tarefas reais.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -1249,7 +1249,7 @@
         "/pt-pt/funcionalidades/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-26",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1342,7 +1342,7 @@
       "path": "/pt-pt/funcionalidades/pimo-trak/",
       "file": "pages/pt-pt/funcionalidades/pimo-trak.mdx",
       "title": "PIMO-TRAK",
-      "description": "Rastreio por etiqueta QR: geração UEE v5 implementada; acompanhamento industrial por posto na camada PIMO-TRAK.",
+      "description": "Rastreio por etiqueta QR e acompanhamento industrial com ordens, tarefas e tempos reais no PIMO PRO.",
       "author": "",
       "category": "funcionalidade",
       "tags": [
@@ -1355,7 +1355,7 @@
         "/pt-pt/guias-utilizador/exportacao/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-10-01",
+      "lastUpdated": "2026-12-26",
       "status": "mixed",
       "draft": false,
       "noindex": false
@@ -1761,7 +1761,7 @@
       "path": "/pt-pt/guias-utilizador/pimo-trak/",
       "file": "pages/pt-pt/guias-utilizador/pimo-trak.mdx",
       "title": "PIMO-TRAK",
-      "description": "Como gerar e aplicar etiquetas QR (UEE v5) e o que está implementado versus planeado no rastreio.",
+      "description": "Como gerar e aplicar etiquetas QR (UEE v5) e acompanhar ordens, tarefas e tempos reais no PIMO PRO.",
       "author": "",
       "category": "guia",
       "tags": [
@@ -1774,7 +1774,7 @@
         "/pt-pt/guias-utilizador/exportacao/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-10-01",
+      "lastUpdated": "2026-12-26",
       "status": "mixed",
       "draft": false,
       "noindex": false
@@ -2216,7 +2216,7 @@
       "path": "/pt-pt/sistemas-pimo/pimo-industrial/",
       "file": "pages/pt-pt/sistemas-pimo/pimo-industrial.mdx",
       "title": "PIMO INDUSTRIAL",
-      "description": "Camada industrial: hub com demonstração visual e páginas em preparação bem identificadas.",
+      "description": "Camada industrial: Ordens de Trabalho e Supervisor com dados reais; hub com demonstração visual.",
       "author": "",
       "category": "sistemas",
       "tags": [
@@ -2232,7 +2232,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-26",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -2287,7 +2287,7 @@
       "path": "/pt-pt/sistemas-pimo/pimo-trak/",
       "file": "pages/pt-pt/sistemas-pimo/pimo-trak.mdx",
       "title": "PIMO TRAK",
-      "description": "Ordens de trabalho, etiquetas QR e rastreamento de produção.",
+      "description": "Ordens de trabalho, etiquetas QR e rastreamento com ordens, tarefas e tempos reais.",
       "author": "",
       "category": "sistemas",
       "tags": [
@@ -2300,7 +2300,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-10-07",
+      "lastUpdated": "2026-12-26",
       "status": "implemented",
       "draft": false,
       "noindex": false

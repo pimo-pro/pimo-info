@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:39:43.278Z",
+  "generatedAt": "2026-12-26T19:01:51.593Z",
   "totals": {
     "items": 70,
     "byStatus": {
@@ -189,7 +189,7 @@
       "purpose": "Hub industrial",
       "page": "/pt-pt/sistemas-pimo/pimo-industrial/",
       "status": "coberto",
-      "notes": "Peças do canvas = demonstração visual; páginas em preparação sem dados de produção reais (dez 2026)",
+      "notes": "Peças do canvas = demonstração visual; páginas em preparação sem dados de produção reais; Ordens/Supervisor com dados reais (dez 2026)",
       "pageExists": true
     },
     {
@@ -199,6 +199,7 @@
       "purpose": "PIMO TRAK work orders",
       "page": "/pt-pt/sistemas-pimo/pimo-trak/",
       "status": "coberto",
+      "notes": "Volta a listar ordens e tarefas reais (dez 2026)",
       "pageExists": true
     },
     {
@@ -208,6 +209,7 @@
       "purpose": "Dashboard supervisor",
       "page": "/pt-pt/funcionalidades/estacoes-industriais/",
       "status": "coberto",
+      "notes": "Volta a listar ordens e tarefas reais; deixa de falhar (dez 2026)",
       "pageExists": true
     },
     {
@@ -310,7 +312,7 @@
       "purpose": "Tempos de estação",
       "page": "/pt-pt/funcionalidades/estacoes-industriais/",
       "status": "coberto",
-      "notes": "Em preparação: aviso de não ligado a dados de produção reais (dez 2026)",
+      "notes": "Tempos reais no PIMO TRAK (ordens/supervisor); vista time-tracking pode ainda avisar estado (dez 2026)",
       "pageExists": true
     },
     {
@@ -582,7 +584,7 @@
       "purpose": "Ordens e tracking",
       "page": "/pt-pt/sistemas-pimo/pimo-trak/",
       "status": "coberto",
-      "notes": "Produto parcial na app; documentação de rotas/estações completa (out 2026)",
+      "notes": "Ordens, tarefas e tempos reais em work-orders/supervisor; produto parcial nas vistas agregadas (dez 2026)",
       "pageExists": true
     },
     {
@@ -612,7 +614,7 @@
       "purpose": "Módulo industrial",
       "page": "/pt-pt/sistemas-pimo/pimo-industrial/",
       "status": "coberto",
-      "notes": "Canvas demo; páginas em preparação avisam ausência de dados reais (dez 2026)",
+      "notes": "Ordens/Supervisor com dados reais; canvas demo; páginas em preparação avisam ausência de dados reais (dez 2026)",
       "pageExists": true
     },
     {
