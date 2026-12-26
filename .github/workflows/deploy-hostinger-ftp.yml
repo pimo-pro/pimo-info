@@ -35,6 +35,7 @@ jobs:
       # sync entries that tried to delete missing _next/data paths (FTP 550).
       # No clean-slate: keep the live site available during upload.
       # Retry with same state-name to resume after ECONNRESET (avoid full re-upload).
+      # Retry v121 after ECONNRESET on 2026-12-26 (same state-name).
       # Hostinger exige FTPS encriptado a partir de 6 de janeiro de 2027
       # (protocol: ftps = explícito sobre TLS na porta 21; security: loose
       # para certificados partilhados).
