@@ -119,13 +119,16 @@ npm run check         # frontmatter + internal links
 npm run export        # STATIC_EXPORT=true next build → out/
 ```
 
-GitHub Actions (`.github/workflows/deploy-hostinger-ftp.yml`):
+GitHub Actions (`.github/workflows/deploy-hostinger-ssh.yml`):
 
 1. `npm ci`
 2. `npm run check`
 3. `npm run export` (includes `kb:generate` via `preexport`)
-4. FTPS upload to Hostinger (`protocol: ftps`, porta 21, `security: loose`; `concurrency: deploy-ftp`, no clean-slate)
-5. IndexNow ping (`node scripts/indexnow-ping.cjs`, `continue-on-error`) — POSTs all sitemap URLs to `api.indexnow.org`; key file at `public/<key>.txt`
+4. Validação dos secrets `PRODUCTION_SSH_*` (só imprime `set` / `missing`)
+5. Upload incremental SSH/rsync de `./out/` para `/home/u100505900/domains/pimo.info/public_html/` via `scripts/deploy/rsyncUploadNoDelete.sh` (checksum, sem `--delete`; exclusões de segurança: estado FTP antigo, `default.php*`, `.well-known/`)
+6. IndexNow ping (`node scripts/indexnow-ping.cjs`, `continue-on-error`): POSTs de todos os URLs do sitemap para `api.indexnow.org`; ficheiro de chave em `public/<key>.txt`. Em `workflow_dispatch` com `dry_run: true` o ping é saltado.
+
+Concurrency: `deploy-pimo-info` (`cancel-in-progress: false`). Secrets: `PRODUCTION_SSH_HOST`, `PRODUCTION_SSH_PORT` (default `65002`), `PRODUCTION_SSH_USER`, `PRODUCTION_SSH_KEY`, `PRODUCTION_SSH_KNOWN_HOSTS`.
 
 Sitemap URLs include `<lastmod>` (frontmatter `lastUpdated` when present, else generation date).
 
@@ -139,7 +142,7 @@ Sitemap URLs include `<lastmod>` (frontmatter `lastUpdated` when present, else g
 ## What not to do
 
 - Do not edit `pimo-criativo` from this repo.
-- Do not reintroduce `dangerous-clean-slate` on FTPS deploy.
-- Do not drop `protocol: ftps` (Hostinger rejects unencrypted FTP from 6 Jan 2027).
+- Do not use `--delete` no rsync de produção; o upload é só incremental.
+- Do not apontar o deploy para outro docroot que não `pimo.info/public_html`.
 - Do not invent DXF export or other formats absent from `exportFormats.js`.
 - Do not leave contradictory numbers/units between FAQ, guides, and features.

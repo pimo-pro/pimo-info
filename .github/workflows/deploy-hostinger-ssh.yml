@@ -1,0 +1,109 @@
+name: Deploy static site to Hostinger SSH/rsync
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Simular rsync sem escrever no remoto
+        type: boolean
+        default: false
+
+concurrency:
+  group: deploy-pimo-info
+  cancel-in-progress: false
+
+jobs:
+  export-and-deploy:
+    runs-on: ubuntu-latest
+    env:
+      SSH_HOST: ${{ secrets.PRODUCTION_SSH_HOST }}
+      SSH_PORT: ${{ secrets.PRODUCTION_SSH_PORT }}
+      SSH_USER: ${{ secrets.PRODUCTION_SSH_USER }}
+      SSH_REMOTE_DIR: /home/u100505900/domains/pimo.info/public_html
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate required SSH secrets
+        env:
+          PRODUCTION_SSH_HOST: ${{ secrets.PRODUCTION_SSH_HOST }}
+          PRODUCTION_SSH_USER: ${{ secrets.PRODUCTION_SSH_USER }}
+          PRODUCTION_SSH_KEY: ${{ secrets.PRODUCTION_SSH_KEY }}
+          PRODUCTION_SSH_KNOWN_HOSTS: ${{ secrets.PRODUCTION_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          fail=0
+          for name in PRODUCTION_SSH_HOST PRODUCTION_SSH_USER PRODUCTION_SSH_KEY PRODUCTION_SSH_KNOWN_HOSTS; do
+            if [[ -n "${!name}" ]]; then
+              echo "${name}=set"
+            else
+              echo "${name}=missing"
+              fail=1
+            fi
+          done
+          if [[ "${fail}" -ne 0 ]]; then
+            echo "::error::Faltam secrets PRODUCTION_SSH_* obrigatórios. Configure-os no repositório antes do deploy."
+            exit 1
+          fi
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Knowledge-base quality checks
+        run: npm run check
+
+      - name: Static export
+        run: npm run export
+
+      - name: Prepare SSH
+        env:
+          KEY: ${{ secrets.PRODUCTION_SSH_KEY }}
+          KNOWN: ${{ secrets.PRODUCTION_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          echo "::add-mask::${KEY}"
+          mkdir -p "$HOME/.ssh"
+          chmod 700 "$HOME/.ssh"
+          printf '%s\n' "$KEY" > "$HOME/.ssh/pimo_info_deploy"
+          chmod 600 "$HOME/.ssh/pimo_info_deploy"
+          printf '%s\n' "$KNOWN" > "$HOME/.ssh/known_hosts"
+          chmod 644 "$HOME/.ssh/known_hosts"
+          echo "SSH_IDENTITY=$HOME/.ssh/pimo_info_deploy" >> "$GITHUB_ENV"
+          echo "SSH_KNOWN_HOSTS=$HOME/.ssh/known_hosts" >> "$GITHUB_ENV"
+          echo "SSH_PORT=${SSH_PORT:-65002}" >> "$GITHUB_ENV"
+
+      - name: Validate SSH connection
+        run: |
+          set -euo pipefail
+          ssh -p "${SSH_PORT}" \
+            -i "${SSH_IDENTITY}" \
+            -o IdentitiesOnly=yes \
+            -o BatchMode=yes \
+            -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile="${SSH_KNOWN_HOSTS}" \
+            -o ConnectionAttempts=1 \
+            -o ConnectTimeout=20 \
+            "${SSH_USER}@${SSH_HOST}" "echo ssh-ok"
+
+      - name: Upload /out via SSH rsync (no-delete)
+        env:
+          RSYNC_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+        run: |
+          set -euo pipefail
+          chmod +x scripts/deploy/rsyncUploadNoDelete.sh
+          scripts/deploy/rsyncUploadNoDelete.sh ./out/ /home/u100505900/domains/pimo.info/public_html/
+
+      # Notify search engines via IndexNow. Never fail the deploy on ping errors.
+      # Skip when dry_run is true (no live publish).
+      - name: IndexNow ping
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        continue-on-error: true
+        run: node scripts/indexnow-ping.cjs

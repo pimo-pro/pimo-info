@@ -22,27 +22,31 @@ npm run build    # build normal
 npm run export   # build estático (gera /out)
 ```
 
-## Deploy via GitHub Actions + FTPS (Hostinger)
+## Deploy via GitHub Actions + SSH/rsync (Hostinger)
 
-O workflow `.github/workflows/deploy-hostinger-ftp.yml` faz:
+O workflow `.github/workflows/deploy-hostinger-ssh.yml` faz:
 
 1. `npm ci`
-2. `npm run export`
-3. upload de `./out/` por FTPS (FTP encriptado explícito sobre TLS, porta 21)
+2. `npm run check`
+3. `npm run export` (gera `./out/`)
+4. upload incremental de `./out/` por SSH + rsync (checksum, sem `--delete`) para `/home/u100505900/domains/pimo.info/public_html/`
+5. ping IndexNow (não falha o deploy se o ping falhar; salta em `dry_run`)
 
-Também pode ser disparado manualmente (`workflow_dispatch`) a partir do separador Actions.
+Também pode ser disparado manualmente (`workflow_dispatch`) a partir do separador Actions, com input `dry_run` (boolean, default `false`) para simular o rsync sem escrever no remoto.
+
+O script `scripts/deploy/rsyncUploadNoDelete.sh` só aceita o docroot de `pimo.info`, usa lock remoto em `/tmp/pimo-info-deploy.lock` (expira aos 1800 s) e nunca apaga ficheiros no servidor.
 
 ### Secrets obrigatórios
 
 Configure estes secrets no repositório GitHub:
 
-- `FTP_SERVER` — hostname do servidor FTP/FTPS
-- `FTP_USERNAME` — utilizador FTP
-- `FTP_PASSWORD` — password FTP
-- `FTP_SERVER_DIR` — diretório remoto onde o conteúdo de `out/` será publicado (ex.: `/public_html/`)
+- `PRODUCTION_SSH_HOST`: hostname SSH da Hostinger
+- `PRODUCTION_SSH_PORT`: porta SSH (opcional; default `65002`)
+- `PRODUCTION_SSH_USER`: utilizador SSH
+- `PRODUCTION_SSH_KEY`: chave privada SSH (PEM)
+- `PRODUCTION_SSH_KNOWN_HOSTS`: entrada `known_hosts` do servidor
 
-> Sem estes 4 secrets o deploy automático falha.
-> A Hostinger deixa de aceitar FTP sem encriptação a partir de 6 de janeiro de 2027; o workflow usa `protocol: ftps`.
+> Sem `PRODUCTION_SSH_HOST`, `PRODUCTION_SSH_USER`, `PRODUCTION_SSH_KEY` e `PRODUCTION_SSH_KNOWN_HOSTS` o deploy falha cedo, sem imprimir valores dos secrets.
 
 ## Notas de conteúdo
 
