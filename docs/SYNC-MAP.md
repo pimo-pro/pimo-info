@@ -322,9 +322,9 @@ DIVISÓRIO e SEPARADOR no editor (lista de corte e vista 3D). Só o que o utiliz
 
 ---
 
-### `sistemas/editor`
+### `sistemas/editor` (também `sistemas/workspace`)
 
-Editor / workspace 3D (rota `/`, painel da caixa, viewer, navegação Início, idioma no cabeçalho). Só o que o utilizador final vê.
+Editor / workspace 3D (rota `/`, painel da caixa, viewer, menu radial da caixa seleccionada, navegação Início, idioma no cabeçalho). Só o que o utilizador final vê.
 
 | O quê | Onde no pimo.info |
 |---|---|
@@ -339,9 +339,9 @@ Editor / workspace 3D (rota `/`, painel da caixa, viewer, navegação Início, i
 | Novidades | `data/local-news.js` → `/pt-pt/novidades/` |
 | Cobertura | `route-legacy-root`, `route-ajuda`, `domain-error-ui`, `domain-boxes` em `scripts/generate-coverage.cjs` |
 
-**Adicionado / alterado:** atualizar a página do configurador e os guias ligados; regenerar artefactos.  
+**Adicionado / alterado:** atualizar a página do configurador e os guias ligados; no menu radial, reflectir anel compacto com +, Notas no +, Portas no cartão Abrir, ícone translúcido sem círculo vermelho e posição ancorada que se repõe ao mudar de caixa; regenerar artefactos.  
 **Removido:** marcar na página se um controlo ou aviso deixar de existir; atualizar botões e cobertura.  
-**Ignorar:** detalhe interno de WebGL/engine, caminhos de código, SEO técnico da app.
+**Ignorar:** detalhe interno de WebGL/engine, caminhos de código, SEO técnico da app, IDs internos de botões / `?btnids`.
 
 ---
 

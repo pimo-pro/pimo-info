@@ -1,5 +1,5 @@
 # PIMO Info, full knowledge dump
-Generated: 2026-12-26T19:01:51.248Z
+Generated: 2026-12-27T14:39:01.152Z
 
 # PIMO Info
 > Centro de ajuda e base de conhecimento do PIMO PRO: guias, funcionalidades, exportação industrial e glossário técnico.
@@ -92,7 +92,7 @@ Locale: pt-PT
 - PIMO Arte: Módulo do PIMO PRO para criar texto árabe, rectângulos e elipses, gerir visibilidade e bloqueio de camadas, inserir letras da grelha na placa, pré-visualizar (estimativa visual, não modelo industrial) e exportar produção laser (PDF válido no ZIP, escala nas peças, DXF separados; bloqueia lotes incompletos ou geometria desactualizada após alterar texto). Abre pelo menu Projetos PIMO (✦ PIMO Arte) na página /arte, sem exigir login, e fica isolado do editor de mobiliário.
 
 ## Features
-- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: ao seleccionar uma caixa aparece um ícone flutuante de definições com menu radial (Mover, Rodar, Dimensões, Porta, Material, etc.); pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
+- Configurador 3D [implemented] https://pimo.info/pt-pt/funcionalidades/configurador-3d/, Modelação paramétrica no workspace 3D: voltou o menu radial de definições junto à caixa seleccionada (anel compacto com +, Notas no +, Portas no cartão Abrir, ícone translúcido sem círculo vermelho, posição ancorada que se repõe ao mudar de caixa); pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.
 - Materiais [implemented] https://pimo.info/pt-pt/funcionalidades/materiais/, Materiais de carcaça e frentes, incluindo Melamina Branco Mate 19 mm. No seletor rápido de espessura a opção 18 mm saiu. Presets no painel direito só quando o 3D está pronto.
 - Portas e Gavetas [implemented] https://pimo.info/pt-pt/funcionalidades/portas-e-gavetas/, Frentes com regras industriais. Portas com abertura para cima ou para baixo mantêm a posição no 3D ao editar a altura. Porta dupla Esquerda/direita ou Cima e baixo. Gavetas embutidas na caixa. Dobradiças 2 a 7 ou Automático, com folga de 50 mm aos separadores.
 - Prateleiras [implemented] https://pimo.info/pt-pt/funcionalidades/prateleiras/, Altura editável de cada prateleira. Sem DIVISÓRIO define na ficha de prateleiras; com DIV as alturas exactas e o lado esquerdo/direito ficam no painel DIVISÓRIOS.
@@ -1054,9 +1054,9 @@ features: configurador-3d
 
 ## Button: Definições da caixa (menu radial)
 area: ferramentas-3d
-location: No editor 3D, ao seleccionar uma caixa (ícone flutuante; pode arrastar)
-action: Abre um menu radial de atalhos da caixa seleccionada.
-effects: Mostra atalhos como Mover, Rodar, Dimensões, Porta e Material. Os botões originais continuam no sítio habitual.
+location: No editor 3D, junto à caixa seleccionada (ícone translúcido ancorado; repõe ao mudar de caixa)
+action: Abre o menu radial de definições da caixa seleccionada.
+effects: Anel compacto com + (Notas dentro do +), Portas no cartão Abrir, e atalhos como Mover, Rodar, Dimensões e Material. Os botões originais continuam no sítio habitual.
 shortcut: -
 features: configurador-3d
 
@@ -5041,7 +5041,7 @@ Permite selecionar módulos, configurar dimensões/opções e organizar o layout
  
     Fluxo orientado a produção  Os módulos entram como placeholders e são calculados em bloco com «Gerar Design 3D». Sem outro selecionado, o novo alinha-se ao lado dos existentes.  
     Posição em milímetros  Na caixa selecionada, Dimensões da caixa tem campos X, Y e Z em mm para colocar a caixa com precisão.  
-    Movimento e rotação direta  Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Ao seleccionar uma caixa aparece um ícone flutuante de definições (pode arrastar) com menu radial de atalhos. Caixas de chão com pés ficam assentes por omissão. O zoom com a roda do rato fica mais suave.  
+    Movimento e rotação direta  Ferramentas `S`, `M`, `R` e gizmo com seta Y para elevar caixas (parede, empilhamento). Voltou o menu radial de definições junto à caixa seleccionada (anel com +, Notas no +, Portas em Abrir). Caixas de chão com pés ficam assentes por omissão. O zoom com a roda do rato fica mais suave.  
     Bloquear na toolbar  O estado Desbloquear/Bloquear da toolbar 3D fica guardado no projeto e mantém-se depois de recarregar a página.  
     Alinhamento com distância  Ao alinhar peças, vê a distância em milímetros. Com várias peças selecionadas, o menu de contexto oferece alinhar.  
  
@@ -5062,11 +5062,13 @@ Ao abrir a **Ajuda** a partir do editor, o PIMO PRO pede confirmação antes de 
 
 ## Notas do projeto e seleção
 
-As **notas do projeto** ficam **guardadas com o projeto** (já não são só locais) e **continuam visíveis** com uma caixa selecionada. A tecla **Esc** limpa a seleção.
+As **notas do projeto** ficam **guardadas com o projeto** (já não são só locais) e **continuam visíveis** com uma caixa selecionada. Também pode abrir **Notas** a partir do **+** no menu radial da caixa. A tecla **Esc** limpa a seleção.
 
 ## Menu radial da caixa seleccionada
 
-Ao **seleccionar uma caixa** no editor 3D aparece um **ícone flutuante de definições**. Pode **arrastar** o ícone para o posicionar. Ao abrir, mostra um **menu radial** de atalhos (Mover, Rodar, Dimensões, Porta, Material, entre outros). Os botões originais na barra e nos painéis **continuam no sítio habitual**.
+Voltou o **menu radial de definições** junto à caixa seleccionada no editor 3D. O ícone principal fica **translúcido**, sem círculo vermelho, e a posição fica **ancorada** junto à peça; ao mudar de caixa, a posição **repõe-se**.
+
+O menu inclui um **anel compacto com +**. Dentro do **+** encontra **Notas**. As **Portas** ficam no cartão **Abrir**. Continuam os atalhos habituais (Mover, Rodar, Dimensões, Material, entre outros). Os botões originais na barra e nos painéis **continuam no sítio habitual**.
 
 ## Caixas novas por omissão
 
@@ -6914,7 +6916,7 @@ Explica como selecionar, mover e rodar módulos, usar a seta Y do gizmo para ele
 ## Passo a passo
 
 1. **Selecionar (`S`)**  
-   Clique no módulo ou prima `S` e escolha o móvel. A seleção mostra as propriedades no painel. `Ctrl + clique` permite seleção múltipla. Com a caixa seleccionada aparece também um **ícone flutuante de definições** (pode arrastar) com **menu radial** de atalhos (Mover, Rodar, Dimensões, Porta, Material, etc.). Os botões originais continuam no sítio habitual.
+   Clique no módulo ou prima `S` e escolha o móvel. A seleção mostra as propriedades no painel. `Ctrl + clique` permite seleção múltipla. Com a caixa seleccionada voltou o **menu radial de definições** (ícone translúcido ancorado junto à peça; a posição repõe-se ao mudar de caixa), com anel compacto com +, Notas no +, Portas no cartão Abrir, e atalhos como Mover, Rodar, Dimensões e Material. Os botões originais continuam no sítio habitual.
 
 2. **Mover (`M`)**  
    Prima `M` para ativar a translação, ou use o atalho no menu radial. Aparece o gizmo com setas: eixos no plano (lateral e profundidade) e a seta **Y** para a altura.
@@ -7817,9 +7819,9 @@ Em ecrãs de detalhe do projeto use o botão **Abrir no editor 3D** para ir ao c
 
 Sim. Em **Meus Projetos**, o botão **Partilhar** mostra o **nome do projeto** do cartão, para não partilhar o errado quando há vários parecidos. Também pode criar e abrir **partilhas por convite sem conta**. Guia: [Gerir projetos](/pt-pt/guias-utilizador/gerir-projetos/).
 
-## Ao seleccionar uma caixa, o que é o ícone flutuante?
+## Ao seleccionar uma caixa, o que é o menu radial?
 
-É o atalho de **definições da caixa**: pode arrastar o ícone e abrir um **menu radial** (Mover, Rodar, Dimensões, Porta, Material, etc.). Os botões originais continuam no sítio habitual. Detalhe: [Configurador 3D](/pt-pt/funcionalidades/configurador-3d/).
+Voltou o menu radial de **definições da caixa**, com ícone **translúcido** ancorado junto à peça (a posição **repõe-se** ao mudar de caixa). Tem um **anel compacto com +** (**Notas** dentro do +), **Portas** no cartão **Abrir**, e atalhos como Mover, Rodar, Dimensões e Material. Os botões originais continuam no sítio habitual. Detalhe: [Configurador 3D](/pt-pt/funcionalidades/configurador-3d/).
 
 ## As notas do projeto desaparecem ao selecionar uma caixa?
 
@@ -8098,7 +8100,7 @@ Para o fluxo completo (da conta ao projeto final), comece por [Primeiros passos]
 - **Barra inferior**: lista de corte, nesting, exportações e ferramentas do dia a dia
 - **Exportação e gravação**: PDF, lista de corte, etiquetas, ficheiros de máquina, pacotes e pedido de orçamento
 - **Menu de contexto**: ações sobre caixas, frentes e sala (clique direito)
-- **Caixa seleccionada**: ícone flutuante de definições (arrastável) com menu radial de atalhos; os botões originais continuam no sítio habitual
+- **Caixa seleccionada**: menu radial de definições (ícone translúcido ancorado; repõe ao mudar de caixa), com anel compacto com +, Notas no +, Portas no cartão Abrir; os botões originais continuam no sítio habitual
 - **Partilhas**: ao partilhar com uma conta, vê uma confirmação e o nome da conta quando é conhecido; partilhas por convite voltam a criar e abrir sem conta
 
 ---

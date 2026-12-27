@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:01:51.593Z",
+  "generatedAt": "2026-12-27T14:39:01.911Z",
   "totals": {
     "items": 70,
     "byStatus": {
@@ -150,7 +150,7 @@
       "purpose": "Editor 3D principal",
       "page": "/pt-pt/funcionalidades/configurador-3d/",
       "status": "coberto",
-      "notes": "Menu radial flutuante na caixa seleccionada; Início sem recarregar rota; zoom mais suave; altura corpo/pés/total; ajuda nas profundidades; aviso sem WebGL; memória local cheia; 404 real (dez 2026)",
+      "notes": "Menu radial voltou: anel +, Notas no +, Portas em Abrir, ícone translúcido ancorado (repõe ao mudar de caixa); Início sem recarregar rota; zoom mais suave; altura corpo/pés/total; ajuda nas profundidades; aviso sem WebGL; memória local cheia; 404 real (dez 2026)",
       "pageExists": true
     },
     {
@@ -546,7 +546,7 @@
       "purpose": "Manipulação no viewport",
       "page": "/pt-pt/guias-utilizador/mover-e-posicionar/",
       "status": "coberto",
-      "notes": "Limites da sala: encolher traz caixas; X/Y/Z; Bloquear sala desactiva paredes/zonas (dez 2026)",
+      "notes": "Menu radial da caixa (anel +, Notas, Portas em Abrir, ícone ancorado); limites da sala: encolher traz caixas; X/Y/Z; Bloquear sala desactiva paredes/zonas (dez 2026)",
       "pageExists": true
     },
     {
@@ -565,7 +565,7 @@
       "purpose": "Catálogo de ações",
       "page": "/pt-pt/referencia/botoes/",
       "status": "coberto",
-      "notes": "Menu radial flutuante na caixa seleccionada; partilha por convite; Pedir Orçamento e Apagar módulo no Início (dez 2026)",
+      "notes": "Menu radial voltou (anel +, Notas, Portas em Abrir, ícone translúcido ancorado); partilha por convite; Pedir Orçamento e Apagar módulo no Início (dez 2026)",
       "pageExists": true
     },
     {

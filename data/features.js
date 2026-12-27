@@ -20,7 +20,7 @@ export const features = [
     id: "configurador-3d",
     name: "Configurador 3D",
     summary:
-      "Modelação paramétrica no workspace 3D: ao seleccionar uma caixa aparece um ícone flutuante de definições com menu radial (Mover, Rodar, Dimensões, Porta, Material, etc.); pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.",
+      "Modelação paramétrica no workspace 3D: voltou o menu radial de definições junto à caixa seleccionada (anel compacto com +, Notas no +, Portas no cartão Abrir, ícone translúcido sem círculo vermelho, posição ancorada que se repõe ao mudar de caixa); pés com mínimo 40 mm, cotas A pés/A corpo/A total, notas do projeto guardadas, caixas novas 600×720×560 mm, posição X/Y/Z em mm e Bloquear/Desbloquear guardado no projeto.",
     status: "implemented",
     canonicalPath: "/pt-pt/funcionalidades/configurador-3d/",
     guidePath: "/pt-pt/guias-utilizador/criar-caixa/",

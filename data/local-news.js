@@ -6,6 +6,15 @@
 /** @type {{ version: string, title: string, description: string, publishedAt: string, type: string, author?: string }[]} */
 export const localNewsEntries = [
   {
+    version: "2026-12-27a",
+    title: "Menu radial da caixa voltou com anel compacto",
+    description:
+      "Volta o menu radial de definições junto à caixa seleccionada no editor 3D. Inclui anel compacto com +, Notas dentro do +, Portas no cartão Abrir, ícone principal translúcido sem círculo vermelho, e posição ancorada que se repõe ao mudar de caixa.",
+    publishedAt: "2026-12-27T12:00:00.000Z",
+    type: "feature",
+    author: "Equipa PIMO",
+  },
+  {
     version: "2026-12-26a",
     title: "Ordens de Trabalho e Supervisor com dados reais",
     description:

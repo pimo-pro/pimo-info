@@ -1518,9 +1518,9 @@ export const buttons = [
     "icon": null,
     "shortcut": null,
     "area": "ferramentas-3d",
-    "location": "No editor 3D, ao seleccionar uma caixa (ícone flutuante; pode arrastar)",
-    "action": "Abre um menu radial de atalhos da caixa seleccionada.",
-    "effects": "Mostra atalhos como Mover, Rodar, Dimensões, Porta e Material. Os botões originais continuam no sítio habitual.",
+    "location": "No editor 3D, junto à caixa seleccionada (ícone translúcido ancorado; repõe ao mudar de caixa)",
+    "action": "Abre o menu radial de definições da caixa seleccionada.",
+    "effects": "Anel compacto com + (Notas dentro do +), Portas no cartão Abrir, e atalhos como Mover, Rodar, Dimensões e Material. Os botões originais continuam no sítio habitual.",
     "featureIds": [
       "configurador-3d"
     ]
