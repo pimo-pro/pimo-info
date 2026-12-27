@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:01:51.247Z",
+  "generatedAt": "2026-12-27T14:39:01.147Z",
   "items": [
     {
       "path": "/",
@@ -982,7 +982,7 @@
         "/pt-pt/primeiros-passos/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-27",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -1731,7 +1731,7 @@
         "/pt-pt/guias-utilizador/medicoes-e-cotas/",
         "/pt-pt/funcionalidades/configurador-3d/"
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-27",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -2068,7 +2068,7 @@
         "/pt-pt/referencia/botoes/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-27",
       "status": "implemented",
       "draft": false,
       "noindex": false
@@ -2161,7 +2161,7 @@
         "/pt-pt/funcionalidades/",
         "/pt-pt/glossario/"
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-27",
       "status": "implemented",
       "draft": false,
       "noindex": false

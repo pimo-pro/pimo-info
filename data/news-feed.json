@@ -1,7 +1,23 @@
 {
   "source": "remote",
-  "fetchedAt": "2026-12-26T19:01:51.540Z",
+  "fetchedAt": "2026-12-27T14:39:01.732Z",
   "entries": [
+    {
+      "version": "v6.1227.1228",
+      "title": "Correção: unificar a versao oficial entre staging e producao",
+      "description": "Correção: unificar a versao oficial entre staging e producao Reserva uma unica versao candidata com o gerador oficial e faz staging estampar esse numero. A tag de producao reutiliza a mesma versao no SHA validado, sem gerar um segundo identificador",
+      "publishedAt": "2026-12-27T13:20:55Z",
+      "type": "fix",
+      "author": "pimo-pro"
+    },
+    {
+      "version": "2026-12-27a",
+      "title": "Menu radial da caixa voltou com anel compacto",
+      "description": "Volta o menu radial de definições junto à caixa seleccionada no editor 3D. Inclui anel compacto com +, Notas dentro do +, Portas no cartão Abrir, ícone principal translúcido sem círculo vermelho, e posição ancorada que se repõe ao mudar de caixa",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "type": "feature",
+      "author": "Equipa PIMO"
+    },
     {
       "version": "v6.1226.1426",
       "title": "Correção: ocultar a margem interna nas partilhas sem precos",
@@ -2560,14 +2576,6 @@
       "description": "Correção: tornar orlaPresets opcional no slice Unificado",
       "publishedAt": "2026-07-25T19:58:09+01:00",
       "type": "update",
-      "author": "pimo-pro"
-    },
-    {
-      "version": "v6.0725.1953",
-      "title": "Correção: eliminar remates fantasma, orla stale, ferragens e CNC inflados",
-      "description": "Correção: eliminar remates fantasma, orla stale, ferragens e CNC inflados",
-      "publishedAt": "2026-07-25T18:53:24.963Z",
-      "type": "fix",
       "author": "pimo-pro"
     }
   ]
